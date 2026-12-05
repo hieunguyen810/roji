@@ -1,0 +1,1775 @@
+{
+  "id": "office",
+  "name": "Office",
+  "nameJa": "会社",
+  "width": 960,
+  "height": 540,
+  "background": "/scenes/office-bg.svg",
+  "connections": [
+    {
+      "to": "conbini",
+      "label": "コンビニへ",
+      "bbox": [
+        4,
+        4,
+        140,
+        52
+      ]
+    },
+    {
+      "to": "station",
+      "label": "駅へ",
+      "bbox": [
+        810,
+        4,
+        146,
+        52
+      ]
+    },
+    {
+      "to": "bank",
+      "label": "銀行へ",
+      "bbox": [
+        4,
+        478,
+        140,
+        58
+      ]
+    },
+    {
+      "to": "postoffice",
+      "label": "郵便局へ",
+      "bbox": [
+        406,
+        478,
+        148,
+        58
+      ]
+    },
+    {
+      "to": "library",
+      "label": "図書館へ",
+      "bbox": [
+        810,
+        478,
+        146,
+        58
+      ]
+    },
+    {
+      "to": "restaurant",
+      "label": "レストランへ",
+      "bbox": [
+        4,
+        60,
+        32,
+        170
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "desk",
+      "label": "机",
+      "bbox": [
+        100,
+        330,
+        450,
+        90
+      ],
+      "vocab": {
+        "word": "机",
+        "reading": "つくえ",
+        "meaning": "desk",
+        "jlpt": "N5",
+        "example": "机の上に書類がある。",
+        "exampleFurigana": [
+          {
+            "ruby": "机",
+            "key": "机",
+            "rt": "つくえ"
+          },
+          {
+            "ruby": "の",
+            "key": "の"
+          },
+          {
+            "ruby": "上",
+            "key": "上",
+            "rt": "うえ"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "書類",
+            "key": "書類",
+            "rt": "しょるい"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "ある",
+            "key": "ある",
+            "base": "有る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "pc",
+      "label": "パソコン",
+      "bbox": [
+        120,
+        270,
+        160,
+        80
+      ],
+      "vocab": {
+        "word": "パソコン",
+        "reading": "パソコン",
+        "meaning": "computer",
+        "jlpt": "N4",
+        "example": "パソコンでメールを書く。",
+        "examples": [
+          "パソコンの調子が悪いです。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "パソコン",
+            "key": "パソコン"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "メール",
+            "key": "メール"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "書く",
+            "key": "書く",
+            "rt": "かく"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "パソコン",
+              "key": "パソコン"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "調子",
+              "key": "調子",
+              "rt": "ちょうし"
+            },
+            {
+              "ruby": "が",
+              "key": "が"
+            },
+            {
+              "ruby": "悪い",
+              "key": "悪い",
+              "rt": "わるい"
+            },
+            {
+              "ruby": "です",
+              "key": "です"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "kaigishitsu",
+      "label": "会議室",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "会議室",
+        "reading": "かいぎしつ",
+        "meaning": "meeting room",
+        "jlpt": "N3",
+        "example": "会議室で打ち合わせをする。",
+        "examples": [
+          "会議室は三階にあります。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "会議室",
+            "key": "会議室",
+            "rt": "かいぎしつ"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "打ち合わせ",
+            "key": "打ち合わせ",
+            "rt": "うちあわせ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "会議室",
+              "key": "会議室",
+              "rt": "かいぎしつ"
+            },
+            {
+              "ruby": "は",
+              "key": "は"
+            },
+            {
+              "ruby": "三",
+              "key": "三",
+              "rt": "さん"
+            },
+            {
+              "ruby": "階",
+              "key": "階",
+              "rt": "かい"
+            },
+            {
+              "ruby": "に",
+              "key": "に"
+            },
+            {
+              "ruby": "あり",
+              "key": "あり",
+              "base": "有る"
+            },
+            {
+              "ruby": "ます",
+              "key": "ます"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shorui",
+      "label": "書類",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "書類",
+        "reading": "しょるい",
+        "meaning": "documents",
+        "jlpt": "N3",
+        "example": "書類にサインする。",
+        "dialogue": [
+          {
+            "speaker": "上司",
+            "ja": "この書類を今日中に仕上げてください。",
+            "en": "Please finish these documents today."
+          },
+          {
+            "speaker": "あなた",
+            "ja": "承知しました。まず確認します。",
+            "en": "Understood. I'll check them first."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "書類",
+            "key": "書類",
+            "rt": "しょるい"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "サイン",
+            "key": "サイン"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "joshi",
+      "label": "上司",
+      "bbox": [
+        430,
+        290,
+        110,
+        140
+      ],
+      "vocab": {
+        "word": "上司",
+        "reading": "じょうし",
+        "meaning": "boss, supervisor",
+        "jlpt": "N2",
+        "example": "上司に報告する。",
+        "examples": [
+          "上司に相談してみましょう。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "上司",
+            "key": "上司",
+            "rt": "じょうし"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "報告",
+            "key": "報告",
+            "rt": "ほうこく"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "上司",
+              "key": "上司",
+              "rt": "じょうし"
+            },
+            {
+              "ruby": "に",
+              "key": "に"
+            },
+            {
+              "ruby": "相談",
+              "key": "相談",
+              "rt": "そうだん"
+            },
+            {
+              "ruby": "し",
+              "key": "し",
+              "base": "為る"
+            },
+            {
+              "ruby": "て",
+              "key": "て"
+            },
+            {
+              "ruby": "み",
+              "key": "み",
+              "base": "見る"
+            },
+            {
+              "ruby": "ましょう",
+              "key": "ましょう",
+              "base": "ます"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "doryo",
+      "label": "同僚",
+      "bbox": [
+        210,
+        295,
+        130,
+        125
+      ],
+      "vocab": {
+        "word": "同僚",
+        "reading": "どうりょう",
+        "meaning": "colleague",
+        "jlpt": "N2",
+        "example": "同僚と昼食をとる。",
+        "exampleFurigana": [
+          {
+            "ruby": "同僚",
+            "key": "同僚",
+            "rt": "どうりょう"
+          },
+          {
+            "ruby": "と",
+            "key": "と"
+          },
+          {
+            "ruby": "昼食",
+            "key": "昼食",
+            "rt": "ちゅうしょく"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "とる",
+            "key": "とる",
+            "base": "取る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "denwa",
+      "label": "電話",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "電話",
+        "reading": "でんわ",
+        "meaning": "telephone",
+        "jlpt": "N5",
+        "example": "電話で連絡する。",
+        "examples": [
+          "電話が鳴っています。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "電話",
+            "key": "電話",
+            "rt": "でんわ"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "連絡",
+            "key": "連絡",
+            "rt": "れんらく"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "電話",
+              "key": "電話",
+              "rt": "でんわ"
+            },
+            {
+              "ruby": "が",
+              "key": "が"
+            },
+            {
+              "ruby": "鳴っ",
+              "key": "鳴っ",
+              "base": "鳴る",
+              "rt": "なっ"
+            },
+            {
+              "ruby": "て",
+              "key": "て"
+            },
+            {
+              "ruby": "い",
+              "key": "い",
+              "base": "居る"
+            },
+            {
+              "ruby": "ます",
+              "key": "ます"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "yoteihyo",
+      "label": "予定表",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "予定表",
+        "reading": "よていひょう",
+        "meaning": "schedule",
+        "jlpt": "N3",
+        "example": "予定表を見る。",
+        "exampleFurigana": [
+          {
+            "ruby": "予定表",
+            "key": "予定表",
+            "rt": "よていひょう"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "見る",
+            "key": "見る",
+            "rt": "みる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "isu",
+      "label": "椅子",
+      "bbox": [
+        220,
+        330,
+        120,
+        140
+      ],
+      "vocab": {
+        "word": "椅子",
+        "reading": "いす",
+        "meaning": "chair",
+        "jlpt": "N4",
+        "example": "椅子に座る。",
+        "exampleFurigana": [
+          {
+            "ruby": "椅子",
+            "key": "椅子",
+            "rt": "いす"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "座る",
+            "key": "座る",
+            "rt": "すわる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "copier",
+      "label": "コピー機",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "コピー機",
+        "reading": "こぴーき",
+        "meaning": "photocopier",
+        "jlpt": "N3",
+        "example": "コピー機で書類を印刷する。",
+        "exampleFurigana": [
+          {
+            "ruby": "コピー機",
+            "key": "コピー機",
+            "rt": "こぴーき"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "書類",
+            "key": "書類",
+            "rt": "しょるい"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "印刷",
+            "key": "印刷",
+            "rt": "いんさつ"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "mado",
+      "label": "窓",
+      "bbox": [
+        130,
+        210,
+        180,
+        110
+      ],
+      "vocab": {
+        "word": "窓",
+        "reading": "まど",
+        "meaning": "window",
+        "jlpt": "N5",
+        "example": "窓から街が見える。",
+        "exampleFurigana": [
+          {
+            "ruby": "窓",
+            "key": "窓",
+            "rt": "まど"
+          },
+          {
+            "ruby": "から",
+            "key": "から"
+          },
+          {
+            "ruby": "街",
+            "key": "街",
+            "rt": "まち"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "見える",
+            "key": "見える",
+            "rt": "みえる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "coffee",
+      "label": "コーヒー",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "コーヒー",
+        "reading": "コーヒー",
+        "meaning": "coffee",
+        "jlpt": "N4",
+        "example": "休憩にコーヒーを飲む。",
+        "exampleFurigana": [
+          {
+            "ruby": "休憩",
+            "key": "休憩",
+            "rt": "きゅうけい"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "コーヒー",
+            "key": "コーヒー"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "飲む",
+            "key": "飲む",
+            "rt": "のむ"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "nafuda",
+      "label": "名札",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "名札",
+        "reading": "なふだ",
+        "meaning": "name tag",
+        "jlpt": "N2",
+        "example": "名札を胸につける。",
+        "exampleFurigana": [
+          {
+            "ruby": "名札",
+            "key": "名札",
+            "rt": "なふだ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "胸",
+            "key": "胸",
+            "rt": "むね"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "つける",
+            "key": "つける",
+            "base": "浸ける"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "keikoto",
+      "label": "蛍光灯",
+      "bbox": [
+        280,
+        20,
+        320,
+        40
+      ],
+      "vocab": {
+        "word": "蛍光灯",
+        "reading": "けいこうとう",
+        "meaning": "fluorescent light",
+        "jlpt": "N1",
+        "example": "蛍光灯が明るい。",
+        "notes": "Offices in Japan are often brightly lit by fluorescent lights.",
+        "exampleFurigana": [
+          {
+            "ruby": "蛍光灯",
+            "key": "蛍光灯",
+            "rt": "けいこうとう"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "明るい",
+            "key": "明るい",
+            "rt": "あかるい"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    }
+  ],
+  "story": [
+    "月曜日の九時、会社のドアを開けると、同僚たちがもう机で仕事を始めています。会議室では朝の打ち合わせが行われ、資料の束が配られています。",
+    "上司から「この書類を今日中に仕上げてください」と頼まれました。私は「承知しました」と答え、パソコンの前で予定表を確認します。",
+    "昼休みには、同僚と近くの食堂へ行きます。仕事の話から天気の話まで、短い会話の中に敬語と日常表現が混ざっています。",
+    "日本の職場では、挨拶と報告がとても大切です。「おはようございます」「確認します」「お疲れさまでした」。こうした定型句を覚えるだけで、会話がぐっと自然になります。"
+  ],
+  "errands": [
+    {
+      "text": "上司と同僚に朝の挨拶をする。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "おはようございます。",
+          "en": "Good morning."
+        },
+        {
+          "speaker": "上司",
+          "ja": "おはよう。今日もよろしくね。",
+          "en": "Morning. Let's work well together today."
+        }
+      ]
+    },
+    {
+      "text": "会議室で資料を配る。",
+      "dialogue": [
+        {
+          "speaker": "上司",
+          "ja": "資料を全員に配ってください。",
+          "en": "Please hand out the materials to everyone."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "はい、七人分ですね。",
+          "en": "Yes, seven copies, right?"
+        }
+      ]
+    },
+    {
+      "text": "書類の締め切りを確認する。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "この書類はいつまでに出せばいいですか？",
+          "en": "When is this report due?"
+        },
+        {
+          "speaker": "同僚",
+          "ja": "今日の五時までです。急ぎましょう。",
+          "en": "By five today. Let's hurry."
+        }
+      ]
+    },
+    {
+      "text": "同僚に手伝いを頼む。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "少し手伝ってもらえますか？",
+          "en": "Could you help me a little?"
+        },
+        {
+          "speaker": "同僚",
+          "ja": "いいですよ。何をしましょうか？",
+          "en": "Sure. What should we do?"
+        }
+      ]
+    },
+    {
+      "text": "電話で用件を伝える。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "お電話ありがとうございます。田中ですが。",
+          "en": "Thank you for calling. This is Tanaka."
+        },
+        {
+          "speaker": "相手",
+          "ja": "資料について確認したいのですが。",
+          "en": "I'd like to check something about the materials."
+        }
+      ]
+    },
+    {
+      "text": "コピー機で書類を印刷する。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "この書類を二部印刷します。",
+          "en": "I'll print two copies of this document."
+        },
+        {
+          "speaker": "同僚",
+          "ja": "部数を間違えないでくださいね。",
+          "en": "Be careful not to get the number wrong."
+        }
+      ]
+    },
+    {
+      "text": "上司に進捗を報告する。",
+      "dialogue": [
+        {
+          "speaker": "上司",
+          "ja": "報告書はできましたか？",
+          "en": "Is the report finished?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "はい、半分まで終わりました。午後に仕上げます。",
+          "en": "Yes, half is done. I'll finish it this afternoon."
+        }
+      ]
+    },
+    {
+      "text": "退社時に「お疲れさまでした」と言う。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "お疲れさまでした。今日もありがとうございました。",
+          "en": "Good work today. Thank you as always."
+        },
+        {
+          "speaker": "同僚",
+          "ja": "こちらこそ。また明日。",
+          "en": "Likewise. See you tomorrow."
+        }
+      ]
+    }
+  ],
+  "storyFurigana": [
+    [
+      {
+        "ruby": "月曜日",
+        "key": "月曜日",
+        "rt": "げつようひ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "九",
+        "key": "九",
+        "rt": "きゅう"
+      },
+      {
+        "ruby": "時",
+        "key": "時",
+        "rt": "じ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "会社",
+        "key": "会社",
+        "rt": "かいしゃ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "ドア",
+        "key": "ドア"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "開ける",
+        "key": "開ける",
+        "rt": "あける"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "同僚",
+        "key": "同僚",
+        "rt": "どうりょう"
+      },
+      {
+        "ruby": "たち",
+        "key": "たち",
+        "base": "達"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "もう",
+        "key": "もう"
+      },
+      {
+        "ruby": "机",
+        "key": "机",
+        "rt": "つくえ"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "仕事",
+        "key": "仕事",
+        "rt": "しごと"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "始めて",
+        "key": "始めて",
+        "rt": "はじめて"
+      },
+      {
+        "ruby": "い",
+        "key": "い",
+        "base": "居る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "会議室",
+        "key": "会議室",
+        "rt": "かいぎしつ"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "朝",
+        "key": "朝",
+        "rt": "あさ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "打ち合わせ",
+        "key": "打ち合わせ",
+        "rt": "うちあわせ"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "行わ",
+        "key": "行わ",
+        "base": "行う",
+        "rt": "おこなわ"
+      },
+      {
+        "ruby": "れ",
+        "key": "れ",
+        "base": "れる"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "資料",
+        "key": "資料",
+        "rt": "しりょう"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "束",
+        "key": "束",
+        "rt": "たば"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "配ら",
+        "key": "配ら",
+        "base": "配る",
+        "rt": "くばら"
+      },
+      {
+        "ruby": "れ",
+        "key": "れ",
+        "base": "れる"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "い",
+        "key": "い",
+        "base": "居る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "上司",
+        "key": "上司",
+        "rt": "じょうし"
+      },
+      {
+        "ruby": "から",
+        "key": "から"
+      },
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "この",
+        "key": "この",
+        "base": "此の"
+      },
+      {
+        "ruby": "書類",
+        "key": "書類",
+        "rt": "しょるい"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "今日",
+        "key": "今日",
+        "rt": "こんにち"
+      },
+      {
+        "ruby": "中",
+        "key": "中",
+        "rt": "ちゅう"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "仕上げ",
+        "key": "仕上げ",
+        "base": "仕上げる",
+        "rt": "しあげ"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "ください",
+        "key": "ください",
+        "base": "下さる"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "頼ま",
+        "key": "頼ま",
+        "base": "頼む",
+        "rt": "たのま"
+      },
+      {
+        "ruby": "れ",
+        "key": "れ",
+        "base": "れる"
+      },
+      {
+        "ruby": "まし",
+        "key": "まし",
+        "base": "ます"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "私",
+        "key": "私",
+        "rt": "わたくし"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "承知",
+        "key": "承知",
+        "rt": "しょうち"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "まし",
+        "key": "まし",
+        "base": "ます"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "答え",
+        "key": "答え",
+        "base": "答える",
+        "rt": "こたえ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "パソコン",
+        "key": "パソコン"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "前",
+        "key": "前",
+        "rt": "まえ"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "予定表",
+        "key": "予定表",
+        "rt": "よていひょう"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "確認",
+        "key": "確認",
+        "rt": "かくにん"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "昼休み",
+        "key": "昼休み",
+        "rt": "ひるやすみ"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "同僚",
+        "key": "同僚",
+        "rt": "どうりょう"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "近く",
+        "key": "近く",
+        "rt": "ちかく"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "食堂",
+        "key": "食堂",
+        "rt": "しょくどう"
+      },
+      {
+        "ruby": "へ",
+        "key": "へ"
+      },
+      {
+        "ruby": "行き",
+        "key": "行き",
+        "base": "行く",
+        "rt": "いき"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "仕事",
+        "key": "仕事",
+        "rt": "しごと"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "話",
+        "key": "話",
+        "rt": "はなし"
+      },
+      {
+        "ruby": "から",
+        "key": "から"
+      },
+      {
+        "ruby": "天気",
+        "key": "天気",
+        "rt": "てんき"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "話",
+        "key": "話",
+        "rt": "はなし"
+      },
+      {
+        "ruby": "まで",
+        "key": "まで"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "短い",
+        "key": "短い",
+        "rt": "みじかい"
+      },
+      {
+        "ruby": "会話",
+        "key": "会話",
+        "rt": "かいわ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "中",
+        "key": "中",
+        "rt": "なか"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "敬語",
+        "key": "敬語",
+        "rt": "けいご"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "日常",
+        "key": "日常",
+        "rt": "にちじょう"
+      },
+      {
+        "ruby": "表現",
+        "key": "表現",
+        "rt": "ひょうげん"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "混ざっ",
+        "key": "混ざっ",
+        "base": "混ざる",
+        "rt": "まざっ"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "い",
+        "key": "い",
+        "base": "居る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "日本",
+        "key": "日本",
+        "rt": "にっぽん"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "職場",
+        "key": "職場",
+        "rt": "しょくば"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "挨拶",
+        "key": "挨拶",
+        "rt": "あいさつ"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "報告",
+        "key": "報告",
+        "rt": "ほうこく"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "とても",
+        "key": "とても",
+        "base": "迚も"
+      },
+      {
+        "ruby": "大切",
+        "key": "大切",
+        "rt": "たいせつ"
+      },
+      {
+        "ruby": "です",
+        "key": "です"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "おはよう",
+        "key": "おはよう",
+        "base": "御早う"
+      },
+      {
+        "ruby": "ござい",
+        "key": "ござい"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "確認",
+        "key": "確認",
+        "rt": "かくにん"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "お疲れさま",
+        "key": "お疲れさま",
+        "rt": "おつかれさま"
+      },
+      {
+        "ruby": "でし",
+        "key": "でし",
+        "base": "です"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "こう",
+        "key": "こう"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "定型",
+        "key": "定型",
+        "rt": "ていけい"
+      },
+      {
+        "ruby": "句",
+        "key": "句",
+        "rt": "く"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "覚える",
+        "key": "覚える",
+        "rt": "おぼえる"
+      },
+      {
+        "ruby": "だけ",
+        "key": "だけ"
+      },
+      {
+        "ruby": "で",
+        "key": "で",
+        "base": "だ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "会話",
+        "key": "会話",
+        "rt": "かいわ"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "ぐっ",
+        "key": "ぐっ"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "自然",
+        "key": "自然",
+        "rt": "しぜん"
+      },
+      {
+        "ruby": "に",
+        "key": "に",
+        "base": "だ"
+      },
+      {
+        "ruby": "なり",
+        "key": "なり",
+        "base": "成る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ]
+  ]
+}

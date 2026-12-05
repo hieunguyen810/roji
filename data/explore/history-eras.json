@@ -1,0 +1,581 @@
+{
+  "metadata": {
+    "name": "Roji History Eras",
+    "description": "Chronological timeline of Japanese history for the Explore tab.",
+    "count": 13,
+    "epochs": [
+      "古代",
+      "中世",
+      "近世",
+      "近代",
+      "現代"
+    ],
+    "sources": [
+      "Curated editorial content for Roji; linked content from topics.json / gallery.json"
+    ]
+  },
+  "eras": [
+    {
+      "id": "jomon",
+      "nameJa": "縄文時代",
+      "nameKana": "じょうもんじだい",
+      "name": {
+        "en": "Jomon Period",
+        "vi": "Thời Jōmon"
+      },
+      "epoch": "古代",
+      "yearsJa": "約1万4000年前〜紀元前5世紀",
+      "years": {
+        "en": "c. 14,000–300 BCE",
+        "vi": "c. 14,000–300 BCE"
+      },
+      "color": "#b7845a",
+      "summary": {
+        "ja": "狩りや漁、木の実集めで生活し、土器と竪穴住居を使った時代。",
+        "en": "People hunted, fished and gathered nuts, using pottery and pit dwellings.",
+        "vi": "Thời kỳ con người săn bắt, đánh cá, hái lượm, dùng đồ gốm và nhà hầm."
+      },
+      "keyEvents": [
+        {
+          "ja": "土器の使用",
+          "en": "Use of pottery",
+          "vi": "Dùng đồ gốm"
+        },
+        {
+          "ja": "竪穴住居",
+          "en": "Pit dwellings",
+          "vi": "Nhà hầm"
+        },
+        {
+          "ja": "自然との共生",
+          "en": "Living with nature",
+          "vi": "Sống hòa hợp với thiên nhiên"
+        }
+      ],
+      "topicIds": [
+        "EX-HIST-00001"
+      ],
+      "galleryIds": [],
+      "grade": "小学6年"
+    },
+    {
+      "id": "yayoi",
+      "nameJa": "弥生時代",
+      "nameKana": "やよいじだい",
+      "name": {
+        "en": "Yayoi Period",
+        "vi": "Thời Yayoi"
+      },
+      "epoch": "古代",
+      "yearsJa": "紀元前5世紀〜紀元後5世紀",
+      "years": {
+        "en": "c. 500 BCE–500 CE",
+        "vi": "c. 500 BCE–500 CE"
+      },
+      "color": "#c99b63",
+      "summary": {
+        "ja": "稲作が伝わり、水田と金属器を使う社会が生まれた。",
+        "en": "Rice farming arrived; wet-field agriculture and metal tools spread.",
+        "vi": "Nghề trồng lúa du nhập; ruộng nước và công cụ kim loại xuất hiện."
+      },
+      "keyEvents": [
+        {
+          "ja": "稲作の伝来",
+          "en": "Arrival of rice cultivation",
+          "vi": "Kỹ thuật trồng lúa du nhập"
+        },
+        {
+          "ja": "水田の開拓",
+          "en": "Development of paddy fields",
+          "vi": "Khai hoang ruộng lúa"
+        },
+        {
+          "ja": "金属器の普及",
+          "en": "Spread of metal tools",
+          "vi": "Phổ biến công cụ kim loại"
+        }
+      ],
+      "topicIds": [
+        "EX-HIST-00002"
+      ],
+      "galleryIds": [],
+      "grade": "小学6年"
+    },
+    {
+      "id": "kofun",
+      "nameJa": "古墳時代",
+      "nameKana": "こふんじだい",
+      "name": {
+        "en": "Kofun Period",
+        "vi": "Thời Kofun"
+      },
+      "epoch": "古代",
+      "yearsJa": "5世紀〜8世紀初頭",
+      "years": {
+        "en": "5th–early 8th century",
+        "vi": "5th–early 8th century"
+      },
+      "color": "#a8849e",
+      "summary": {
+        "ja": "大王が権力を持ち、前方後円墳と埴輪が作られた。",
+        "en": "Great rulers held power; keyhole-shaped tombs and haniwa figures were made.",
+        "vi": "Các đại vương nắm quyền; lăng mô hình chìa khóa và tượng haniwa được tạo."
+      },
+      "keyEvents": [
+        {
+          "ja": "前方後円墳",
+          "en": "Keyhole-shaped tombs",
+          "vi": "Lăng hình chìa khóa"
+        },
+        {
+          "ja": "埴輪",
+          "en": "Haniwa clay figures",
+          "vi": "Tượng đất haniwa"
+        },
+        {
+          "ja": "大王の支配",
+          "en": "Rule of the great kings",
+          "vi": "Sự cai trị của đại vương"
+        }
+      ],
+      "topicIds": [
+        "EX-HIST-00003"
+      ],
+      "galleryIds": [],
+      "grade": "小学6年"
+    },
+    {
+      "id": "asuka",
+      "nameJa": "飛鳥時代",
+      "nameKana": "あすかじだい",
+      "name": {
+        "en": "Asuka Period",
+        "vi": "Thời Asuka"
+      },
+      "epoch": "古代",
+      "yearsJa": "592年〜710年",
+      "years": {
+        "en": "592–710",
+        "vi": "592–710"
+      },
+      "color": "#8fa7c4",
+      "summary": {
+        "ja": "仏教が広まり、律令国家の基礎が作られた。",
+        "en": "Buddhism spread and the foundations of a centralized state were laid.",
+        "vi": "Phật giáo lan rộng; nền tảng nhà nước tập quyền được thiết lập."
+      },
+      "keyEvents": [
+        {
+          "ja": "仏教の伝来",
+          "en": "Introduction of Buddhism",
+          "vi": "Phật giáo du nhập"
+        },
+        {
+          "ja": "聖徳太子",
+          "en": "Prince Shotoku",
+          "vi": "Thái tử Shōtoku"
+        },
+        {
+          "ja": "律令制",
+          "en": "Ritsuryo system",
+          "vi": "Chế độ luật lệnh"
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": [],
+      "grade": "小学6年"
+    },
+    {
+      "id": "nara",
+      "nameJa": "奈良時代",
+      "nameKana": "ならじだい",
+      "name": {
+        "en": "Nara Period",
+        "vi": "Thời Nara"
+      },
+      "epoch": "古代",
+      "yearsJa": "710年〜794年",
+      "years": {
+        "en": "710–794",
+        "vi": "710–794"
+      },
+      "color": "#9db6a0",
+      "summary": {
+        "ja": "平城京に都が置かれ、唐の文化が取り入れられた。",
+        "en": "The capital moved to Heijo-kyo and Tang culture was adopted.",
+        "vi": "Kinh đô dời到 Heijō-kyō, tiếp thu văn hóa nhà Đường."
+      },
+      "keyEvents": [
+        {
+          "ja": "平城京",
+          "en": "Heijo-kyo capital",
+          "vi": "Kinh đô Heijō-kyō"
+        },
+        {
+          "ja": "遣唐使",
+          "en": "Envoys to Tang China",
+          "vi": "Sứ giả sang nhà Đường"
+        },
+        {
+          "ja": "万葉集",
+          "en": "Man'yoshu anthology",
+          "vi": "Tập thơ Man'yōshū"
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": [],
+      "grade": "小学6年"
+    },
+    {
+      "id": "heian",
+      "nameJa": "平安時代",
+      "nameKana": "へいあんじだい",
+      "name": {
+        "en": "Heian Period",
+        "vi": "Thời Heian"
+      },
+      "epoch": "古代",
+      "yearsJa": "794年〜1185年",
+      "years": {
+        "en": "794–1185",
+        "vi": "794–1185"
+      },
+      "color": "#c58fb5",
+      "summary": {
+        "ja": "京都に都が移り、和歌や物語など独自の文化が栄えた。",
+        "en": "The capital moved to Kyoto; waka poetry and classical literature flourished.",
+        "vi": "Kinh đô dời về Kyoto; thơ waka và văn học cổ điển phát triển."
+      },
+      "keyEvents": [
+        {
+          "ja": "平安京",
+          "en": "Heian-kyo (Kyoto)",
+          "vi": "Kinh đô Heian-kyō"
+        },
+        {
+          "ja": "和歌と物語",
+          "en": "Waka and tales",
+          "vi": "Thơ waka và truyện kể"
+        },
+        {
+          "ja": "貴族文化",
+          "en": "Aristocratic culture",
+          "vi": "Văn hóa quý tộc"
+        }
+      ],
+      "topicIds": [
+        "EX-HIST-00004"
+      ],
+      "galleryIds": [],
+      "grade": "小学6年"
+    },
+    {
+      "id": "kamakura",
+      "nameJa": "鎌倉時代",
+      "nameKana": "かまくらじだい",
+      "name": {
+        "en": "Kamakura Period",
+        "vi": "Thời Kamakura"
+      },
+      "epoch": "中世",
+      "yearsJa": "1185年〜1333年",
+      "years": {
+        "en": "1185–1333",
+        "vi": "1185–1333"
+      },
+      "color": "#d09a7a",
+      "summary": {
+        "ja": "武士が実権を握り、鎌倉に幕府が置かれた。",
+        "en": "Warriors took power and a shogunate was established in Kamakura.",
+        "vi": "Võ sĩ nắm quyền; Mạc phủ được lập ở Kamakura."
+      },
+      "keyEvents": [
+        {
+          "ja": "鎌倉幕府",
+          "en": "Kamakura shogunate",
+          "vi": "Mạc phủ Kamakura"
+        },
+        {
+          "ja": "元寇",
+          "en": "Mongol invasions",
+          "vi": "Cuộc xâm lược của Mông Cổ"
+        },
+        {
+          "ja": "武士の台頭",
+          "en": "Rise of the samurai",
+          "vi": "Sự trỗi dậy của võ sĩ"
+        }
+      ],
+      "topicIds": [
+        "EX-HIST-00005"
+      ],
+      "galleryIds": [],
+      "grade": "小学6年"
+    },
+    {
+      "id": "muromachi",
+      "nameJa": "室町時代",
+      "nameKana": "むろまちじだい",
+      "name": {
+        "en": "Muromachi Period",
+        "vi": "Thời Muromachi"
+      },
+      "epoch": "中世",
+      "yearsJa": "1336年〜1573年",
+      "years": {
+        "en": "1336–1573",
+        "vi": "1336–1573"
+      },
+      "color": "#a99cc0",
+      "summary": {
+        "ja": "禅文化や枯山水が広まり、戦国時代には多くの大名が争った。",
+        "en": "Zen culture and dry gardens developed; the Sengoku era saw warring lords.",
+        "vi": "Văn hóa Thiền và vườn khô phát triển; thời Chiến Quốc có nhiều lãnh chúa tranh đấu."
+      },
+      "keyEvents": [
+        {
+          "ja": "禅と枯山水",
+          "en": "Zen and dry gardens",
+          "vi": "Thiền và vườn khô"
+        },
+        {
+          "ja": "戦国時代",
+          "en": "Sengoku (warring states)",
+          "vi": "Thời Chiến Quốc"
+        },
+        {
+          "ja": "商業と都市",
+          "en": "Commerce and cities",
+          "vi": "Thương mại và đô thị"
+        }
+      ],
+      "topicIds": [
+        "EX-HIST-00006"
+      ],
+      "galleryIds": [
+        "JP-cobas-66131",
+        "JP-cobas-155416",
+        "JP-cb1-96a73f8e_9f7c_46ff_aa89_a2236d2f34fc",
+        "JP-cb1-fcbc06fd_46da_4594_a810_35dc8f8bfe5b"
+      ],
+      "grade": "小学6年"
+    },
+    {
+      "id": "edo",
+      "nameJa": "江戸時代",
+      "nameKana": "えどじだい",
+      "name": {
+        "en": "Edo Period",
+        "vi": "Thời Edo"
+      },
+      "epoch": "近世",
+      "yearsJa": "1603年〜1868年",
+      "years": {
+        "en": "1603–1868",
+        "vi": "1603–1868"
+      },
+      "color": "#7fa8bd",
+      "summary": {
+        "ja": "江戸に幕府が置かれ、鎖国政策のもとで文化が成熟した。",
+        "en": "The shogunate moved to Edo; culture matured under the closed-country policy.",
+        "vi": "Mạc phủ đặt ở Edo; văn hóa phát triển dưới chính sách bế quan tỏa cảng."
+      },
+      "keyEvents": [
+        {
+          "ja": "鎖国",
+          "en": "Closed country policy",
+          "vi": "Chính sách bế quan"
+        },
+        {
+          "ja": "浮世絵",
+          "en": "Ukiyo-e prints",
+          "vi": "Tranh ukiyo-e"
+        },
+        {
+          "ja": "参勤交代",
+          "en": "Alternate attendance",
+          "vi": "Chế độ phiên phiệt luân phiên"
+        }
+      ],
+      "topicIds": [
+        "EX-HIST-00007"
+      ],
+      "galleryIds": [
+        "JP-dignl-2542938",
+        "JP-miemu02-172618"
+      ],
+      "grade": "小学6年"
+    },
+    {
+      "id": "meiji",
+      "nameJa": "明治時代",
+      "nameKana": "めいじじだい",
+      "name": {
+        "en": "Meiji Era",
+        "vi": "Thời Meiji"
+      },
+      "epoch": "近代",
+      "yearsJa": "1868年〜1912年",
+      "years": {
+        "en": "1868–1912",
+        "vi": "1868–1912"
+      },
+      "color": "#8f9fc4",
+      "summary": {
+        "ja": "明治維新で近代化が進み、憲法が制定された。",
+        "en": "The Meiji Restoration drove modernization and a constitution was enacted.",
+        "vi": "Cải cách Minh Trị thúc đẩy hiện đại hóa; hiến pháp được ban hành."
+      },
+      "keyEvents": [
+        {
+          "ja": "明治維新",
+          "en": "Meiji Restoration",
+          "vi": "Cải cách Minh Trị"
+        },
+        {
+          "ja": "近代化",
+          "en": "Modernization",
+          "vi": "Hiện đại hóa"
+        },
+        {
+          "ja": "憲法発布",
+          "en": "Promulgation of the constitution",
+          "vi": "Ban hành hiến pháp"
+        }
+      ],
+      "topicIds": [
+        "EX-HIST-00008"
+      ],
+      "galleryIds": [
+        "JP-arc_nishikie-arcUP4955",
+        "JP-cobas-124524",
+        "JP-michi-D0004990962_00000",
+        "JP-michi-D0004500016_00000",
+        "JP-fcm_db-696751"
+      ],
+      "grade": "小学6年"
+    },
+    {
+      "id": "taisho",
+      "nameJa": "大正時代",
+      "nameKana": "たいしょうじだい",
+      "name": {
+        "en": "Taisho Era",
+        "vi": "Thời Taishō"
+      },
+      "epoch": "近代",
+      "yearsJa": "1912年〜1926年",
+      "years": {
+        "en": "1912–1926",
+        "vi": "1912–1926"
+      },
+      "color": "#a7bcc4",
+      "summary": {
+        "ja": "民主主義の機運が高まり、都市生活が変わった。",
+        "en": "Democratic movements grew and urban life changed.",
+        "vi": "Phong trào dân chủ phát triển; đời sống đô thị thay đổi."
+      },
+      "keyEvents": [
+        {
+          "ja": "大正デモクラシー",
+          "en": "Taisho Democracy",
+          "vi": "Dân chủ Taishō"
+        },
+        {
+          "ja": "都市文化",
+          "en": "Urban culture",
+          "vi": "Văn hóa đô thị"
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": [],
+      "grade": "小学6年"
+    },
+    {
+      "id": "wwii",
+      "nameJa": "第二次世界大戦",
+      "nameKana": "だいにじせかいたいせん",
+      "name": {
+        "en": "World War II",
+        "vi": "Chiến tranh thế giới thứ hai"
+      },
+      "epoch": "近代",
+      "yearsJa": "1931年〜1945年",
+      "years": {
+        "en": "1931–1945",
+        "vi": "1931–1945"
+      },
+      "color": "#b58a8a",
+      "summary": {
+        "ja": "戦争が拡大し、日本は1945年に無条件降伏した。",
+        "en": "The war expanded and Japan surrendered unconditionally in 1945.",
+        "vi": "Chiến tranh lan rộng; Nhật Bản đầu hàng vô điều kiện năm 1945."
+      },
+      "keyEvents": [
+        {
+          "ja": "太平洋戦争",
+          "en": "Pacific War",
+          "vi": "Chiến tranh Thái Bình Dương"
+        },
+        {
+          "ja": "原子爆弾",
+          "en": "Atomic bombs",
+          "vi": "Bom nguyên tử"
+        },
+        {
+          "ja": "無条件降伏",
+          "en": "Unconditional surrender",
+          "vi": "Đầu hàng vô điều kiện"
+        }
+      ],
+      "topicIds": [
+        "EX-HIST-00009"
+      ],
+      "galleryIds": [],
+      "grade": "小学6年"
+    },
+    {
+      "id": "postwar",
+      "nameJa": "戦後・高度経済成長",
+      "nameKana": "せんご・こうどけいざいせいちょう",
+      "name": {
+        "en": "Postwar & High-Growth Era",
+        "vi": "Thời hậu chiến và tăng trưởng cao"
+      },
+      "epoch": "現代",
+      "yearsJa": "1945年〜1973年",
+      "years": {
+        "en": "1945–1973",
+        "vi": "1945–1973"
+      },
+      "color": "#8bb59a",
+      "summary": {
+        "ja": "復興から高度経済成長へ。新幹線や家電が広まった。",
+        "en": "From reconstruction to rapid growth; shinkansen and home appliances spread.",
+        "vi": "Từ tái thiết đến tăng trưởng nhanh; shinkansen và đồ điện gia dụng phổ biến."
+      },
+      "keyEvents": [
+        {
+          "ja": "復興",
+          "en": "Reconstruction",
+          "vi": "Tái thiết"
+        },
+        {
+          "ja": "高度経済成長",
+          "en": "High economic growth",
+          "vi": "Tăng trưởng kinh tế cao"
+        },
+        {
+          "ja": "新幹線",
+          "en": "Shinkansen",
+          "vi": "Đường sắt cao tốc"
+        }
+      ],
+      "topicIds": [
+        "EX-HIST-00010"
+      ],
+      "galleryIds": [],
+      "grade": "小学6年"
+    }
+  ]
+}

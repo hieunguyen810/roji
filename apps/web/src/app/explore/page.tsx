@@ -1,0 +1,13 @@
+import ExploreTabs from "@/components/ExploreTabs";
+
+export const metadata = {
+  title: "Explore — Roji",
+};
+
+export default function ExplorePage() {
+  return (
+    <main className="page-wide">
+      <ExploreTabs />
+    </main>
+  );
+}

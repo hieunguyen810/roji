@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "name": "Roji Japan Regions",
+    "count": 8,
+    "sources": [
+      "出典: 地球地図日本 (Global Map Japan) — via dataofjapan/land",
+      "Prefecture facts: curated editorial data; population approx. 2020 census."
+    ]
+  },
+  "regions": [
+    {
+      "id": "hokkaido",
+      "nameJa": "北海道",
+      "nameKana": "ほっかいどう",
+      "name": {
+        "en": "Hokkaido",
+        "vi": "Hokkaido"
+      },
+      "color": "#7c9cc4",
+      "description": {
+        "en": "Japan's northernmost region: vast plains, wetlands, volcanoes and a subarctic climate. Known for dairy farming and snow tourism.",
+        "vi": ""
+      },
+      "prefectureIds": [
+        1
+      ]
+    },
+    {
+      "id": "tohoku",
+      "nameJa": "東北",
+      "nameKana": "とうほく",
+      "name": {
+        "en": "Tohoku",
+        "vi": "Đông Bắc"
+      },
+      "color": "#a3bfe0",
+      "description": {
+        "en": "Northern Honshu, facing the Japan Sea and Pacific. Famous for heavy snowfall, rice, apples and hot springs.",
+        "vi": ""
+      },
+      "prefectureIds": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "kanto",
+      "nameJa": "関東",
+      "nameKana": "かんとう",
+      "name": {
+        "en": "Kanto",
+        "vi": "Kanto"
+      },
+      "color": "#d9a86c",
+      "description": {
+        "en": "The plain around Tokyo, Japan's largest urban area. Flat land, four distinct seasons and a dense transport network.",
+        "vi": ""
+      },
+      "prefectureIds": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "chubu",
+      "nameJa": "中部",
+      "nameKana": "ちゅうぶ",
+      "name": {
+        "en": "Chubu",
+        "vi": "Chubu"
+      },
+      "color": "#8fbf9f",
+      "description": {
+        "en": "Central Honshu, home to the Japanese Alps, Mt. Fuji and the Chubu industrial belt. Climate varies greatly by area.",
+        "vi": ""
+      },
+      "prefectureIds": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "id": "kinki",
+      "nameJa": "近畿",
+      "nameKana": "きんき",
+      "name": {
+        "en": "Kinki",
+        "vi": "Kinki"
+      },
+      "color": "#c58fb5",
+      "description": {
+        "en": "The Kyoto–Osaka–Kobe heartland: ancient temples, mountain-ringed basins and Japan's second-largest metro area.",
+        "vi": ""
+      },
+      "prefectureIds": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "chugoku",
+      "nameJa": "中国",
+      "nameKana": "ちゅうごく",
+      "name": {
+        "en": "Chugoku",
+        "vi": "Chugoku"
+      },
+      "color": "#93b6a0",
+      "description": {
+        "en": "Western Honshu along the Seto Inland Sea, with a mild, dry climate and historic cities such as Hiroshima.",
+        "vi": ""
+      },
+      "prefectureIds": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "shikoku",
+      "nameJa": "四国",
+      "nameKana": "しこく",
+      "name": {
+        "en": "Shikoku",
+        "vi": "Shikoku"
+      },
+      "color": "#c9a5d8",
+      "description": {
+        "en": "The smallest of Japan's four main islands, known for pilgrimage routes, mountains and the Seto Inland Sea.",
+        "vi": ""
+      },
+      "prefectureIds": [
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "id": "kyushu-okinawa",
+      "nameJa": "九州・沖縄",
+      "nameKana": "きゅうしゅう・おきなわ",
+      "name": {
+        "en": "Kyushu & Okinawa",
+        "vi": "Kyushu & Okinawa"
+      },
+      "color": "#e0a08c",
+      "description": {
+        "en": "Southern Japan: volcanic islands, subtropical Okinawa, warm climate and distinct local cultures.",
+        "vi": ""
+      },
+      "prefectureIds": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    }
+  ]
+}

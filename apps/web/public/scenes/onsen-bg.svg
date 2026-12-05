@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of an outdoor hot spring">
+  <style>.ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; } .thin { stroke: #2b2320; stroke-width: 1.3; }</style>
+  <rect width="960" height="540" fill="#cfe3ef"/>
+  <path d="M0 160 L180 90 L340 160 L520 80 L700 150 L960 100 V220 H0 Z" fill="#8fa8b5"/>
+  <rect y="220" width="960" height="320" fill="#d8d2c8"/>
+
+  <g id="datsuijo" data-bbox="490,120,240,180">
+    <rect x="490" y="120" width="240" height="180" fill="#c08a5e" class="ink"/>
+    <path d="M470 120 L610 70 L750 120 Z" fill="#8f5f3d" class="thin"/>
+    <rect x="530" y="160" width="160" height="100" fill="#cfe3ef" class="thin"/>
+    <path d="M610 160 V260" class="thin" fill="none"/>
+  </g>
+  <g id="take" data-bbox="760,60,180,380">
+    <rect x="760" y="60" width="180" height="380" fill="#cfe3ef" class="ink"/>
+    <g class="thin" fill="none"><path d="M820 60 V440 M900 60 V440 M760 150 H940 M760 260 H940 M760 370 H940"/></g>
+    <g fill="#fff8ee" opacity="0.4"><rect x="775" y="75" width="35" height="60"/><rect x="845" y="180" width="35" height="60"/></g>
+  </g>
+  <g id="andon" data-bbox="45,125,160,90">
+    <path d="M45 195 H205" stroke="#8f8a80" stroke-width="10" fill="none" class="thin"/>
+    <g fill="#8f8a80" class="thin"><rect x="55" y="195" width="10" height="55"/><rect x="185" y="195" width="10" height="55"/></g>
+  </g>
+  <g id="taoru" data-bbox="55,230,190,160">
+    <g fill="#4f8a5b" class="thin"><circle cx="90" cy="270" r="36"/><circle cx="150" cy="255" r="40"/><circle cx="205" cy="285" r="38"/><circle cx="100" cy="335" r="34"/><circle cx="175" cy="340" r="36"/></g>
+  </g>
+  <g id="yuge" data-bbox="350,190,250,90">
+    <g fill="#fff8ee" opacity="0.75" class="thin">
+      <circle cx="390" cy="240" r="22"/><circle cx="440" cy="205" r="26"/><circle cx="500" cy="230" r="24"/><circle cx="555" cy="200" r="20"/>
+    </g>
+  </g>
+
+  <g id="rotenburo" data-bbox="300,280,420,240">
+    <path d="M300 340 Q510 280 720 340 V520 H300 Z" fill="#8f5f3d" class="ink"/>
+    <g id="yubune" data-bbox="330,340,280,160">
+      <path d="M330 365 Q470 320 610 365 V500 H330 Z" fill="#6fa8c7" class="ink"/>
+      <g class="thin" fill="none" opacity="0.6"><path d="M360 400 q40 -12 80 0 M450 440 q40 -12 80 0"/></g>
+    </g>
+    <g id="iwa" data-bbox="500,250,160,130">
+      <g fill="#8f8a80" class="thin"><ellipse cx="540" cy="300" rx="34" ry="22"/><ellipse cx="600" cy="320" rx="40" ry="26"/><ellipse cx="640" cy="285" rx="30" ry="20"/></g>
+    </g>
+  </g>
+  <g id="kirouka" data-bbox="0,420,300,120">
+    <rect x="0" y="420" width="300" height="120" fill="#c08a5e" class="ink"/>
+    <g class="thin" fill="none"><path d="M60 420 V540 M150 420 V540 M240 420 V540"/></g>
+  </g>
+  <g id="kawa" data-bbox="660,400,300,140">
+    <rect x="660" y="400" width="300" height="140" fill="#b9b2a6" class="thin"/>
+    <g fill="#8f8a80"><circle cx="700" cy="430" r="5"/><circle cx="760" cy="455" r="5"/><circle cx="830" cy="425" r="5"/><circle cx="900" cy="465" r="5"/><circle cx="720" cy="490" r="5"/><circle cx="870" cy="505" r="5"/></g>
+  </g>
+</svg>

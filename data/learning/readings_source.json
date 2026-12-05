@@ -1,0 +1,475 @@
+{
+  "metadata": {
+    "description": "Hand-authored source articles for the reading page. Run scripts/generate_readings.py to produce readings.json with furigana and lookup data."
+  },
+  "readings": [
+    {
+      "id": "RD-N5-00001",
+      "level": "N5",
+      "title_ja": "私の家族",
+      "title_en": "My Family",
+      "paragraphs": [
+        "私の家族は四人です。父と母と妹と私です。父は会社員で、毎朝早く家を出ます。母は病院で働いています。妹は高校生で、大学の入学試験の勉強をしています。",
+        "毎日、家族で夕食を食べます。母が料理を作り、父がお皿を洗います。私はお茶を入れます。食事中に、学校や仕事の話をします。週末は一緒に公園に行きます。",
+        "家族みんな仲が良いです。妹がピアノを練習している時、私は本を読みます。時々喧嘩もしますが、すぐに仲直りします。これからも大切な家族として過ごしたいです。",
+        "誕生日には、家族みんなでケーキを食べます。妹がろうそくを消すのを手伝いました。"
+      ],
+      "translations": [
+        "There are four people in my family: my father, mother, younger sister, and me. My father is a company employee and leaves home early every morning. My mother works at a hospital. My sister is a high school student and is studying for her university entrance exams.",
+        "Every day we eat dinner together as a family. My mother cooks, my father washes the dishes, and I make tea. During the meal we talk about school and work. On weekends we go to the park together.",
+        "Everyone in my family gets along well. While my sister practices the piano, I read a book. We sometimes argue, but we make up quickly. I want to keep spending time with them as my precious family.",
+        "On birthdays the whole family eats cake together. I helped my sister blow out the candles."
+      ]
+    },
+    {
+      "id": "RD-N5-00002",
+      "level": "N5",
+      "title_ja": "買い物",
+      "title_en": "Shopping",
+      "paragraphs": [
+        "今日はスーパーへ買い物に行きました。牛乳と卵とパンを買いました。牛乳は二百円、卵は百五十円、パンは三百円でした。全部で六百五十円でした。",
+        "店の中は人が多く、レジの前に長い列がありました。私は五分ほど待ちました。財布を忘れたと思いましたが、鞄の中にありました。安心しました。",
+        "家に帰って、パンと牛乳で朝ご飯を食べました。卵も茹でて塩をかけました。とてもおいしかったです。次は土曜日にまた買い物に来ようと思います。",
+        "店員さんが袋に入れてくれました。買い物の後、少し歩いて家に帰りました。"
+      ],
+      "translations": [
+        "Today I went shopping at the supermarket. I bought milk, eggs, and bread. The milk was 200 yen, the eggs 150 yen, and the bread 300 yen. In total it was 650 yen.",
+        "The store was crowded and there was a long line at the checkout. I waited about five minutes. I thought I had forgotten my wallet, but it was in my bag. I was relieved.",
+        "When I got home, I had bread and milk for breakfast. I also boiled an egg and sprinkled some salt on it. It was very delicious. I think I'll come shopping again on Saturday.",
+        "The clerk put everything in a bag. After shopping, I walked home."
+      ]
+    },
+    {
+      "id": "RD-N5-00003",
+      "level": "N5",
+      "title_ja": "学校の一日",
+      "title_en": "A Day at School",
+      "paragraphs": [
+        "私は毎日七時に起きます。朝ご飯を食べて、八時に家を出ます。学校は九時に始まります。午前中は国語と数学を勉強します。",
+        "昼ご飯は友達と一緒に食べます。食堂でカレーを頼みました。午後は英語と体育があります。体育の時間に友達とサッカーをしました。少し疲れましたが、楽しかったです。",
+        "三時半に学校が終わります。それからクラブ活動をします。私は図書委員で、本の整理をします。四時半に家に帰り、宿題をします。",
+        "宿題が終わったら、テレビを見ます。九時に寝るのが私の習慣です。"
+      ],
+      "translations": [
+        "I wake up at seven every day. After eating breakfast, I leave home at eight. School starts at nine. In the morning I study Japanese and math.",
+        "I eat lunch with my friends. I ordered curry at the school cafeteria. In the afternoon I have English and PE. In PE class I played soccer with my friends. I was a little tired, but it was fun.",
+        "School ends at three-thirty. After that I do club activities. I am on the library committee and organize the books. I get home at four-thirty and do my homework.",
+        "After finishing my homework, I watch TV. Going to bed at nine is my habit."
+      ]
+    },
+    {
+      "id": "RD-N5-00004",
+      "level": "N5",
+      "title_ja": "天気",
+      "title_en": "The Weather",
+      "paragraphs": [
+        "今日はいい天気です。空が青く、太陽が明るく照っています。朝、窓を開けると、涼しい風が入ってきました。",
+        "午後から雨が降るかもしれません。天気予報によると、三時ごろから雨の確率が高いそうです。傘を持って行こうと思います。",
+        "週末は晴れるでしょう。家族と一緒に山へ行きたいです。天気が悪ければ、家で映画を見ます。",
+        "雨の日は、窓の音を聞きながら本を読みます。晴れた日は、外で遊びたいです。"
+      ],
+      "translations": [
+        "The weather is nice today. The sky is blue and the sun is shining brightly. When I opened the window in the morning, a cool breeze came in.",
+        "It may rain in the afternoon. According to the forecast, the chance of rain is high from around three o'clock. I think I'll take an umbrella.",
+        "It will probably be sunny on the weekend. I want to go to the mountains with my family. If the weather is bad, we'll watch a movie at home.",
+        "On rainy days I read while listening to the rain at the window. On sunny days I want to play outside."
+      ]
+    },
+    {
+      "id": "RD-N5-00005",
+      "level": "N5",
+      "title_ja": "私の部屋",
+      "title_en": "My Room",
+      "paragraphs": [
+        "私の部屋は駅から近いアパートの二階にあります。部屋は狭いですが、明るくて静かです。窓から大きな木が見えます。",
+        "机の上にパソコンと本が置いてあります。ベッドの横に小さな棚があります。そこに家族の写真を置いています。",
+        "毎晩、この部屋で日本語を勉強します。疲れた時は音楽を聞きます。私にとって大切な場所です。",
+        "時々友達が遊びに来ます。その時、椅子を二つ並べてお茶を飲みます。"
+      ],
+      "translations": [
+        "My room is on the second floor of an apartment near the station. It is small, but bright and quiet. I can see a big tree from the window.",
+        "There is a computer and some books on the desk. Next to the bed there is a small shelf, where I keep a photo of my family.",
+        "Every evening I study Japanese in this room. When I'm tired, I listen to music. It is an important place for me.",
+        "Sometimes friends come over. Then we line up two chairs and drink tea together."
+      ]
+    },
+    {
+      "id": "RD-N5-00006",
+      "level": "N5",
+      "title_ja": "コンビニ",
+      "title_en": "The Convenience Store",
+      "paragraphs": [
+        "家の近くにコンビニがあります。二十四時間開いているので、夜でも買い物ができます。店員さんはいつも親切です。",
+        "昨日、おにぎりとお茶を買いました。おにぎりは温かくて、おいしかったです。レジでカードで払いました。",
+        "コンビニでは切手や切符も売っています。小さな用事がある時、とても便利です。",
+        "夜遅くに勉強して、お腹が空いた時も便利です。近くにあるので、よく利用します。"
+      ],
+      "translations": [
+        "There is a convenience store near my house. It is open twenty-four hours, so I can shop even at night. The staff are always kind.",
+        "Yesterday I bought a rice ball and some tea. The rice ball was warm and delicious. I paid by card at the counter.",
+        "Convenience stores also sell stamps and tickets. They are very convenient when I have small errands to run.",
+        "It is also convenient when I study late and get hungry. Since it is nearby, I use it often."
+      ]
+    },
+    {
+      "id": "RD-N4-00001",
+      "level": "N4",
+      "title_ja": "夏休みの旅行",
+      "title_en": "Summer Vacation Trip",
+      "paragraphs": [
+        "去年の夏休みに、家族で京都へ旅行しました。新幹線で三時間かかりました。京都では古いお寺や神社をたくさん見ました。特に金閣寺がとてもきれいでした。",
+        "夜は旅館に泊まり、おいしい京料理を食べました。部屋から庭が見えて、静かな夜でした。次の日は早く起きて、嵐山へ行きました。",
+        "竹林の道を歩いて、とても涼しかったです。川の近くでお茶を飲み、写真をたくさん撮りました。楽しい思い出になりました。",
+        "帰りには、お土産にお菓子を買いました。新幹線の窓から富士山が見えました。"
+      ],
+      "translations": [
+        "Last summer vacation I traveled to Kyoto with my family. It took three hours by Shinkansen. In Kyoto we saw many old temples and shrines. Kinkaku-ji was especially beautiful.",
+        "At night we stayed at a ryokan and ate delicious Kyoto cuisine. We could see the garden from our room, and the night was quiet. The next day we got up early and went to Arashiyama.",
+        "We walked along the bamboo grove path, and it was very cool. We drank tea near the river and took lots of photos. It became a wonderful memory.",
+        "On the way back I bought sweets as souvenirs. I could see Mount Fuji from the Shinkansen window."
+      ]
+    },
+    {
+      "id": "RD-N4-00002",
+      "level": "N4",
+      "title_ja": "アルバイト",
+      "title_en": "Part-time Job",
+      "paragraphs": [
+        "大学に入ってから、喫茶店でアルバイトを始めました。週に三日、夕方から夜まで働いています。仕事は、お客さんにコーヒーを出したり、テーブルを片付けたりすることです。",
+        "最初は大変でしたが、今は慣れて楽しくなりました。常連のお客さんと話すのが好きです。給料は毎月五万円ぐらいです。",
+        "このお金で参考書を買ったり、友達と遊びに行ったりしています。働くことの大変さと、お金の大切さを学びました。",
+        "試験の前はシフトを減らしてもらいます。仕事と勉強の両方を大切にしています。"
+      ],
+      "translations": [
+        "After entering university, I started a part-time job at a cafe. I work three days a week, from evening to night. The job involves serving coffee to customers and clearing tables.",
+        "At first it was hard, but now I'm used to it and enjoy it. I like talking with the regular customers. My salary is about 50,000 yen a month.",
+        "With this money I buy reference books and go out with friends. I have learned how hard it is to work and how important money is.",
+        "Before exams I ask for fewer shifts. I try to value both work and study."
+      ]
+    },
+    {
+      "id": "RD-N4-00003",
+      "level": "N4",
+      "title_ja": "地震のとき",
+      "title_en": "During an Earthquake",
+      "paragraphs": [
+        "先週、大きな地震がありました。私は家にいました。最初は音だけ聞こえましたが、すぐに揺れが大きくなりました。",
+        "テーブルの下に隠れて、揺れが止まるのを待ちました。停電になり、電話も使えませんでした。ニュースで被害の状況を確認しました。",
+        "幸い、私の家は壊れませんでしたが、近くの建物が壊れたそうです。防災グッズを用意しておこうと思いました。",
+        "その夜は、家族と一緒にリビングで寝ました。備蓄の水と食料を確認しました。"
+      ],
+      "translations": [
+        "Last week there was a big earthquake. I was at home. At first I only heard a sound, but soon the shaking grew stronger.",
+        "I hid under the table and waited for the shaking to stop. There was a power outage, and phones couldn't be used. I checked the damage on the news.",
+        "Fortunately, my house wasn't damaged, but I heard that a nearby building had collapsed. I decided to prepare some emergency supplies.",
+        "That night I slept in the living room with my family. We checked our stored water and food."
+      ]
+    },
+    {
+      "id": "RD-N4-00004",
+      "level": "N4",
+      "title_ja": "日本の祭り",
+      "title_en": "Festivals in Japan",
+      "paragraphs": [
+        "夏になると、日本の各地で祭りが開かれます。祭りでは、色とりどりの提灯が町を飾ります。人々は浴衣を着て、屋台の食べ物を楽しみます。",
+        "昨年、友人と地元の祭りに行きました。太鼓の音が響き、子供たちが提灯を提げて歩いていました。私は焼きりんごと氷を買いました。",
+        "夜になると、花火が上がりました。みんな「きれい」と声を上げました。祭りは日本の伝統を感じる良い機会です。",
+        "次の年も同じ場所で会おうと、友達と約束しました。祭りの写真をアルバムに残しました。"
+      ],
+      "translations": [
+        "In summer, festivals are held all over Japan. Colorful lanterns decorate the town, and people wear yukata and enjoy food from the stalls.",
+        "Last year I went to a local festival with a friend. The sound of drums echoed, and children walked carrying lanterns. I bought a baked apple and some shaved ice.",
+        "When night fell, fireworks lit up the sky. Everyone exclaimed, 'How beautiful!' Festivals are a good chance to feel Japanese tradition.",
+        "My friend and I promised to meet in the same place next year. I kept the festival photos in an album."
+      ]
+    },
+    {
+      "id": "RD-N4-00005",
+      "level": "N4",
+      "title_ja": "図書館",
+      "title_en": "The Library",
+      "paragraphs": [
+        "駅の近くに大きな図書館があります。そこには本だけでなく、新聞や雑誌もあります。静かで、勉強するのに最適な場所です。",
+        "先週、日本語の小説を借りました。最初は難しいと思いましたが、読んでいるうちに面白くなりました。三日で読み終えました。",
+        "図書館では、カードを使って本を借ります。二週間以内に返さなければなりません。時間ができたら、また行きたいです。",
+        "二階には静かな学習室があります。試験の前は、いつもそこで勉強します。"
+      ],
+      "translations": [
+        "There is a big library near the station. It has not only books but also newspapers and magazines. It is quiet and perfect for studying.",
+        "Last week I borrowed a Japanese novel. At first I thought it was difficult, but as I read on it became interesting. I finished it in three days.",
+        "At the library you borrow books with a card, and you must return them within two weeks. When I have free time, I'd like to go again.",
+        "On the second floor there is a quiet study room. Before exams I always study there."
+      ]
+    },
+    {
+      "id": "RD-N4-00006",
+      "level": "N4",
+      "title_ja": "料理",
+      "title_en": "Cooking",
+      "paragraphs": [
+        "母から料理を習いました。まず、野菜を切ります。次に、鍋で肉を炒め、それから野菜を入れます。",
+        "味付けは醤油と少しの砂糖です。母は「焦らず、ゆっくり混ぜて」と言いました。最初はうまくできませんでしたが、何度も作ると上手になりました。",
+        "今では、友達が来た時に自分で料理を作ります。「おいしい」と言われると、とても嬉しいです。",
+        "今度は、母に教えてもらった料理を作りたいです。自分で作ったご飯は、少し特別に感じます。"
+      ],
+      "translations": [
+        "I learned to cook from my mother. First, cut the vegetables. Next, fry the meat in a pan, and then add the vegetables.",
+        "The seasoning is soy sauce and a little sugar. My mother told me, 'Don't rush; stir slowly.' At first it didn't go well, but after making it many times I got better.",
+        "Now I cook for myself when friends come over. When they say it's delicious, I'm very happy.",
+        "Next time I want to cook the dish my mother taught me. Food I cook myself feels a little special."
+      ]
+    },
+    {
+      "id": "RD-N3-00001",
+      "level": "N3",
+      "title_ja": "環境問題について",
+      "title_en": "About Environmental Problems",
+      "paragraphs": [
+        "地球温暖化は、世界中で深刻な問題になっています。気温が上昇すると、氷河が溶け、海面が上昇します。その結果、低い土地や島が水に沈む危険があります。",
+        "また、異常気象が増え、農作物の収穫に影響が出ています。私たちは、省エネを心がけ、リサイクルを促進する必要があります。",
+        "一人一人の小さな行動が、大きな変化を生むと信じています。身近なことから始めることが、未来を守る第一歩です。",
+        "一人がごみを減らすだけでも、積み重なれば大きな違いになります。"
+      ],
+      "translations": [
+        "Global warming has become a serious problem worldwide. As temperatures rise, glaciers melt and sea levels rise. As a result, there is a danger that low-lying land and islands will be submerged.",
+        "Extreme weather is also increasing, affecting crop harvests. We need to be mindful of saving energy and promoting recycling.",
+        "I believe that small actions by each individual can bring about big changes. Starting with what is close to us is the first step to protecting the future.",
+        "Even if one person simply reduces trash, the accumulated effect makes a big difference."
+      ]
+    },
+    {
+      "id": "RD-N3-00002",
+      "level": "N3",
+      "title_ja": "日本の教育",
+      "title_en": "Education in Japan",
+      "paragraphs": [
+        "日本の教育制度は、六・三・三制と呼ばれています。小学校が六年間、中学校が三年間、高校が三年間です。義務教育は小学校と中学校の九年間です。",
+        "最近では、英語教育が強化され、小学校三年生から英語の授業が始まりました。また、プログラミング教育も導入され、論理的思考力を育てることが重視されています。",
+        "しかし、受験競争やいじめなど、解決すべき課題も残っています。制度を整えるだけでなく、一人一人の学生が安心して学べる環境が必要です。",
+        "外国から来る学生も増えています。異なる言葉や文化を学ぶことは、良い刺激になるはずです。"
+      ],
+      "translations": [
+        "Japan's education system is called the 6-3-3 system: six years of elementary school, three years of junior high, and three years of high school. Compulsory education covers the nine years of elementary and junior high school.",
+        "Recently, English education has been strengthened, with English classes starting in the third grade of elementary school. Programming education has also been introduced, with emphasis on developing logical thinking.",
+        "However, issues such as exam competition and bullying remain. It is necessary not only to improve the system but also to create an environment where every student can study with peace of mind.",
+        "The number of students coming from abroad is also increasing. Learning different languages and cultures should be a good stimulus."
+      ]
+    },
+    {
+      "id": "RD-N3-00003",
+      "level": "N3",
+      "title_ja": "電車の中でのマナー",
+      "title_en": "Manners on Trains",
+      "paragraphs": [
+        "日本の電車は、時間に正確で、清潔で、安全です。しかし、混雑時にはマナーが問題になります。優先席では、お年寄りや体の不自由な方に席を譲ることが大切です。",
+        "また、車内での通話は控え、携帯電話はマナーモードに設定しましょう。大きな声で話したり、音楽を大きな音で聞いたりすることは、他の乗客の迷惑になります。",
+        "みんなが気持ちよく利用できるように、一人一人が配慮する必要があります。小さな思いやりが、快適な乗り物を作ります。",
+        "混雑していない時でも、周りの人に配慮する姿勢が大切です。"
+      ],
+      "translations": [
+        "Japanese trains are punctual, clean, and safe. However, manners become an issue during crowded hours. On priority seats, it is important to give up your seat to elderly or disabled people.",
+        "Also, refrain from phone calls inside the train and set your mobile phone to silent mode. Speaking loudly or playing music at high volume disturbs other passengers.",
+        "Everyone needs to be considerate so that all can ride comfortably. Small acts of kindness make for a pleasant journey.",
+        "Even when the train is not crowded, consideration for others matters."
+      ]
+    },
+    {
+      "id": "RD-N3-00004",
+      "level": "N3",
+      "title_ja": "健康管理",
+      "title_en": "Staying Healthy",
+      "paragraphs": [
+        "最近、健康について考えることが増えました。毎日同じ時間に寝て、同じ時間に起きることが大切だと聞きました。",
+        "仕事で長時間座っているので、週に二回、駅から家まで歩いています。歩くと、気分がすっきりします。食事では、野菜を多く取るようにしています。",
+        "完璧にすることは難しいですが、できることから始めるべきです。小さな習慣が、将来の健康を守ると信じています。",
+        "忙しい時ほど、睡眠を削らないように気をつけています。健康は、毎日の積み重ねです。"
+      ],
+      "translations": [
+        "Lately I've been thinking more about health. I heard it is important to go to bed and wake up at the same time every day.",
+        "Because I sit for long hours at work, I walk from the station to my house twice a week. Walking clears my mind. I also try to eat plenty of vegetables.",
+        "It's hard to do everything perfectly, but we should start with what we can. I believe small habits protect our future health.",
+        "The busier I am, the more careful I am not to cut back on sleep. Health is built up day by day."
+      ]
+    },
+    {
+      "id": "RD-N3-00005",
+      "level": "N3",
+      "title_ja": "地域の行事",
+      "title_en": "Local Events",
+      "paragraphs": [
+        "私の町では、春に花見、秋に運動会があります。近所の人々が集まり、子供たちが走ったり、お弁当を食べたりします。",
+        "先月の運動会では、子供たちがリレーをしました。観客が大声で応援しました。私はお菓子を配る手伝いをしました。",
+        "このような行事は、町の人々の交流を深めます。忙しい毎日の中で、貴重な時間です。",
+        "子供たちの成長を見るのは、町の人にとって大きな喜びです。来年も同じ場所で集まりたいです。"
+      ],
+      "translations": [
+        "In my town there is a cherry-blossom viewing party in spring and a sports day in autumn. Neighbors gather, children run races, and everyone eats boxed lunches.",
+        "At last month's sports day, the children ran a relay race. The audience cheered loudly. I helped hand out snacks.",
+        "Events like these deepen ties among the people in town. They are precious moments in our busy daily lives.",
+        "Seeing the children grow is a great joy for the townspeople. I hope we gather in the same place next year."
+      ]
+    },
+    {
+      "id": "RD-N3-00006",
+      "level": "N3",
+      "title_ja": "日本の食文化",
+      "title_en": "Japanese Food Culture",
+      "paragraphs": [
+        "日本の食文化は、米を中心に発展してきました。ご飯は食卓の基本であり、さまざまな料理と一緒に食べられます。",
+        "代表的な料理には、寿司、天ぷら、ラーメンなどがあります。地域によって味が異なり、各地の名物が親しまれています。",
+        "最近は、海外でも日本料理が人気です。しかし、家庭では簡単な日々の食事が今も大切にされています。",
+        "家庭の味は、旅先で食べる料理より、ずっと懐かしいものです。"
+      ],
+      "translations": [
+        "Japan's food culture developed around rice. Rice is the foundation of the meal and is eaten with a wide variety of dishes.",
+        "Representative dishes include sushi, tempura, and ramen. Flavors differ by region, and local specialties are loved everywhere.",
+        "Recently, Japanese food has become popular overseas. Yet in the home, simple everyday meals are still cherished.",
+        "The taste of home is far more nostalgic than any dish eaten while traveling."
+      ]
+    },
+    {
+      "id": "RD-N2-00001",
+      "level": "N2",
+      "title_ja": "テクノロジーと仕事",
+      "title_en": "Technology and Work",
+      "paragraphs": [
+        "人工知能やロボット技術の急速な発展は、私たちの働き方を大きく変えつつあります。単純作業の多くは機械に置き換わり、人間はより創造的な仕事に集中できるようになると期待されています。",
+        "一方で、技術の進歩によって職を失う人々も出てくるため、社会的なセーフティネットの整備が急務です。教育の場でも、変化に対応できる柔軟な人材を育成することが求められています。",
+        "テクノロジーは道具であり、それを使うのはあくまで人間であることを忘れてはなりません。便利さの中でこそ、働くことの意味を考え続ける必要があります。",
+        "仕事の形が変わっても、人と人との信頼関係は変わらず重要です。"
+      ],
+      "translations": [
+        "The rapid development of AI and robotics is greatly changing the way we work. Many simple tasks are being replaced by machines, and humans are expected to focus on more creative work.",
+        "On the other hand, because some people will lose their jobs due to technological progress, building social safety nets is urgent. In education, too, there is a need to foster flexible people who can adapt to change.",
+        "Technology is a tool, and we must not forget that it is humans who use it. Especially amid convenience, we need to keep reflecting on the meaning of work.",
+        "Even as the form of work changes, trust between people remains important."
+      ]
+    },
+    {
+      "id": "RD-N2-00002",
+      "level": "N2",
+      "title_ja": "高齢化社会",
+      "title_en": "Aging Society",
+      "paragraphs": [
+        "日本は世界で最も高齢化が進んだ国の一つです。総人口が減少する中で、六十五歳以上の高齢者の割合は年々増加しています。",
+        "この状況は、社会保障制度に大きな圧力をかけています。年金や医療、介護の財源をどう確保するかが重要な課題です。",
+        "また、高齢者が健康で活躍できる社会をつくるため、生涯現役の考え方が広がっています。地域コミュニティの再構築も必要とされています。",
+        "若い世代と高齢者が互いを支え合う仕組み作りが、これからの課題です。"
+      ],
+      "translations": [
+        "Japan is one of the most aged countries in the world. As the total population declines, the proportion of people aged sixty-five and over increases year by year.",
+        "This situation puts great pressure on the social security system. How to secure funding for pensions, medical care, and nursing care is a major challenge.",
+        "At the same time, the idea of staying active for life is spreading in order to build a society where older people can stay healthy and contribute. Rebuilding local communities is also needed.",
+        "Building a system where younger and older generations support each other is the challenge ahead."
+      ]
+    },
+    {
+      "id": "RD-N2-00003",
+      "level": "N2",
+      "title_ja": "働き方改革",
+      "title_en": "Work Style Reform",
+      "paragraphs": [
+        "日本では、長時間労働が大きな社会問題でした。そこで政府は、働き方改革を進めています。残業時間を減らし、休暇を取りやすくすることが目的です。",
+        "私の会社では、金曜日は早く帰ることができます。業務の見直しにより、会議の時間も短くなりました。効率よく働くことが求められています。",
+        "一方で、職場によっては変化が遅い場所もあります。制度を形だけで終わらせず、実際に働きやすい環境を作ることが重要です。",
+        "一人一人が自分の働き方を選べる社会が、これからの理想だと考えています。"
+      ],
+      "translations": [
+        "In Japan, long working hours were a major social problem. The government is therefore promoting work style reform, aiming to reduce overtime and make it easier to take leave.",
+        "At my company, we can leave early on Fridays. Reviewing our procedures has also shortened meetings. Working efficiently is now expected.",
+        "However, some workplaces are slower to change. What matters is not to let reform remain a formality, but to create a workplace that is genuinely comfortable.",
+        "A society where each person can choose how they work is the ideal going forward."
+      ]
+    },
+    {
+      "id": "RD-N2-00004",
+      "level": "N2",
+      "title_ja": "地方移住",
+      "title_en": "Moving to the Countryside",
+      "paragraphs": [
+        "都会では家賃が高く、通勤に時間がかかります。そのため、地方へ移住する人が増えています。",
+        "地方では、自然が豊かで、食品が安いという利点があります。しかし、仕事の選択肢が少ない、公共交通が不便という課題もあります。",
+        "移住を考えるなら、まず短期間でその土地を訪ねることです。実際に住んでみて、自分に合うかどうかを確認するべきでしょう。",
+        "移住は、単なる引っ越しではなく、生活そのものを見直す機会でもあります。"
+      ],
+      "translations": [
+        "In cities, rent is high and commuting takes time. For that reason, more people are moving to rural areas.",
+        "The countryside has advantages such as abundant nature and inexpensive food. However, it also has drawbacks: fewer job options and inconvenient public transport.",
+        "If you are considering a move, first visit the area for a short stay. You should check whether it really suits you by living there for a while.",
+        "Moving is not just a change of address; it is also a chance to rethink one’s whole lifestyle."
+      ]
+    },
+    {
+      "id": "RD-N1-00001",
+      "level": "N1",
+      "title_ja": "文化の多様性",
+      "title_en": "Cultural Diversity",
+      "paragraphs": [
+        "グローバル化が進む現代において、文化の多様性を尊重することは、国際社会における重要な課題です。異なる文化背景を持つ人々が共存するためには、相互理解と寛容の精神が不可欠です。",
+        "しかし、均一化の圧力や排外主義の台頭は、多様性を脅かす要因となっています。教育やメディアを通じて、多文化共生の理念を浸透させることが求められています。",
+        "真の国際人とは、自らの文化を深く理解しつつ、他者の文化をも尊重できる人であると言えるでしょう。",
+        "対話を続けるためには、相手を変えようとせず、まず理解しようとする姿勢がいる。"
+      ],
+      "translations": [
+        "In today's globalizing world, respecting cultural diversity is a crucial issue for international society. For people with different cultural backgrounds to coexist, mutual understanding and a spirit of tolerance are indispensable.",
+        "However, pressures toward homogenization and the rise of exclusionism threaten diversity. Through education and the media, the ideal of multicultural coexistence must be deeply rooted.",
+        "A true global citizen may be said to be someone who understands their own culture deeply while also respecting the cultures of others.",
+        "To keep a dialogue going, we need the attitude of trying to understand others before trying to change them."
+      ]
+    },
+    {
+      "id": "RD-N1-00002",
+      "level": "N1",
+      "title_ja": "情報社会と人間",
+      "title_en": "Information Society and Humanity",
+      "paragraphs": [
+        "情報技術の飛躍的進歩により、私たちはかつてないほど大量の情報を瞬時に取得できるようになりました。しかし、情報の洪水の中で、真偽を見極める能力、すなわちメディアリテラシーが問われています。",
+        "また、SNSの普及は、人間関係を拡大する一方で、匿名性による誹謗中傷やプライバシー侵害といった新たな問題を生み出しています。",
+        "テクノロジーが進化しても、人間の本質的な価値観や倫理観は変わらないはずです。情報社会において、私たちは技術に使われるのではなく、技術を人間らしく使う知恵を持つべきです。",
+        "情報を選び取る力は、技術を道具として使いこなすための、最も基本的な素養である。"
+      ],
+      "translations": [
+        "Thanks to dramatic advances in information technology, we can obtain vast amounts of information instantly as never before. Yet amid this flood of information, the ability to distinguish truth from falsehood—media literacy—is being tested.",
+        "The spread of social media has expanded human relationships, while at the same time creating new problems such as anonymous defamation and privacy violations.",
+        "Even as technology evolves, essential human values and ethics should remain unchanged. In an information society, we should not be used by technology; we should have the wisdom to use it in a human way.",
+        "The ability to select information is the most basic literacy needed to use technology as a tool."
+      ]
+    },
+    {
+      "id": "RD-N1-00003",
+      "level": "N1",
+      "title_ja": "伝統と革新",
+      "title_en": "Tradition and Innovation",
+      "paragraphs": [
+        "伝統を守ることは、過去の知恵を未来へ伝える行為である。しかし、変化を拒むことは、文化を停滞させる危険も孕んでいる。",
+        "京都の老舗では、昔ながらの方法でものを作り続けながら、新しいデザインを取り入れている。伝統と革新は、決して対立するものではない。",
+        "真の継承とは、形をそのまま残すことではなく、精神を理解し、現代に合う形で表現することだと言えるだろう。",
+        "過去に学びながら未来を創る、その営みこそが文化を生かし続けるのだろう。"
+      ],
+      "translations": [
+        "Preserving tradition is the act of carrying the wisdom of the past into the future. Yet refusing change also risks bringing culture to a standstill.",
+        "Long-established shops in Kyoto keep making things by time-honored methods while adopting new designs. Tradition and innovation are by no means opposed.",
+        "True inheritance may be said to mean not keeping forms unchanged, but understanding the spirit and expressing it in a way suited to the present.",
+        "To learn from the past while creating the future—that very effort is what keeps culture alive."
+      ]
+    },
+    {
+      "id": "RD-N1-00004",
+      "level": "N1",
+      "title_ja": "言葉の力",
+      "title_en": "The Power of Words",
+      "paragraphs": [
+        "言葉は、思いを伝える道具であると同時に、人と人との関係を形作る。何気ない一言が、誰かの一日を変えることもある。",
+        "SNSで簡単に言葉を発信できる時代だが、その分、言葉の責任も重くなっている。相手の立場を想像することなく書かれた言葉は、容易に傷となる。",
+        "それでも、丁寧な言葉は静かに人を支える。言葉を慎むことは、自らの思考を深めることにもつながるのではないだろうか。",
+        "言葉を選ぶことは、自分がどんな人でありたいかを選ぶことでもある。"
+      ],
+      "translations": [
+        "Words are a tool for conveying thoughts, and at the same time they shape the relationships between people. A casual remark can change someone's entire day.",
+        "Ours is an age when anyone can publish words instantly on social media, and with that ease comes a heavier responsibility. Words written without imagining the other person's position can easily cause harm.",
+        "Even so, courteous words quietly support others. Choosing our words carefully may also be a way of deepening our own thinking.",
+        "Choosing our words is also choosing what kind of person we want to be."
+      ]
+    }
+  ]
+}

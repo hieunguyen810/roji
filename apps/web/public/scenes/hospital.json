@@ -1,0 +1,2239 @@
+{
+  "id": "hospital",
+  "name": "Hospital",
+  "nameJa": "病院",
+  "width": 960,
+  "height": 540,
+  "background": "/scenes/hospital-bg.svg",
+  "connections": [
+    {
+      "to": "street",
+      "label": "渋谷の街へ",
+      "bbox": [
+        4,
+        4,
+        140,
+        52
+      ]
+    },
+    {
+      "to": "park",
+      "label": "公園へ",
+      "bbox": [
+        810,
+        4,
+        146,
+        52
+      ]
+    },
+    {
+      "to": "station",
+      "label": "駅へ",
+      "bbox": [
+        4,
+        478,
+        140,
+        58
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "reception",
+      "label": "受付",
+      "bbox": [
+        200,
+        300,
+        500,
+        110
+      ],
+      "vocab": {
+        "word": "受付",
+        "reading": "うけつけ",
+        "meaning": "reception desk",
+        "jlpt": "N4",
+        "example": "受付で名前を書く。",
+        "examples": [
+          "受付時間は9時から5時までです。",
+          "受付で保険証を提示する。"
+        ],
+        "dialogue": [
+          {
+            "speaker": "受付",
+            "ja": "初診ですか？",
+            "en": "Is this your first visit?"
+          },
+          {
+            "speaker": "患者",
+            "ja": "はい、初めてです。",
+            "en": "Yes, it's my first time."
+          },
+          {
+            "speaker": "受付",
+            "ja": "保険証をお願いします。",
+            "en": "May I have your insurance card?"
+          }
+        ],
+        "notes": "Used at hospitals, clinics, and offices.",
+        "exampleFurigana": [
+          {
+            "ruby": "受付",
+            "key": "受付",
+            "base": "受け付け",
+            "rt": "うけつけ"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "名前",
+            "key": "名前",
+            "rt": "なまえ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "書く",
+            "key": "書く",
+            "rt": "かく"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "受付",
+              "key": "受付",
+              "base": "受け付け",
+              "rt": "うけつけ"
+            },
+            {
+              "ruby": "時間",
+              "key": "時間",
+              "rt": "じかん"
+            },
+            {
+              "ruby": "は",
+              "key": "は"
+            },
+            {
+              "ruby": "9",
+              "key": "9"
+            },
+            {
+              "ruby": "時",
+              "key": "時",
+              "rt": "じ"
+            },
+            {
+              "ruby": "から",
+              "key": "から"
+            },
+            {
+              "ruby": "5",
+              "key": "5"
+            },
+            {
+              "ruby": "時",
+              "key": "時",
+              "rt": "じ"
+            },
+            {
+              "ruby": "まで",
+              "key": "まで"
+            },
+            {
+              "ruby": "です",
+              "key": "です"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ],
+          [
+            {
+              "ruby": "受付",
+              "key": "受付",
+              "base": "受け付け",
+              "rt": "うけつけ"
+            },
+            {
+              "ruby": "で",
+              "key": "で"
+            },
+            {
+              "ruby": "保険証",
+              "key": "保険証",
+              "rt": "ほけんしょう"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "提示",
+              "key": "提示",
+              "rt": "ていじ"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "waiting-room",
+      "label": "待合室",
+      "bbox": [
+        650,
+        390,
+        250,
+        110
+      ],
+      "vocab": {
+        "word": "待合室",
+        "reading": "まちあいしつ",
+        "meaning": "waiting room",
+        "jlpt": "N3",
+        "example": "待合室で呼ばれるのを待つ。",
+        "examples": [
+          "待合室は混雑していた。",
+          "名前が呼ばれるまで待合室で待つ。"
+        ],
+        "dialogue": [
+          {
+            "speaker": "看護師",
+            "ja": "田中さん、診察室へどうぞ。",
+            "en": "Mr. Tanaka, please come to the examination room."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "待合室",
+            "key": "待合室",
+            "rt": "まちあいしつ"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "呼ば",
+            "key": "呼ば",
+            "base": "呼ぶ",
+            "rt": "よば"
+          },
+          {
+            "ruby": "れる",
+            "key": "れる"
+          },
+          {
+            "ruby": "の",
+            "key": "の"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "待つ",
+            "key": "待つ",
+            "rt": "まつ"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "待合室",
+              "key": "待合室",
+              "rt": "まちあいしつ"
+            },
+            {
+              "ruby": "は",
+              "key": "は"
+            },
+            {
+              "ruby": "混雑",
+              "key": "混雑",
+              "rt": "こんざつ"
+            },
+            {
+              "ruby": "し",
+              "key": "し",
+              "base": "為る"
+            },
+            {
+              "ruby": "て",
+              "key": "て"
+            },
+            {
+              "ruby": "い",
+              "key": "い",
+              "base": "居る"
+            },
+            {
+              "ruby": "た",
+              "key": "た"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ],
+          [
+            {
+              "ruby": "名前",
+              "key": "名前",
+              "rt": "なまえ"
+            },
+            {
+              "ruby": "が",
+              "key": "が"
+            },
+            {
+              "ruby": "呼ば",
+              "key": "呼ば",
+              "base": "呼ぶ",
+              "rt": "よば"
+            },
+            {
+              "ruby": "れる",
+              "key": "れる"
+            },
+            {
+              "ruby": "まで",
+              "key": "まで"
+            },
+            {
+              "ruby": "待合室",
+              "key": "待合室",
+              "rt": "まちあいしつ"
+            },
+            {
+              "ruby": "で",
+              "key": "で"
+            },
+            {
+              "ruby": "待つ",
+              "key": "待つ",
+              "rt": "まつ"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exam-room",
+      "label": "診察室",
+      "bbox": [
+        155,
+        210,
+        80,
+        110
+      ],
+      "vocab": {
+        "word": "診察室",
+        "reading": "しんさつしつ",
+        "meaning": "examination room",
+        "jlpt": "N3",
+        "example": "診察室で医師に診てもらう。",
+        "examples": [
+          "診察室に入ると血圧を測られた。"
+        ],
+        "dialogue": [
+          {
+            "speaker": "医師",
+            "ja": "どこが痛いですか？",
+            "en": "Where does it hurt?"
+          },
+          {
+            "speaker": "患者",
+            "ja": "頭が痛いです。",
+            "en": "I have a headache."
+          },
+          {
+            "speaker": "医師",
+            "ja": "熱はありますか？",
+            "en": "Do you have a fever?"
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "診察室",
+            "key": "診察室",
+            "rt": "しんさつしつ"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "医師",
+            "key": "医師",
+            "rt": "いし"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "診",
+            "key": "診",
+            "base": "見る",
+            "rt": "み"
+          },
+          {
+            "ruby": "て",
+            "key": "て"
+          },
+          {
+            "ruby": "もらう",
+            "key": "もらう",
+            "base": "貰う"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "診察室",
+              "key": "診察室",
+              "rt": "しんさつしつ"
+            },
+            {
+              "ruby": "に",
+              "key": "に"
+            },
+            {
+              "ruby": "入る",
+              "key": "入る",
+              "rt": "はいる"
+            },
+            {
+              "ruby": "と",
+              "key": "と"
+            },
+            {
+              "ruby": "血圧",
+              "key": "血圧",
+              "rt": "けつあつ"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "測ら",
+              "key": "測ら",
+              "base": "測る",
+              "rt": "はから"
+            },
+            {
+              "ruby": "れ",
+              "key": "れ",
+              "base": "れる"
+            },
+            {
+              "ruby": "た",
+              "key": "た"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pharmacy",
+      "label": "扉",
+      "bbox": [
+        635,
+        185,
+        60,
+        110
+      ],
+      "vocab": {
+        "word": "扉",
+        "reading": "とびら",
+        "meaning": "door",
+        "jlpt": "N4",
+        "example": "扉を開ける。",
+        "examples": [
+          "薬局で薬を受け取る。",
+          "近くの薬局で buying する。"
+        ],
+        "dialogue": [
+          {
+            "speaker": "薬剤師",
+            "ja": "お薬の説明をします。",
+            "en": "I'll explain the medicine."
+          },
+          {
+            "speaker": "薬剤師",
+            "ja": "食後に飲んでください。",
+            "en": "Please take it after meals."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "扉",
+            "key": "扉",
+            "rt": "とびら"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "開ける",
+            "key": "開ける",
+            "rt": "あける"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "薬局",
+              "key": "薬局",
+              "rt": "やっきょく"
+            },
+            {
+              "ruby": "で",
+              "key": "で"
+            },
+            {
+              "ruby": "薬",
+              "key": "薬",
+              "rt": "くすり"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "受け取る",
+              "key": "受け取る",
+              "rt": "うけとる"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ],
+          [
+            {
+              "ruby": "近く",
+              "key": "近く",
+              "rt": "ちかく"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "薬局",
+              "key": "薬局",
+              "rt": "やっきょく"
+            },
+            {
+              "ruby": "で",
+              "key": "で"
+            },
+            {
+              "ruby": "buying",
+              "key": "buying"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "stretcher",
+      "label": "天井",
+      "bbox": [
+        300,
+        0,
+        400,
+        110
+      ],
+      "vocab": {
+        "word": "天井",
+        "reading": "てんじょう",
+        "meaning": "ceiling",
+        "jlpt": "N3",
+        "example": "天井が高い。",
+        "notes": "Katakana loanword; used in emergency contexts.",
+        "exampleFurigana": [
+          {
+            "ruby": "天井",
+            "key": "天井",
+            "rt": "てんじょう"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "高い",
+            "key": "高い",
+            "rt": "たかい"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "doctor",
+      "label": "医師",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "医師",
+        "reading": "いし",
+        "meaning": "physician / doctor",
+        "jlpt": "N3",
+        "example": "医師の診断を受ける。",
+        "examples": [
+          "医師の指示に従う。",
+          "専門の医師に相談する。"
+        ],
+        "dialogue": [
+          {
+            "speaker": "医師",
+            "ja": "安静にしてください。",
+            "en": "Please rest."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "医師",
+            "key": "医師",
+            "rt": "いし"
+          },
+          {
+            "ruby": "の",
+            "key": "の"
+          },
+          {
+            "ruby": "診断",
+            "key": "診断",
+            "rt": "しんだん"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "受ける",
+            "key": "受ける",
+            "rt": "うける"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "医師",
+              "key": "医師",
+              "rt": "いし"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "指示",
+              "key": "指示",
+              "rt": "しじ"
+            },
+            {
+              "ruby": "に",
+              "key": "に"
+            },
+            {
+              "ruby": "従う",
+              "key": "従う",
+              "rt": "したがう"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ],
+          [
+            {
+              "ruby": "専門",
+              "key": "専門",
+              "rt": "せんもん"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "医師",
+              "key": "医師",
+              "rt": "いし"
+            },
+            {
+              "ruby": "に",
+              "key": "に"
+            },
+            {
+              "ruby": "相談",
+              "key": "相談",
+              "rt": "そうだん"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nurse",
+      "label": "看護師",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "看護師",
+        "reading": "かんごし",
+        "meaning": "nurse",
+        "jlpt": "N3",
+        "example": "看護師が血圧を測った。",
+        "examples": [
+          "看護師に症状を説明する。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "看護師",
+            "key": "看護師",
+            "rt": "かんごし"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "血圧",
+            "key": "血圧",
+            "rt": "けつあつ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "測っ",
+            "key": "測っ",
+            "base": "測る",
+            "rt": "はかっ"
+          },
+          {
+            "ruby": "た",
+            "key": "た"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "看護師",
+              "key": "看護師",
+              "rt": "かんごし"
+            },
+            {
+              "ruby": "に",
+              "key": "に"
+            },
+            {
+              "ruby": "症状",
+              "key": "症状",
+              "rt": "しょうじょう"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "説明",
+              "key": "説明",
+              "rt": "せつめい"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "medicine",
+      "label": "薬",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "薬",
+        "reading": "くすり",
+        "meaning": "medicine",
+        "jlpt": "N5",
+        "example": "薬を飲む。",
+        "examples": [
+          "薬を水で飲む。",
+          "薬の副作用に注意する。"
+        ],
+        "dialogue": [
+          {
+            "speaker": "患者",
+            "ja": "この薬はいつ飲みますか？",
+            "en": "When do I take this medicine?"
+          },
+          {
+            "speaker": "薬剤師",
+            "ja": "1日3回、食後です。",
+            "en": "Three times a day, after meals."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "薬",
+            "key": "薬",
+            "rt": "くすり"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "飲む",
+            "key": "飲む",
+            "rt": "のむ"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "薬",
+              "key": "薬",
+              "rt": "くすり"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "水",
+              "key": "水",
+              "rt": "みず"
+            },
+            {
+              "ruby": "で",
+              "key": "で"
+            },
+            {
+              "ruby": "飲む",
+              "key": "飲む",
+              "rt": "のむ"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ],
+          [
+            {
+              "ruby": "薬",
+              "key": "薬",
+              "rt": "くすり"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "副作用",
+              "key": "副作用",
+              "rt": "ふくさよう"
+            },
+            {
+              "ruby": "に",
+              "key": "に"
+            },
+            {
+              "ruby": "注意",
+              "key": "注意",
+              "rt": "ちゅうい"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "symptom",
+      "label": "症状",
+      "vocab": {
+        "word": "症状",
+        "reading": "しょうじょう",
+        "meaning": "symptom",
+        "jlpt": "N3",
+        "example": "症状を説明する。",
+        "examples": [
+          "症状が重い。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "症状",
+            "key": "症状",
+            "rt": "しょうじょう"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "説明",
+            "key": "説明",
+            "rt": "せつめい"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "症状",
+              "key": "症状",
+              "rt": "しょうじょう"
+            },
+            {
+              "ruby": "が",
+              "key": "が"
+            },
+            {
+              "ruby": "重い",
+              "key": "重い",
+              "rt": "おもい"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      },
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "prescription",
+      "label": "処方箋",
+      "vocab": {
+        "word": "処方箋",
+        "reading": "しょほうせん",
+        "meaning": "prescription",
+        "jlpt": "N2",
+        "example": "処方箋を持って薬局へ行く。",
+        "examples": [
+          "処方箋をもらう。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "処方箋",
+            "key": "処方箋",
+            "rt": "しょほうせん"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "持っ",
+            "key": "持っ",
+            "base": "持つ",
+            "rt": "もっ"
+          },
+          {
+            "ruby": "て",
+            "key": "て"
+          },
+          {
+            "ruby": "薬局",
+            "key": "薬局",
+            "rt": "やっきょく"
+          },
+          {
+            "ruby": "へ",
+            "key": "へ"
+          },
+          {
+            "ruby": "行く",
+            "key": "行く",
+            "rt": "いく"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "処方箋",
+              "key": "処方箋",
+              "rt": "しょほうせん"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "もらう",
+              "key": "もらう",
+              "base": "貰う"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      },
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "insurance",
+      "label": "保険証",
+      "vocab": {
+        "word": "保険証",
+        "reading": "ほけんしょう",
+        "meaning": "insurance card",
+        "jlpt": "N3",
+        "example": "保険証を見せる。",
+        "examples": [
+          "保険証を忘れた。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "保険証",
+            "key": "保険証",
+            "rt": "ほけんしょう"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "見せる",
+            "key": "見せる",
+            "rt": "みせる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "保険証",
+              "key": "保険証",
+              "rt": "ほけんしょう"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "忘れ",
+              "key": "忘れ",
+              "base": "忘れる",
+              "rt": "わすれ"
+            },
+            {
+              "ruby": "た",
+              "key": "た"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      },
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "fever",
+      "label": "熱",
+      "vocab": {
+        "word": "熱",
+        "reading": "ねつ",
+        "meaning": "fever",
+        "jlpt": "N5",
+        "example": "熱がある。",
+        "examples": [
+          "熱を測る。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "熱",
+            "key": "熱",
+            "rt": "ねつ"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "ある",
+            "key": "ある",
+            "base": "有る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "熱",
+              "key": "熱",
+              "rt": "ねつ"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "測る",
+              "key": "測る",
+              "rt": "はかる"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      },
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pain",
+      "label": "痛み",
+      "vocab": {
+        "word": "痛み",
+        "reading": "いたみ",
+        "meaning": "pain",
+        "jlpt": "N4",
+        "example": "痛みがある。",
+        "examples": [
+          "痛み止めを飲む。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "痛み",
+            "key": "痛み",
+            "rt": "いたみ"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "ある",
+            "key": "ある",
+            "base": "有る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "痛み止め",
+              "key": "痛み止め",
+              "rt": "いたみどめ"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "飲む",
+              "key": "飲む",
+              "rt": "のむ"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      },
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "story": [
+    "朝から喉が痛く、近くの病院へ行きます。受付で保険証を出すと、書類を書くように言われました。名前、住所、電話番号を丁寧に記入します。",
+    "待合室でしばらく待つと、看護師が名前を呼びました。診察室に入り、医師に症状を説明します。「熱はありませんが、痛みがあります」と言ってみます。",
+    "医師は優しくうなずき、薬の処方箋を渡してくれました。薬局でその紙を見せると、袋に入った薬をもらえます。飲む回数と時間を必ず確認しましょう。",
+    "体調が悪い日は言葉も出てこないものです。しかし、症状を伝える表現を今のうちに覚えておけば、きっと安心して診察を受けられます。"
+  ],
+  "errands": [
+    {
+      "text": "受付で登録する。",
+      "dialogue": [
+        {
+          "speaker": "受付",
+          "ja": "初診ですか？",
+          "en": "Is this your first visit?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "はい、初めてです。",
+          "en": "Yes, it's my first time."
+        },
+        {
+          "speaker": "受付",
+          "ja": "保険証をお願いします。",
+          "en": "May I have your insurance card?"
+        }
+      ]
+    },
+    {
+      "text": "医師に症状を説明する。",
+      "dialogue": [
+        {
+          "speaker": "医師",
+          "ja": "どこが痛いですか？",
+          "en": "Where does it hurt?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "頭が痛いです。",
+          "en": "I have a headache."
+        },
+        {
+          "speaker": "医師",
+          "ja": "熱はありますか？",
+          "en": "Do you have a fever?"
+        }
+      ]
+    },
+    {
+      "text": "薬局で薬を受け取る。",
+      "dialogue": [
+        {
+          "speaker": "薬剤師",
+          "ja": "お薬の説明をします。",
+          "en": "I'll explain the medicine."
+        },
+        {
+          "speaker": "薬剤師",
+          "ja": "食後に飲んでください。",
+          "en": "Please take it after meals."
+        }
+      ]
+    },
+    {
+      "text": "ここで新しい言葉を5つ覚える。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "「処方箋」とは何ですか？",
+          "en": "What is 'shohousen'?"
+        },
+        {
+          "speaker": "薬剤師",
+          "ja": "医師が書く薬の注文書です。",
+          "en": "It's a prescription written by a doctor."
+        }
+      ]
+    },
+    {
+      "text": "受付で予約を確認する。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "三時の予約をしたのですが。",
+          "en": "I have an appointment at three."
+        },
+        {
+          "speaker": "受付",
+          "ja": "お名前を教えてください。",
+          "en": "May I have your name, please?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "田中です。保険証も持っています。",
+          "en": "Tanaka. I also have my health insurance card."
+        }
+      ]
+    },
+    {
+      "text": "医師に熱があるかどうか説明する。",
+      "dialogue": [
+        {
+          "speaker": "医師",
+          "ja": "熱はありますか？",
+          "en": "Do you have a fever?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "昨日は少しありましたが、今日は下がりました。",
+          "en": "I had a slight fever yesterday, but it's gone down today."
+        },
+        {
+          "speaker": "医師",
+          "ja": "わかりました。喉を見せてください。",
+          "en": "I see. Let me look at your throat."
+        }
+      ]
+    },
+    {
+      "text": "薬局で薬の飲み方を聞く。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "この薬はいつ飲みますか？",
+          "en": "When should I take this medicine?"
+        },
+        {
+          "speaker": "薬剤師",
+          "ja": "食後、一日三回飲んでください。",
+          "en": "Take it three times a day after meals."
+        }
+      ]
+    },
+    {
+      "text": "次回の診察を予約する。",
+      "dialogue": [
+        {
+          "speaker": "医師",
+          "ja": "来週また来てください。",
+          "en": "Please come back next week."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "はい、では水曜日にお願いします。",
+          "en": "Yes, then Wednesday, please."
+        },
+        {
+          "speaker": "受付",
+          "ja": "水曜日の午前で予約しました。",
+          "en": "We've booked you for Wednesday morning."
+        }
+      ]
+    }
+  ],
+  "storyFurigana": [
+    [
+      {
+        "ruby": "朝",
+        "key": "朝",
+        "rt": "あさ"
+      },
+      {
+        "ruby": "から",
+        "key": "から"
+      },
+      {
+        "ruby": "喉",
+        "key": "喉",
+        "rt": "のど"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "痛く",
+        "key": "痛く",
+        "base": "痛い",
+        "rt": "いたく"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "近く",
+        "key": "近く",
+        "rt": "ちかく"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "病院",
+        "key": "病院",
+        "rt": "びょういん"
+      },
+      {
+        "ruby": "へ",
+        "key": "へ"
+      },
+      {
+        "ruby": "行き",
+        "key": "行き",
+        "base": "行く",
+        "rt": "いき"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "受付",
+        "key": "受付",
+        "base": "受け付け",
+        "rt": "うけつけ"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "保険証",
+        "key": "保険証",
+        "rt": "ほけんしょう"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "出す",
+        "key": "出す",
+        "rt": "だす"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "書類",
+        "key": "書類",
+        "rt": "しょるい"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "書く",
+        "key": "書く",
+        "rt": "かく"
+      },
+      {
+        "ruby": "よう",
+        "key": "よう",
+        "base": "様"
+      },
+      {
+        "ruby": "に",
+        "key": "に",
+        "base": "だ"
+      },
+      {
+        "ruby": "言わ",
+        "key": "言わ",
+        "base": "言う",
+        "rt": "いわ"
+      },
+      {
+        "ruby": "れ",
+        "key": "れ",
+        "base": "れる"
+      },
+      {
+        "ruby": "まし",
+        "key": "まし",
+        "base": "ます"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "名前",
+        "key": "名前",
+        "rt": "なまえ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "住所",
+        "key": "住所",
+        "rt": "じゅうしょ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "電話番号",
+        "key": "電話番号",
+        "rt": "でんわばんごう"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "丁寧",
+        "key": "丁寧",
+        "rt": "ていねい"
+      },
+      {
+        "ruby": "に",
+        "key": "に",
+        "base": "だ"
+      },
+      {
+        "ruby": "記入",
+        "key": "記入",
+        "rt": "きにゅう"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "待合室",
+        "key": "待合室",
+        "rt": "まちあいしつ"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "しばらく",
+        "key": "しばらく",
+        "base": "暫く"
+      },
+      {
+        "ruby": "待つ",
+        "key": "待つ",
+        "rt": "まつ"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "看護師",
+        "key": "看護師",
+        "rt": "かんごし"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "名前",
+        "key": "名前",
+        "rt": "なまえ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "呼び",
+        "key": "呼び",
+        "base": "呼ぶ",
+        "rt": "よび"
+      },
+      {
+        "ruby": "まし",
+        "key": "まし",
+        "base": "ます"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "診察室",
+        "key": "診察室",
+        "rt": "しんさつしつ"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "入り",
+        "key": "入り",
+        "base": "入る",
+        "rt": "はいり"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "医師",
+        "key": "医師",
+        "rt": "いし"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "症状",
+        "key": "症状",
+        "rt": "しょうじょう"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "説明",
+        "key": "説明",
+        "rt": "せつめい"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "熱",
+        "key": "熱",
+        "rt": "ねつ"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "あり",
+        "key": "あり",
+        "base": "有る"
+      },
+      {
+        "ruby": "ませ",
+        "key": "ませ",
+        "base": "ます"
+      },
+      {
+        "ruby": "ん",
+        "key": "ん",
+        "base": "ず"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "痛み",
+        "key": "痛み",
+        "rt": "いたみ"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "あり",
+        "key": "あり",
+        "base": "有る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "言っ",
+        "key": "言っ",
+        "base": "言う",
+        "rt": "いっ"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "み",
+        "key": "み",
+        "base": "見る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "医師",
+        "key": "医師",
+        "rt": "いし"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "優しく",
+        "key": "優しく",
+        "base": "優しい",
+        "rt": "やさしく"
+      },
+      {
+        "ruby": "うなずき",
+        "key": "うなずき",
+        "base": "頷く"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "薬",
+        "key": "薬",
+        "rt": "くすり"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "処方箋",
+        "key": "処方箋",
+        "rt": "しょほうせん"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "渡し",
+        "key": "渡し",
+        "base": "渡す",
+        "rt": "わたし"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "くれ",
+        "key": "くれ",
+        "base": "呉れる"
+      },
+      {
+        "ruby": "まし",
+        "key": "まし",
+        "base": "ます"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "薬局",
+        "key": "薬局",
+        "rt": "やっきょく"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "その",
+        "key": "その",
+        "base": "其の"
+      },
+      {
+        "ruby": "紙",
+        "key": "紙",
+        "rt": "かみ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "見せる",
+        "key": "見せる",
+        "rt": "みせる"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "袋",
+        "key": "袋",
+        "rt": "ふくろ"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "入っ",
+        "key": "入っ",
+        "base": "入る",
+        "rt": "はいっ"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "薬",
+        "key": "薬",
+        "rt": "くすり"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "もらえ",
+        "key": "もらえ",
+        "base": "貰う"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "飲む",
+        "key": "飲む",
+        "rt": "のむ"
+      },
+      {
+        "ruby": "回数",
+        "key": "回数",
+        "rt": "かいすう"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "時間",
+        "key": "時間",
+        "rt": "じかん"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "必ず",
+        "key": "必ず",
+        "rt": "かならず"
+      },
+      {
+        "ruby": "確認",
+        "key": "確認",
+        "rt": "かくにん"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "ましょう",
+        "key": "ましょう",
+        "base": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "体調",
+        "key": "体調",
+        "rt": "たいちょう"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "悪い",
+        "key": "悪い",
+        "rt": "わるい"
+      },
+      {
+        "ruby": "日",
+        "key": "日",
+        "rt": "ひ"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "言葉",
+        "key": "言葉",
+        "rt": "ことば"
+      },
+      {
+        "ruby": "も",
+        "key": "も"
+      },
+      {
+        "ruby": "出",
+        "key": "出",
+        "base": "出る",
+        "rt": "で"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "こ",
+        "key": "こ",
+        "base": "来る"
+      },
+      {
+        "ruby": "ない",
+        "key": "ない"
+      },
+      {
+        "ruby": "もの",
+        "key": "もの",
+        "base": "物"
+      },
+      {
+        "ruby": "です",
+        "key": "です"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "しかし",
+        "key": "しかし",
+        "base": "然し"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "症状",
+        "key": "症状",
+        "rt": "しょうじょう"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "伝える",
+        "key": "伝える",
+        "rt": "つたえる"
+      },
+      {
+        "ruby": "表現",
+        "key": "表現",
+        "rt": "ひょうげん"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "今",
+        "key": "今",
+        "rt": "いま"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "うち",
+        "key": "うち",
+        "base": "内"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "覚え",
+        "key": "覚え",
+        "base": "覚える",
+        "rt": "おぼえ"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "おけ",
+        "key": "おけ",
+        "base": "置く"
+      },
+      {
+        "ruby": "ば",
+        "key": "ば"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "きっと",
+        "key": "きっと",
+        "base": "急度"
+      },
+      {
+        "ruby": "安心",
+        "key": "安心",
+        "rt": "あんしん"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "診察",
+        "key": "診察",
+        "rt": "しんさつ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "受け",
+        "key": "受け",
+        "base": "受ける",
+        "rt": "うけ"
+      },
+      {
+        "ruby": "られ",
+        "key": "られ",
+        "base": "られる"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ]
+  ]
+}

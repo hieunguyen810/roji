@@ -1,0 +1,490 @@
+{
+  "metadata": {
+    "name": "Roji Explore Topics (seed)",
+    "description": "Raw seed passages for Japanese history, geography, and literature. To be enriched by scripts/generate_explore_dataset.py.",
+    "categories": ["history", "geography", "literature"],
+    "levels": ["N3", "N2", "N1"]
+  },
+  "topics": [
+    {
+      "id": "EX-HIST-00001",
+      "category": "history",
+      "subcategory": "period",
+      "level": "N3",
+      "title_ja": "縄文時代の暮らし",
+      "title_en": "Life in the Jomon Period",
+      "japanese": "縄文時代は、約一万六千年から三千年前までの時代です。人々は狩りや漁、木の実集めで生活しました。土器や石器を使い、竪穴住居に住んでいました。有名な土偶や炎のような文様の土器が残っています。この時代の文化は、自然との調和を大切にしました。",
+      "english": "The Jomon period lasted from about 16,000 to 3,000 years ago. People lived by hunting, fishing, and gathering nuts. They used pottery and stone tools and lived in pit dwellings. Famous clay figurines and flame-like patterned pottery remain. The culture of this era valued harmony with nature.",
+      "key_terms": [
+        {"term": "縄文時代", "reading": "じょうもんじだい", "meaning": "Jomon period"},
+        {"term": "土器", "reading": "どき", "meaning": "pottery"},
+        {"term": "竪穴住居", "reading": "たてあなじゅうきょ", "meaning": "pit dwelling"}
+      ],
+      "notes": "Prehistoric Japan; no written records."
+    },
+    {
+      "id": "EX-HIST-00002",
+      "category": "history",
+      "subcategory": "period",
+      "level": "N3",
+      "title_ja": "弥生時代と稲作",
+      "title_en": "The Yayoi Period and Rice Cultivation",
+      "japanese": "弥生時代は、紀元前五世紀ごろから始まりました。中国大陸や朝鮮半島から稲作の技術が伝わりました。人々は水田を作り、米を育てました。金属器も使われるようになり、社会が複雑になりました。集落には倉庫や防衛のための溝がありました。",
+      "english": "The Yayoi period began around the 5th century BCE. Rice cultivation techniques came from the Chinese continent and the Korean peninsula. People made paddy fields and grew rice. Metal tools also began to be used, and society grew more complex. Settlements had storehouses and ditches for defense.",
+      "key_terms": [
+        {"term": "弥生時代", "reading": "やよいじだい", "meaning": "Yayoi period"},
+        {"term": "稲作", "reading": "いなさく", "meaning": "rice cultivation"},
+        {"term": "水田", "reading": "すいでん", "meaning": "paddy field"}
+      ],
+      "notes": "Transition from foraging to farming."
+    },
+    {
+      "id": "EX-HIST-00003",
+      "category": "history",
+      "subcategory": "period",
+      "level": "N3",
+      "title_ja": "古墳時代の大王",
+      "title_en": "Great Kings of the Kofun Period",
+      "japanese": "古墳時代は、三世紀から七世紀ごろです。大きな前方後円墳が作られました。有力な豪族が各地を治め、やがて大王と呼ばれる存在が現れました。埴輪や武具、鏡などの副葬品が出土しています。この時代の文化は、後の日本の国家形成につながりました。",
+      "english": "The Kofun period spans the 3rd to 7th centuries. Large keyhole-shaped burial mounds were built. Powerful clan leaders ruled various regions, and eventually a figure called the Great King appeared. Haniwa figures and grave goods such as weapons and mirrors have been excavated. This era's culture led to the later formation of the Japanese state.",
+      "key_terms": [
+        {"term": "古墳時代", "reading": "こふんじだい", "meaning": "Kofun period"},
+        {"term": "前方後円墳", "reading": "ぜんぽうこうえんふん", "meaning": "keyhole-shaped kofun"},
+        {"term": "埴輪", "reading": "はにわ", "meaning": "haniwa clay figure"}
+      ],
+      "notes": "Kofun = burial mounds."
+    },
+    {
+      "id": "EX-HIST-00004",
+      "category": "history",
+      "subcategory": "period",
+      "level": "N3",
+      "title_ja": "平安時代の宮廷文化",
+      "title_en": "Court Culture of the Heian Period",
+      "japanese": "平安時代は、七九四年から一一八五年までです。京都に都が移り、貴族文化が花開きました。源氏物語や枕草子などの文学作品が生まれました。和歌や書道、香道が重んじられました。仏教も独自の発展を遂げ、平安京は文化の中心となりました。",
+      "english": "The Heian period lasted from 794 to 1185. The capital moved to Kyoto and aristocratic culture flourished. Literary works such as The Tale of Genji and The Pillow Book were born. Waka poetry, calligraphy, and incense ceremony were valued. Buddhism also developed uniquely, and Heian-kyo became the center of culture.",
+      "key_terms": [
+        {"term": "平安時代", "reading": "へいあんじだい", "meaning": "Heian period"},
+        {"term": "宮廷", "reading": "きゅうてい", "meaning": "imperial court"},
+        {"term": "和歌", "reading": "わか", "meaning": "waka poetry"}
+      ],
+      "notes": "Aristocratic culture."
+    },
+    {
+      "id": "EX-HIST-00005",
+      "category": "history",
+      "subcategory": "period",
+      "level": "N2",
+      "title_ja": "鎌倉時代と武士の政治",
+      "title_en": "The Kamakura Period and Warrior Government",
+      "japanese": "鎌倉時代は、一一八五年から一三三三年までです。源頼朝が鎌倉に幕府を開き、武士が政治の中心になりました。元寇というモンゴルの襲来を、神風が助けて退けました。禅宗が武士の心の支えとなりました。後には承久の乱で天皇方を破り、武家政治が定着しました。",
+      "english": "The Kamakura period lasted from 1185 to 1333. Minamoto no Yoritomo opened a shogunate in Kamakura, and warriors became the center of politics. During the Mongol invasions, kamikaze winds helped repel the attackers. Zen Buddhism became spiritual support for warriors. Later, the Jokyu War defeated the imperial side, and warrior government took root.",
+      "key_terms": [
+        {"term": "鎌倉時代", "reading": "かまくらじだい", "meaning": "Kamakura period"},
+        {"term": "幕府", "reading": "ばくふ", "meaning": "shogunate"},
+        {"term": "元寇", "reading": "げんこう", "meaning": "Mongol invasions"}
+      ],
+      "notes": "First warrior government."
+    },
+    {
+      "id": "EX-HIST-00006",
+      "category": "history",
+      "subcategory": "period",
+      "level": "N2",
+      "title_ja": "室町時代と禅文化",
+      "title_en": "The Muromachi Period and Zen Culture",
+      "japanese": "室町時代は、一三三六年から一五七三年までです。足利氏が室町に幕府を置きました。禅宗の影響で、茶道や華道、枯山水の庭園が発展しました。能や狂言などの舞台芸能もこの時代に形作られました。その後、応仁の乱で京都が荒れ、戦国時代へと移っていきました。",
+      "english": "The Muromachi period lasted from 1336 to 1573. The Ashikaga clan placed its shogunate in Muromachi. Under Zen influence, tea ceremony, flower arrangement, and dry landscape gardens developed. Performing arts such as Noh and Kyogen also took shape in this era. Later, the Onin War devastated Kyoto and the country moved into the Sengoku period.",
+      "key_terms": [
+        {"term": "室町時代", "reading": "むろまちじだい", "meaning": "Muromachi period"},
+        {"term": "禅", "reading": "ぜん", "meaning": "Zen"},
+        {"term": "枯山水", "reading": "かれさんすい", "meaning": "dry landscape garden"}
+      ],
+      "notes": "Zen-influenced arts."
+    },
+    {
+      "id": "EX-HIST-00007",
+      "category": "history",
+      "subcategory": "period",
+      "level": "N2",
+      "title_ja": "江戸時代の鎖国",
+      "title_en": "Sakoku in the Edo Period",
+      "japanese": "江戸時代は、一六〇三年から一八六八年までです。徳川家康が江戸に幕府を開きました。鎖国政策により、外国との交流は長崎の出島に限られました。国内では平和が続き、町人文化や浮世絵が発展しました。参勤交代や武家政治が社会を支えました。",
+      "english": "The Edo period lasted from 1603 to 1868. Tokugawa Ieyasu opened a shogunate in Edo. Under the sakoku policy, foreign interaction was limited to Dejima in Nagasaki. Peace continued domestically, and merchant culture and ukiyo-e art flourished. The sankin-kotai system and warrior government supported society.",
+      "key_terms": [
+        {"term": "江戸時代", "reading": "えどじだい", "meaning": "Edo period"},
+        {"term": "鎖国", "reading": "さこく", "meaning": "sakoku (closed country)"},
+        {"term": "浮世絵", "reading": "うきよえ", "meaning": "ukiyo-e woodblock prints"}
+      ],
+      "notes": "Over 250 years of peace."
+    },
+    {
+      "id": "EX-HIST-00008",
+      "category": "history",
+      "subcategory": "event",
+      "level": "N2",
+      "title_ja": "明治維新",
+      "title_en": "The Meiji Restoration",
+      "japanese": "明治維新は、一八六八年に始まりました。江戸幕府が倒れ、天皇中心の新しい政府が作られました。西洋の技術や制度を取り入れ、近代化が進められました。鉄道や郵便、徴兵制が導入されました。富国強兵を目標に、日本は短期間で近代国家へと変わりました。",
+      "english": "The Meiji Restoration began in 1868. The Tokugawa shogunate fell and a new government centered on the emperor was established. Western technology and systems were adopted and modernization advanced. Railways, postal services, and conscription were introduced. Aiming for a rich country and strong military, Japan transformed into a modern state in a short time.",
+      "key_terms": [
+        {"term": "明治維新", "reading": "めいじいしん", "meaning": "Meiji Restoration"},
+        {"term": "近代化", "reading": "きんだいか", "meaning": "modernization"},
+        {"term": "徴兵制", "reading": "ちょうへいせい", "meaning": "conscription"}
+      ],
+      "notes": "Rapid modernization."
+    },
+    {
+      "id": "EX-HIST-00009",
+      "category": "history",
+      "subcategory": "event",
+      "level": "N1",
+      "title_ja": "第二次世界大戦と日本",
+      "title_en": "World War II and Japan",
+      "japanese": "第二次世界大戦において、日本は枢軸国側として戦いました。真珠湾攻撃を皮切りに、太平洋戦争が拡大しました。広島と長崎に原子爆弾が投下され、多くの市民が犠牲になりました。一九四五年八月、日本は無条件降伏しました。戦後、日本は平和国家として再出発することになりました。",
+      "english": "In World War II, Japan fought on the Axis side. Starting with the attack on Pearl Harbor, the Pacific War expanded. Atomic bombs were dropped on Hiroshima and Nagasaki, and many civilians died. In August 1945, Japan surrendered unconditionally. After the war, Japan restarted as a peaceful nation.",
+      "key_terms": [
+        {"term": "第二次世界大戦", "reading": "だいにじせかいたいせん", "meaning": "World War II"},
+        {"term": "原子爆弾", "reading": "げんしばくだん", "meaning": "atomic bomb"},
+        {"term": "無条件降伏", "reading": "むじょうけんこうふく", "meaning": "unconditional surrender"}
+      ],
+      "notes": "Sensitive historical topic."
+    },
+    {
+      "id": "EX-HIST-00010",
+      "category": "history",
+      "subcategory": "event",
+      "level": "N1",
+      "title_ja": "戦後の高度経済成長",
+      "title_en": "Postwar High Economic Growth",
+      "japanese": "戦後、日本は焼け野原から復興しました。一九五〇年代後半から高度経済成長が始まりました。自動車産業や電気機器産業が世界市場で成功しました。新幹線や東京オリンピックが象徴的な出来事です。一九七三年のオイルショックまで、日本は驚異的な成長を続けました。",
+      "english": "After the war, Japan recovered from burnt-out ruins. High economic growth began in the late 1950s. The automobile and electronics industries succeeded in global markets. The Shinkansen and the Tokyo Olympics were symbolic events. Until the 1973 oil shock, Japan continued astonishing growth.",
+      "key_terms": [
+        {"term": "高度経済成長", "reading": "こうどけいざいせいちょう", "meaning": "high economic growth"},
+        {"term": "復興", "reading": "ふっこう", "meaning": "reconstruction"},
+        {"term": "新幹線", "reading": "しんかんせん", "meaning": "Shinkansen bullet train"}
+      ],
+      "notes": "Postwar miracle."
+    },
+    {
+      "id": "EX-GEO-00001",
+      "category": "geography",
+      "subcategory": "overview",
+      "level": "N3",
+      "title_ja": "日本の四つの大きな島",
+      "title_en": "Japan's Four Main Islands",
+      "japanese": "日本は四つの大きな島から成り立っています。北海道、本州、四国、九州です。本州が最も大きく、日本の中心にあります。四国は四つの県から成り、九州は火山が多い島です。北海道は広大な自然と冷涼な気候が特徴です。",
+      "english": "Japan consists of four main islands: Hokkaido, Honshu, Shikoku, and Kyushu. Honshu is the largest and sits at Japan's center. Shikoku is made up of four prefectures, and Kyushu is an island with many volcanoes. Hokkaido is characterized by vast nature and a cool climate.",
+      "key_terms": [
+        {"term": "本州", "reading": "ほんしゅう", "meaning": "Honshu"},
+        {"term": "四国", "reading": "しこく", "meaning": "Shikoku"},
+        {"term": "九州", "reading": "きゅうしゅう", "meaning": "Kyushu"}
+      ],
+      "notes": "Basic geography."
+    },
+    {
+      "id": "EX-GEO-00002",
+      "category": "geography",
+      "subcategory": "landmark",
+      "level": "N3",
+      "title_ja": "富士山",
+      "title_en": "Mount Fuji",
+      "japanese": "富士山は日本で最も高い山です。標高は三千七百七十六メートルです。静岡県と山梨県にまたがっています。美しい円錐形の山で、多くの画家や詩人に愛されてきました。夏には多くの人が登山に訪れます。",
+      "english": "Mount Fuji is Japan's highest mountain. Its elevation is 3,776 meters. It straddles Shizuoka and Yamanashi prefectures. With its beautiful conical shape, it has been loved by many painters and poets. In summer, many people visit to climb it.",
+      "key_terms": [
+        {"term": "富士山", "reading": "ふじさん", "meaning": "Mount Fuji"},
+        {"term": "標高", "reading": "ひょうこう", "meaning": "elevation"},
+        {"term": "円錐形", "reading": "えんすいけい", "meaning": "conical shape"}
+      ],
+      "notes": "Iconic landmark."
+    },
+    {
+      "id": "EX-GEO-00003",
+      "category": "geography",
+      "subcategory": "region",
+      "level": "N3",
+      "title_ja": "関東平野",
+      "title_en": "The Kanto Plain",
+      "japanese": "関東平野は、日本最大の平野です。東京や横浜、埼玉などがこの平野にあります。肥沃な土地と豊富な水に恵まれ、多くの人が住んでいます。関東地方は日本の政治と経済の中心です。江戸時代から開発が進み、現代では巨大な都市圏を形成しています。",
+      "english": "The Kanto Plain is Japan's largest plain. Tokyo, Yokohama, and Saitama are located on this plain. Blessed with fertile land and abundant water, many people live there. The Kanto region is the center of Japan's politics and economy. Developed since the Edo period, it now forms a huge metropolitan area.",
+      "key_terms": [
+        {"term": "関東平野", "reading": "かんとうへいや", "meaning": "Kanto Plain"},
+        {"term": "平野", "reading": "へいや", "meaning": "plain"},
+        {"term": "都市圏", "reading": "としけん", "meaning": "metropolitan area"}
+      ],
+      "notes": "Largest plain."
+    },
+    {
+      "id": "EX-GEO-00004",
+      "category": "geography",
+      "subcategory": "region",
+      "level": "N2",
+      "title_ja": "北海道の自然",
+      "title_en": "Nature of Hokkaido",
+      "japanese": "北海道は日本最北の島です。広大な森林や湿原、湖が広がっています。知床や大雪山など、豊かな自然が残っています。冬は雪が多く、スキーやスノーボードが盛んです。農業も盛んで、ジャガイモや乳製品が有名です。",
+      "english": "Hokkaido is Japan's northernmost island. Vast forests, wetlands, and lakes spread across it. Rich nature remains in places like Shiretoko and Daisetsuzan. In winter there is heavy snow, and skiing and snowboarding are popular. Agriculture also thrives, and potatoes and dairy products are famous.",
+      "key_terms": [
+        {"term": "北海道", "reading": "ほっかいどう", "meaning": "Hokkaido"},
+        {"term": "湿原", "reading": "しつげん", "meaning": "wetland"},
+        {"term": "乳製品", "reading": "にゅうせいひん", "meaning": "dairy products"}
+      ],
+      "notes": "Northern island."
+    },
+    {
+      "id": "EX-GEO-00005",
+      "category": "geography",
+      "subcategory": "water",
+      "level": "N2",
+      "title_ja": "瀬戸内海",
+      "title_en": "The Seto Inland Sea",
+      "japanese": "瀬戸内海は、本州、四国、九州に囲まれた穏やかな海です。多くの島が点在し、温暖な気候に恵まれています。古くから海上交通の要衝でした。近年はアートの島として知られる直島が人気です。海産物も豊富で、カキやタコが名産です。",
+      "english": "The Seto Inland Sea is a calm sea surrounded by Honshu, Shikoku, and Kyushu. Many islands are scattered about, and it enjoys a warm climate. Since ancient times it has been a key point for maritime traffic. Recently Naoshima, known as an art island, has become popular. Seafood is abundant, and oysters and octopus are local specialties.",
+      "key_terms": [
+        {"term": "瀬戸内海", "reading": "せとうちかい", "meaning": "Seto Inland Sea"},
+        {"term": "点在", "reading": "てんざい", "meaning": "scattered"},
+        {"term": "名産", "reading": "めいさん", "meaning": "local specialty"}
+      ],
+      "notes": "Inland sea."
+    },
+    {
+      "id": "EX-GEO-00006",
+      "category": "geography",
+      "subcategory": "climate",
+      "level": "N2",
+      "title_ja": "日本の気候",
+      "title_en": "Climate of Japan",
+      "japanese": "日本は南北に長く、気候が多様です。北海道は亜寒帯、沖縄は亜熱帯に属します。春には桜が咲き、秋には紅葉が楽しめます。夏は高温多湿で、冬は北日本で大雪が降ります。台風も毎年のように襲来します。",
+      "english": "Japan stretches north to south and has a diverse climate. Hokkaido belongs to the subarctic zone and Okinawa to the subtropical zone. Cherry blossoms bloom in spring and autumn leaves can be enjoyed in fall. Summers are hot and humid, and heavy snow falls in northern Japan in winter. Typhoons also strike almost every year.",
+      "key_terms": [
+        {"term": "気候", "reading": "きこう", "meaning": "climate"},
+        {"term": "亜寒帯", "reading": "あかんたい", "meaning": "subarctic zone"},
+        {"term": "紅葉", "reading": "こうよう", "meaning": "autumn leaves"}
+      ],
+      "notes": "Diverse climate."
+    },
+    {
+      "id": "EX-GEO-00007",
+      "category": "geography",
+      "subcategory": "city",
+      "level": "N2",
+      "title_ja": "京都の町",
+      "title_en": "The City of Kyoto",
+      "japanese": "京都は千年以上にわたって日本の都でした。古い寺社や庭園が数多く残っています。清水寺や金閣寺、伏見稲荷大社が有名です。碁盤の目のような街路も特徴です。伝統産業や食文化も今に受け継がれています。",
+      "english": "Kyoto was Japan's capital for over a thousand years. Many old temples and gardens remain. Kiyomizu-dera, Kinkaku-ji, and Fushimi Inari Taisha are famous. A grid-like street pattern is also characteristic. Traditional industries and food culture continue to be passed down today.",
+      "key_terms": [
+        {"term": "京都", "reading": "きょうと", "meaning": "Kyoto"},
+        {"term": "寺社", "reading": "じしゃ", "meaning": "temples and shrines"},
+        {"term": "碁盤の目", "reading": "ごばんのめ", "meaning": "grid pattern"}
+      ],
+      "notes": "Ancient capital."
+    },
+    {
+      "id": "EX-GEO-00008",
+      "category": "geography",
+      "subcategory": "city",
+      "level": "N1",
+      "title_ja": "東京と大阪の違い",
+      "title_en": "Differences Between Tokyo and Osaka",
+      "japanese": "東京と大阪は、日本の二大都市です。東京は政治と経済の中心で、江戸時代から発展しました。大阪は商業の町として栄え、食文化が豊かです。言葉のイントネーションやエスカレーターの立ち位置など、文化の違いも見られます。両都市は互いにライバル関係にあります。",
+      "english": "Tokyo and Osaka are Japan's two major cities. Tokyo is the center of politics and economy and has developed since the Edo period. Osaka prospered as a commercial town and has a rich food culture. Differences in culture can be seen, such as intonation and which side people stand on escalators. The two cities are rivals to each other.",
+      "key_terms": [
+        {"term": "二大都市", "reading": "にだいとし", "meaning": "two major cities"},
+        {"term": "イントネーション", "reading": "いんとねーしょん", "meaning": "intonation"},
+        {"term": "ライバル", "reading": "らいばる", "meaning": "rival"}
+      ],
+      "notes": "Urban comparison."
+    },
+    {
+      "id": "EX-GEO-00009",
+      "category": "geography",
+      "subcategory": "natural",
+      "level": "N1",
+      "title_ja": "日本の火山",
+      "title_en": "Volcanoes of Japan",
+      "japanese": "日本は火山列島と呼ばれ、活火山が百十以上あります。富士山や桜島、阿蘇山などが有名です。火山活動は地震や温泉、肥沃な土壌をもたらします。一方で、噴火による災害も少なくありません。日本人は火山と共生しながら生活してきました。",
+      "english": "Japan is called a volcanic archipelago, with over 110 active volcanoes. Mount Fuji, Sakurajima, and Mount Aso are famous. Volcanic activity brings earthquakes, hot springs, and fertile soil. On the other hand, disasters from eruptions are not rare. Japanese people have lived in coexistence with volcanoes.",
+      "key_terms": [
+        {"term": "火山列島", "reading": "かざんれっとう", "meaning": "volcanic archipelago"},
+        {"term": "活火山", "reading": "かっかざん", "meaning": "active volcano"},
+        {"term": "共生", "reading": "きょうせい", "meaning": "coexistence"}
+      ],
+      "notes": "Volcanic archipelago."
+    },
+    {
+      "id": "EX-GEO-00010",
+      "category": "geography",
+      "subcategory": "region",
+      "level": "N1",
+      "title_ja": "沖縄の島々",
+      "title_en": "The Islands of Okinawa",
+      "japanese": "沖縄は、日本の南西に位置する島々です。亜熱帯の気候で、サンゴ礁や美しい海が広がります。かつて琉球王国として独自の文化を築きました。三線やエイサー、紅型など、独特の伝統文化があります。現在は観光地として国内外から多くの人が訪れます。",
+      "english": "Okinawa is a group of islands located in Japan's southwest. With a subtropical climate, coral reefs and beautiful seas spread out. It once built its own culture as the Ryukyu Kingdom. Unique traditional culture such as the sanshin, eisa, and bingata exists. Today it is a tourist destination visited by many people from Japan and abroad.",
+      "key_terms": [
+        {"term": "沖縄", "reading": "おきなわ", "meaning": "Okinawa"},
+        {"term": "琉球王国", "reading": "りゅうきゅうおうこく", "meaning": "Ryukyu Kingdom"},
+        {"term": "三線", "reading": "さんしん", "meaning": "sanshin (Okinawan instrument)"}
+      ],
+      "notes": "Ryukyu culture."
+    },
+    {
+      "id": "EX-LIT-00001",
+      "category": "literature",
+      "subcategory": "form",
+      "level": "N3",
+      "title_ja": "俳句",
+      "title_en": "Haiku",
+      "japanese": "俳句は、五・七・五の十七音で表す日本の短詩です。季語を一つ入れるのが特徴です。松尾芭蕉は代表的な俳人で、「古池や蛙飛び込む水の音」が有名です。自然や季節の移ろいを簡潔に表現します。世界中で親しまれています。",
+      "english": "Haiku is a Japanese short poem expressed in seventeen syllables of five-seven-five. Including a seasonal word is characteristic. Matsuo Basho is a representative haiku poet, famous for 'An old pond / a frog jumps in / the sound of water.' It expresses nature and the changing of seasons concisely. It is loved around the world.",
+      "key_terms": [
+        {"term": "俳句", "reading": "はいく", "meaning": "haiku"},
+        {"term": "季語", "reading": "きご", "meaning": "seasonal word"},
+        {"term": "松尾芭蕉", "reading": "まつおばしょう", "meaning": "Matsuo Basho"}
+      ],
+      "notes": "Short poetic form."
+    },
+    {
+      "id": "EX-LIT-00002",
+      "category": "literature",
+      "subcategory": "work",
+      "level": "N3",
+      "title_ja": "源氏物語",
+      "title_en": "The Tale of Genji",
+      "japanese": "源氏物語は、紫式部が書いた長編物語です。平安時代の宮廷生活を描いています。光源氏の生涯と恋愛が中心の物語です。世界最古の長編小説とも言われています。日本語の美しさと心理描写が高く評価されています。",
+      "english": "The Tale of Genji is a long novel written by Murasaki Shikibu. It depicts court life in the Heian period. The story centers on the life and romances of Hikaru Genji. It is also called the world's oldest novel. Its beautiful Japanese and psychological depiction are highly valued.",
+      "key_terms": [
+        {"term": "源氏物語", "reading": "げんじものがたり", "meaning": "Tale of Genji"},
+        {"term": "紫式部", "reading": "むらさきしきぶ", "meaning": "Murasaki Shikibu"},
+        {"term": "光源氏", "reading": "ひかるげんじ", "meaning": "Hikaru Genji"}
+      ],
+      "notes": "Classic novel."
+    },
+    {
+      "id": "EX-LIT-00003",
+      "category": "literature",
+      "subcategory": "work",
+      "level": "N3",
+      "title_ja": "万葉集",
+      "title_en": "Manyoshu",
+      "japanese": "万葉集は、日本最古の歌集です。八世紀に編まれました。天皇から農民まで、さまざまな身分の人の歌が集められています。素朴で力強い表現が特徴です。後の和歌文学の基礎となりました。",
+      "english": "Manyoshu is Japan's oldest poetry collection. It was compiled in the 8th century. Poems by people of various statuses, from emperors to farmers, are gathered. Simple and powerful expression is characteristic. It became the foundation of later waka literature.",
+      "key_terms": [
+        {"term": "万葉集", "reading": "まんようしゅう", "meaning": "Manyoshu"},
+        {"term": "歌集", "reading": "かしゅう", "meaning": "poetry collection"},
+        {"term": "身分", "reading": "みぶん", "meaning": "social status"}
+      ],
+      "notes": "Oldest poetry anthology."
+    },
+    {
+      "id": "EX-LIT-00004",
+      "category": "literature",
+      "subcategory": "author",
+      "level": "N2",
+      "title_ja": "夏目漱石",
+      "title_en": "Natsume Soseki",
+      "japanese": "夏目漱石は、明治から大正時代の小説家です。「吾輩は猫である」や「坊っちゃん」が有名です。東京帝国大学で英文学を教えました。人間の心理や社会の変化を鋭く描きました。千円札の肖像にも使われました。",
+      "english": "Natsume Soseki is a novelist of the Meiji and Taisho eras. 'I Am a Cat' and 'Botchan' are famous. He taught English literature at Tokyo Imperial University. He sharply depicted human psychology and social change. His portrait was also used on the thousand-yen bill.",
+      "key_terms": [
+        {"term": "夏目漱石", "reading": "なつめそうせき", "meaning": "Natsume Soseki"},
+        {"term": "吾輩は猫である", "reading": "わがはいはねこである", "meaning": "I Am a Cat"},
+        {"term": "坊っちゃん", "reading": "ぼっちゃん", "meaning": "Botchan"}
+      ],
+      "notes": "Meiji-era novelist."
+    },
+    {
+      "id": "EX-LIT-00005",
+      "category": "literature",
+      "subcategory": "author",
+      "level": "N2",
+      "title_ja": "芥川龍之介",
+      "title_en": "Akutagawa Ryunosuke",
+      "japanese": "芥川龍之介は、大正時代の短編作家です。「羅生門」や「蜘蛛の糸」が代表作です。人間のエゴや道徳を問う作品が多いです。芥川賞は彼の名にちなんで創設されました。短い作品の中に深いテーマが込められています。",
+      "english": "Akutagawa Ryunosuke is a short story writer of the Taisho era. 'Rashomon' and 'The Spider's Thread' are representative works. Many of his works question human ego and morality. The Akutagawa Prize was established in his name. Deep themes are contained within short works.",
+      "key_terms": [
+        {"term": "芥川龍之介", "reading": "あくたがわりゅうのすけ", "meaning": "Akutagawa Ryunosuke"},
+        {"term": "羅生門", "reading": "らしょうもん", "meaning": "Rashomon"},
+        {"term": "蜘蛛の糸", "reading": "くものいと", "meaning": "The Spider's Thread"}
+      ],
+      "notes": "Short story master."
+    },
+    {
+      "id": "EX-LIT-00006",
+      "category": "literature",
+      "subcategory": "author",
+      "level": "N2",
+      "title_ja": "川端康成と雪国",
+      "title_en": "Kawabata Yasunari and Snow Country",
+      "japanese": "川端康成は、ノーベル文学賞を受賞した作家です。「雪国」や「千羽鶴」が有名です。日本の美意識や無常観を繊細に描きました。雪国は、温泉町を舞台にした恋の物語です。川端の文体は詩的で余韻を残します。",
+      "english": "Kawabata Yasunari is a writer who won the Nobel Prize in Literature. 'Snow Country' and 'Thousand Cranes' are famous. He delicately depicted Japanese aesthetics and a sense of impermanence. Snow Country is a love story set in a hot spring town. Kawabata's style is poetic and leaves a lingering resonance.",
+      "key_terms": [
+        {"term": "川端康成", "reading": "かわばたやすなり", "meaning": "Kawabata Yasunari"},
+        {"term": "雪国", "reading": "ゆきぐに", "meaning": "Snow Country"},
+        {"term": "無常観", "reading": "むじょうかん", "meaning": "sense of impermanence"}
+      ],
+      "notes": "Nobel laureate."
+    },
+    {
+      "id": "EX-LIT-00007",
+      "category": "literature",
+      "subcategory": "author",
+      "level": "N2",
+      "title_ja": "三島由紀夫",
+      "title_en": "Mishima Yukio",
+      "japanese": "三島由紀夫は、戦後を代表する作家です。「金閣寺」や「潮騒」が代表作です。美と死、伝統と近代の対立をテーマにしました。演劇や映画にも関わりました。一九七〇年に自衛隊駐屯地で割腹自殺し、大きな衝撃を与えました。",
+      "english": "Mishima Yukio is a representative writer of the postwar era. 'The Temple of the Golden Pavilion' and 'The Sound of Waves' are representative works. He themed beauty and death, and the conflict between tradition and modernity. He was also involved in theater and film. In 1970 he committed ritual suicide at a Self-Defense Forces camp, causing great shock.",
+      "key_terms": [
+        {"term": "三島由紀夫", "reading": "みしまゆきお", "meaning": "Mishima Yukio"},
+        {"term": "金閣寺", "reading": "きんかくじ", "meaning": "Temple of the Golden Pavilion"},
+        {"term": "割腹自殺", "reading": "かっぷくじさつ", "meaning": "ritual suicide (seppuku)"}
+      ],
+      "notes": "Postwar author."
+    },
+    {
+      "id": "EX-LIT-00008",
+      "category": "literature",
+      "subcategory": "author",
+      "level": "N1",
+      "title_ja": "村上春樹",
+      "title_en": "Murakami Haruki",
+      "japanese": "村上春樹は、現代日本を代表する小説家です。「ノルウェイの森」や「1Q84」が世界中で読まれています。ジャズやポップカルチャーを作品に取り入れました。孤独や喪失、記憶をテーマにすることが多いです。多くの言語に翻訳され、国際的な人気を誇ります。",
+      "english": "Murakami Haruki is a novelist representative of contemporary Japan. 'Norwegian Wood' and '1Q84' are read worldwide. He incorporates jazz and pop culture into his works. Themes of loneliness, loss, and memory are common. Translated into many languages, he enjoys international popularity.",
+      "key_terms": [
+        {"term": "村上春樹", "reading": "むらかみはるき", "meaning": "Murakami Haruki"},
+        {"term": "ノルウェイの森", "reading": "のるうぇいのもり", "meaning": "Norwegian Wood"},
+        {"term": "喪失", "reading": "そうしつ", "meaning": "loss"}
+      ],
+      "notes": "Contemporary novelist."
+    },
+    {
+      "id": "EX-LIT-00009",
+      "category": "literature",
+      "subcategory": "form",
+      "level": "N1",
+      "title_ja": "短歌",
+      "title_en": "Tanka",
+      "japanese": "短歌は、五・七・五・七・七の三十一音から成る日本の定型詩です。万葉集や古今和歌集に多くの短歌が収められています。恋や自然、人生の感情を表すのに適しています。現代でも短歌結社や歌会が盛んに開かれています。俳句よりも長い分、情景描写が豊かです。",
+      "english": "Tanka is a fixed-form Japanese poem of thirty-one syllables in five-seven-five-seven-seven. Many tanka are collected in the Manyoshu and Kokin Wakashu. It is suited to expressing love, nature, and emotions of life. Even today, tanka groups and poetry gatherings are actively held. Being longer than haiku, it allows richer scene description.",
+      "key_terms": [
+        {"term": "短歌", "reading": "たんか", "meaning": "tanka"},
+        {"term": "定型詩", "reading": "ていけいし", "meaning": "fixed-form poem"},
+        {"term": "古今和歌集", "reading": "こきんわかしゅう", "meaning": "Kokin Wakashu"}
+      ],
+      "notes": "Longer poetic form."
+    },
+    {
+      "id": "EX-LIT-00010",
+      "category": "literature",
+      "subcategory": "overview",
+      "level": "N1",
+      "title_ja": "現代日本文学",
+      "title_en": "Contemporary Japanese Literature",
+      "japanese": "現代日本文学は、戦後から現在までを指します。大江健三郎や村上春樹、吉本ばなななど、国際的に知られる作家がいます。テーマは多様で、アイデンティティや都市生活、災害などが描かれます。翻訳を通じて海外の読者にも届いています。文学賞も毎年数多く発表されています。",
+      "english": "Contemporary Japanese literature refers to the period from postwar to the present. There are internationally known writers such as Kenzaburo Oe, Haruki Murakami, and Banana Yoshimoto. Themes are diverse, depicting identity, urban life, and disasters. Through translation it reaches readers overseas. Many literary prizes are announced every year.",
+      "key_terms": [
+        {"term": "現代日本文学", "reading": "げんだいにほんぶんがく", "meaning": "contemporary Japanese literature"},
+        {"term": "アイデンティティ", "reading": "あいでんてぃてぃ", "meaning": "identity"},
+        {"term": "文学賞", "reading": "ぶんがくしょう", "meaning": "literary prize"}
+      ],
+      "notes": "Postwar to present."
+    }
+  ]
+}

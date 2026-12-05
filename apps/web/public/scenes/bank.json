@@ -1,0 +1,2266 @@
+{
+  "id": "bank",
+  "name": "Bank",
+  "nameJa": "銀行",
+  "width": 960,
+  "height": 540,
+  "background": "/scenes/bank-bg.svg",
+  "connections": [
+    {
+      "to": "street",
+      "label": "渋谷の街へ",
+      "bbox": [
+        4,
+        4,
+        140,
+        52
+      ]
+    },
+    {
+      "to": "office",
+      "label": "会社へ",
+      "bbox": [
+        406,
+        4,
+        148,
+        52
+      ]
+    },
+    {
+      "to": "postoffice",
+      "label": "郵便局へ",
+      "bbox": [
+        810,
+        4,
+        146,
+        52
+      ]
+    },
+    {
+      "to": "station",
+      "label": "駅へ",
+      "bbox": [
+        4,
+        478,
+        140,
+        58
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "counter",
+      "label": "窓口",
+      "bbox": [
+        150,
+        330,
+        650,
+        170
+      ],
+      "vocab": {
+        "word": "窓口",
+        "reading": "まどぐち",
+        "meaning": "service counter / teller window",
+        "jlpt": "N3",
+        "example": "窓口でお金を引き出す。",
+        "examples": [
+          "窓口で口座を開設する。",
+          "窓口は2番をご利用ください。"
+        ],
+        "dialogue": [
+          {
+            "speaker": "行員",
+            "ja": "いらっしゃいませ。ご用件は？",
+            "en": "Welcome. How may I help you?"
+          },
+          {
+            "speaker": "客",
+            "ja": "10万円を引き出したいです。",
+            "en": "I'd like to withdraw 100,000 yen."
+          },
+          {
+            "speaker": "行員",
+            "ja": "キャッシュカードと身分証明書をお願いします。",
+            "en": "Please show your cash card and ID."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "窓口",
+            "key": "窓口",
+            "rt": "まどぐち"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "お金",
+            "key": "お金",
+            "rt": "おかね"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "引き出す",
+            "key": "引き出す",
+            "rt": "ひきだす"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "窓口",
+              "key": "窓口",
+              "rt": "まどぐち"
+            },
+            {
+              "ruby": "で",
+              "key": "で"
+            },
+            {
+              "ruby": "口座",
+              "key": "口座",
+              "rt": "こうざ"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "開設",
+              "key": "開設",
+              "rt": "かいせつ"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ],
+          [
+            {
+              "ruby": "窓口",
+              "key": "窓口",
+              "rt": "まどぐち"
+            },
+            {
+              "ruby": "は",
+              "key": "は"
+            },
+            {
+              "ruby": "2",
+              "key": "2"
+            },
+            {
+              "ruby": "番",
+              "key": "番",
+              "rt": "ばん"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "ご",
+              "key": "ご",
+              "base": "御"
+            },
+            {
+              "ruby": "利用",
+              "key": "利用",
+              "rt": "りよう"
+            },
+            {
+              "ruby": "ください",
+              "key": "ください",
+              "base": "下さる"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "atm",
+      "label": "ATM",
+      "bbox": [
+        285,
+        200,
+        405,
+        135
+      ],
+      "vocab": {
+        "word": "ATM",
+        "reading": "エーティーエム",
+        "meaning": "ATM",
+        "jlpt": "N4",
+        "example": "ATMでお金を下ろす。",
+        "examples": [
+          "ATMの利用時間は6時から23時です。",
+          "ATMで振込をする。"
+        ],
+        "dialogue": [
+          {
+            "speaker": "ATM",
+            "ja": "暗証番号を入力してください。",
+            "en": "Please enter your PIN."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "ATM",
+            "key": "ATM"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "お金",
+            "key": "お金",
+            "rt": "おかね"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "下ろす",
+            "key": "下ろす",
+            "rt": "おろす"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "ATM",
+              "key": "ATM"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "利用",
+              "key": "利用",
+              "rt": "りよう"
+            },
+            {
+              "ruby": "時間",
+              "key": "時間",
+              "rt": "じかん"
+            },
+            {
+              "ruby": "は",
+              "key": "は"
+            },
+            {
+              "ruby": "6",
+              "key": "6"
+            },
+            {
+              "ruby": "時",
+              "key": "時",
+              "rt": "じ"
+            },
+            {
+              "ruby": "から",
+              "key": "から"
+            },
+            {
+              "ruby": "23",
+              "key": "23"
+            },
+            {
+              "ruby": "時",
+              "key": "時",
+              "rt": "じ"
+            },
+            {
+              "ruby": "です",
+              "key": "です"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ],
+          [
+            {
+              "ruby": "ATM",
+              "key": "ATM"
+            },
+            {
+              "ruby": "で",
+              "key": "で"
+            },
+            {
+              "ruby": "振込",
+              "key": "振込",
+              "base": "振り込み",
+              "rt": "ふりこみ"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "vault",
+      "label": "金庫",
+      "bbox": [
+        765,
+        215,
+        125,
+        155
+      ],
+      "vocab": {
+        "word": "金庫",
+        "reading": "きんこ",
+        "meaning": "safe / vault",
+        "jlpt": "N2",
+        "example": "金庫に現金を保管する。",
+        "examples": [
+          "金庫の暗証番号を忘れた。"
+        ],
+        "notes": "Also used metaphorically for a secure place.",
+        "exampleFurigana": [
+          {
+            "ruby": "金庫",
+            "key": "金庫",
+            "rt": "きんこ"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "現金",
+            "key": "現金",
+            "rt": "げんきん"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "保管",
+            "key": "保管",
+            "rt": "ほかん"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "金庫",
+              "key": "金庫",
+              "rt": "きんこ"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "暗証",
+              "key": "暗証",
+              "rt": "あんしょう"
+            },
+            {
+              "ruby": "番号",
+              "key": "番号",
+              "rt": "ばんごう"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "忘れ",
+              "key": "忘れ",
+              "base": "忘れる",
+              "rt": "わすれ"
+            },
+            {
+              "ruby": "た",
+              "key": "た"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exchange",
+      "label": "扉",
+      "bbox": [
+        150,
+        215,
+        90,
+        130
+      ],
+      "vocab": {
+        "word": "扉",
+        "reading": "とびら",
+        "meaning": "door",
+        "jlpt": "N4",
+        "example": "扉を開ける。",
+        "examples": [
+          "ドルを円に両替する。",
+          "両替手数料がかかる。"
+        ],
+        "dialogue": [
+          {
+            "speaker": "客",
+            "ja": "100ドルを円に両替したいです。",
+            "en": "I'd like to exchange 100 dollars to yen."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "扉",
+            "key": "扉",
+            "rt": "とびら"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "開ける",
+            "key": "開ける",
+            "rt": "あける"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "ドル",
+              "key": "ドル"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "円",
+              "key": "円",
+              "rt": "えん"
+            },
+            {
+              "ruby": "に",
+              "key": "に"
+            },
+            {
+              "ruby": "両替",
+              "key": "両替",
+              "rt": "りょうがえ"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ],
+          [
+            {
+              "ruby": "両替",
+              "key": "両替",
+              "rt": "りょうがえ"
+            },
+            {
+              "ruby": "手数料",
+              "key": "手数料",
+              "rt": "てすうりょう"
+            },
+            {
+              "ruby": "が",
+              "key": "が"
+            },
+            {
+              "ruby": "かかる",
+              "key": "かかる",
+              "base": "掛かる"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "deposit",
+      "label": "預金",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "預金",
+        "reading": "よきん",
+        "meaning": "deposit / savings",
+        "jlpt": "N2",
+        "example": "銀行に預金する。",
+        "examples": [
+          "定期預金の金利が下がった。",
+          "預金残高を確認する。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "銀行",
+            "key": "銀行",
+            "rt": "ぎんこう"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "預金",
+            "key": "預金",
+            "rt": "よきん"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "定期預金",
+              "key": "定期預金",
+              "rt": "ていきよきん"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "金利",
+              "key": "金利",
+              "rt": "きんり"
+            },
+            {
+              "ruby": "が",
+              "key": "が"
+            },
+            {
+              "ruby": "下がっ",
+              "key": "下がっ",
+              "base": "下がる",
+              "rt": "さがっ"
+            },
+            {
+              "ruby": "た",
+              "key": "た"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ],
+          [
+            {
+              "ruby": "預金",
+              "key": "預金",
+              "rt": "よきん"
+            },
+            {
+              "ruby": "残高",
+              "key": "残高",
+              "rt": "ざんだか"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "確認",
+              "key": "確認",
+              "rt": "かくにん"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "withdraw",
+      "label": "引き出し",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "引き出し",
+        "reading": "ひきだし",
+        "meaning": "withdrawal",
+        "jlpt": "N3",
+        "example": "ATMで引き出しをする。",
+        "examples": [
+          "引き出し限度額は10万円です。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "ATM",
+            "key": "ATM"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "引き出し",
+            "key": "引き出し",
+            "rt": "ひきだし"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "引き出し",
+              "key": "引き出し",
+              "base": "引き出す",
+              "rt": "ひきだし"
+            },
+            {
+              "ruby": "限度額",
+              "key": "限度額",
+              "rt": "げんどがく"
+            },
+            {
+              "ruby": "は",
+              "key": "は"
+            },
+            {
+              "ruby": "10",
+              "key": "10"
+            },
+            {
+              "ruby": "万",
+              "key": "万",
+              "rt": "まん"
+            },
+            {
+              "ruby": "円",
+              "key": "円",
+              "rt": "えん"
+            },
+            {
+              "ruby": "です",
+              "key": "です"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "transfer",
+      "label": "振込",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "振込",
+        "reading": "ふりこみ",
+        "meaning": "bank transfer",
+        "jlpt": "N3",
+        "example": "家賃を銀行振込で払う。",
+        "examples": [
+          "振込手数料は330円です。",
+          "振込先の口座番号を確認する。"
+        ],
+        "dialogue": [
+          {
+            "speaker": "客",
+            "ja": "この口座に振込をお願いします。",
+            "en": "Please transfer to this account."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "家賃",
+            "key": "家賃",
+            "rt": "やちん"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "銀行",
+            "key": "銀行",
+            "rt": "ぎんこう"
+          },
+          {
+            "ruby": "振込",
+            "key": "振込",
+            "base": "振り込み",
+            "rt": "ふりこみ"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "払う",
+            "key": "払う",
+            "rt": "はらう"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "振込",
+              "key": "振込",
+              "base": "振り込み",
+              "rt": "ふりこみ"
+            },
+            {
+              "ruby": "手数料",
+              "key": "手数料",
+              "rt": "てすうりょう"
+            },
+            {
+              "ruby": "は",
+              "key": "は"
+            },
+            {
+              "ruby": "330",
+              "key": "330"
+            },
+            {
+              "ruby": "円",
+              "key": "円",
+              "rt": "えん"
+            },
+            {
+              "ruby": "です",
+              "key": "です"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ],
+          [
+            {
+              "ruby": "振込",
+              "key": "振込",
+              "base": "振り込み",
+              "rt": "ふりこみ"
+            },
+            {
+              "ruby": "先",
+              "key": "先",
+              "rt": "さき"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "口座番号",
+              "key": "口座番号",
+              "rt": "こうざばんごう"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "確認",
+              "key": "確認",
+              "rt": "かくにん"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bankbook",
+      "label": "通帳",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "通帳",
+        "reading": "つうちょう",
+        "meaning": "bankbook / passbook",
+        "jlpt": "N3",
+        "example": "通帳に記帳する。",
+        "examples": [
+          "通帳をなくした。",
+          "通帳の残高を確認する。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "通帳",
+            "key": "通帳",
+            "rt": "つうちょう"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "記帳",
+            "key": "記帳",
+            "rt": "きちょう"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "通帳",
+              "key": "通帳",
+              "rt": "つうちょう"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "なくし",
+              "key": "なくし",
+              "base": "無くす"
+            },
+            {
+              "ruby": "た",
+              "key": "た"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ],
+          [
+            {
+              "ruby": "通帳",
+              "key": "通帳",
+              "rt": "つうちょう"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "残高",
+              "key": "残高",
+              "rt": "ざんだか"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "確認",
+              "key": "確認",
+              "rt": "かくにん"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "account",
+      "label": "口座",
+      "vocab": {
+        "word": "口座",
+        "reading": "こうざ",
+        "meaning": "account",
+        "jlpt": "N3",
+        "example": "口座を開設する。",
+        "examples": [
+          "口座番号を確認する。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "口座",
+            "key": "口座",
+            "rt": "こうざ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "開設",
+            "key": "開設",
+            "rt": "かいせつ"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "口座番号",
+              "key": "口座番号",
+              "rt": "こうざばんごう"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "確認",
+              "key": "確認",
+              "rt": "かくにん"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      },
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "cashcard",
+      "label": "キャッシュカード",
+      "vocab": {
+        "word": "キャッシュカード",
+        "reading": "きゃっしゅかーど",
+        "meaning": "cash card",
+        "jlpt": "N4",
+        "example": "キャッシュカードを使う。",
+        "examples": [
+          "キャッシュカードを挿入する。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "キャッシュ",
+            "key": "キャッシュ"
+          },
+          {
+            "ruby": "カード",
+            "key": "カード"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "使う",
+            "key": "使う",
+            "rt": "つかう"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "キャッシュ",
+              "key": "キャッシュ"
+            },
+            {
+              "ruby": "カード",
+              "key": "カード"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "挿入",
+              "key": "挿入",
+              "rt": "そうにゅう"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      },
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "interest",
+      "label": "金利",
+      "vocab": {
+        "word": "金利",
+        "reading": "きんり",
+        "meaning": "interest rate",
+        "jlpt": "N2",
+        "example": "金利が下がる。",
+        "examples": [
+          "金利を確認する。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "金利",
+            "key": "金利",
+            "rt": "きんり"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "下がる",
+            "key": "下がる",
+            "rt": "さがる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "金利",
+              "key": "金利",
+              "rt": "きんり"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "確認",
+              "key": "確認",
+              "rt": "かくにん"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      },
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "loan",
+      "label": "ローン",
+      "vocab": {
+        "word": "ローン",
+        "reading": "ろーん",
+        "meaning": "loan",
+        "jlpt": "N2",
+        "example": "ローンを組む。",
+        "examples": [
+          " housing ローンを返済する。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "ローン",
+            "key": "ローン"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "組む",
+            "key": "組む",
+            "rt": "くむ"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "housing",
+              "key": "housing"
+            },
+            {
+              "ruby": "ローン",
+              "key": "ローン"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "返済",
+              "key": "返済",
+              "rt": "へんさい"
+            },
+            {
+              "ruby": "する",
+              "key": "する",
+              "base": "為る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      },
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "balance",
+      "label": "残高",
+      "vocab": {
+        "word": "残高",
+        "reading": "ざんだか",
+        "meaning": "balance",
+        "jlpt": "N3",
+        "example": "残高を確認する。",
+        "examples": [
+          "残高が足りない。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "残高",
+            "key": "残高",
+            "rt": "ざんだか"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "確認",
+            "key": "確認",
+            "rt": "かくにん"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "残高",
+              "key": "残高",
+              "rt": "ざんだか"
+            },
+            {
+              "ruby": "が",
+              "key": "が"
+            },
+            {
+              "ruby": "足り",
+              "key": "足り",
+              "base": "足りる",
+              "rt": "たり"
+            },
+            {
+              "ruby": "ない",
+              "key": "ない"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      },
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "story": [
+    "金曜日の午前、銀行の窓口に着きました。番号札を取って待つ間、金庫や両替の看板を眺めます。銀行では、数字と丁寧な言葉が特に大切です。",
+    "窓口で「お金を引き出したいのですが」と言うと、係の人が書類を渡してくれました。キャッシュカードと通帳を出して、金額を確認します。",
+    "ATMでは残高を調べたり、振込をしたりできます。海外から来た私は、100ドルを円に両替してもらいました。金利や手数料についても聞いてみましょう。",
+    "お金に関する会話は緊張しますが、ゆっくり話せば大丈夫です。口座、預金、残高といった言葉を覚えれば、銀行での手続きはぐっと簡単になります。"
+  ],
+  "errands": [
+    {
+      "text": "窓口でお金を引き出す。",
+      "dialogue": [
+        {
+          "speaker": "行員",
+          "ja": "いらっしゃいませ。ご用件は？",
+          "en": "Welcome. How may I help you?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "10万円を引き出したいです。",
+          "en": "I'd like to withdraw 100,000 yen."
+        },
+        {
+          "speaker": "行員",
+          "ja": "キャッシュカードと身分証明書をお願いします。",
+          "en": "Please show your cash card and ID."
+        }
+      ]
+    },
+    {
+      "text": "ATMで残高を確認する。",
+      "dialogue": [
+        {
+          "speaker": "ATM",
+          "ja": "暗証番号を入力してください。",
+          "en": "Please enter your PIN."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "残高照会を選びます。",
+          "en": "I select balance inquiry."
+        },
+        {
+          "speaker": "ATM",
+          "ja": "残高は5万円です。",
+          "en": "Your balance is 50,000 yen."
+        }
+      ]
+    },
+    {
+      "text": "100ドルを円に両替する。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "100ドルを円に両替したいです。",
+          "en": "I'd like to exchange 100 dollars to yen."
+        },
+        {
+          "speaker": "行員",
+          "ja": "レートは1ドル150円です。",
+          "en": "The rate is 150 yen per dollar."
+        }
+      ]
+    },
+    {
+      "text": "ここで新しい言葉を5つ覚える。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "「振込」と「送金」の違いは？",
+          "en": "What's the difference between 'furikomi' and 'soukin'?"
+        },
+        {
+          "speaker": "行員",
+          "ja": "ほぼ同じ意味です。",
+          "en": "They mean almost the same thing."
+        }
+      ]
+    },
+    {
+      "text": "金利について質問する。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "この預金の金利はどのくらいですか？",
+          "en": "What is the interest rate on this deposit?"
+        },
+        {
+          "speaker": "行員",
+          "ja": "年率で零点五パーセントです。",
+          "en": "It is 0.5 percent per year."
+        }
+      ]
+    },
+    {
+      "text": "振込の書類を書く。",
+      "dialogue": [
+        {
+          "speaker": "行員",
+          "ja": "振込用紙に受取人の名前を書いてください。",
+          "en": "Please write the recipient's name on the transfer form."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "口座番号も必要ですか？",
+          "en": "Is the account number needed too?"
+        },
+        {
+          "speaker": "行員",
+          "ja": "はい、お願いします。",
+          "en": "Yes, please."
+        }
+      ]
+    },
+    {
+      "text": "キャッシュカードで残高を確認する。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "キャッシュカードを入れて残高を見ます。",
+          "en": "I'll insert my cash card and check the balance."
+        },
+        {
+          "speaker": "行員",
+          "ja": "暗証番号を入力してください。",
+          "en": "Please enter your PIN."
+        }
+      ]
+    },
+    {
+      "text": "両替したお金を数える。",
+      "dialogue": [
+        {
+          "speaker": "行員",
+          "ja": "一万円が五枚と千円が三枚です。",
+          "en": "Five ten-thousand-yen notes and three thousand-yen notes."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "ありがとうございます。確認します。",
+          "en": "Thank you. I'll count it."
+        },
+        {
+          "speaker": "行員",
+          "ja": "何か足りませんか？",
+          "en": "Is anything missing?"
+        }
+      ]
+    }
+  ],
+  "storyFurigana": [
+    [
+      {
+        "ruby": "金曜日",
+        "key": "金曜日",
+        "rt": "きんようひ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "午前",
+        "key": "午前",
+        "rt": "ごぜん"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "銀行",
+        "key": "銀行",
+        "rt": "ぎんこう"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "窓口",
+        "key": "窓口",
+        "rt": "まどぐち"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "着き",
+        "key": "着き",
+        "base": "着く",
+        "rt": "つき"
+      },
+      {
+        "ruby": "まし",
+        "key": "まし",
+        "base": "ます"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "番号",
+        "key": "番号",
+        "rt": "ばんごう"
+      },
+      {
+        "ruby": "札",
+        "key": "札",
+        "rt": "さつ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "取っ",
+        "key": "取っ",
+        "base": "取る",
+        "rt": "とっ"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "待つ",
+        "key": "待つ",
+        "rt": "まつ"
+      },
+      {
+        "ruby": "間",
+        "key": "間",
+        "rt": "あいだ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "金庫",
+        "key": "金庫",
+        "rt": "きんこ"
+      },
+      {
+        "ruby": "や",
+        "key": "や"
+      },
+      {
+        "ruby": "両替",
+        "key": "両替",
+        "rt": "りょうがえ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "看板",
+        "key": "看板",
+        "rt": "かんばん"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "眺め",
+        "key": "眺め",
+        "base": "眺める",
+        "rt": "ながめ"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "銀行",
+        "key": "銀行",
+        "rt": "ぎんこう"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "数字",
+        "key": "数字",
+        "rt": "すうじ"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "丁寧",
+        "key": "丁寧",
+        "rt": "ていねい"
+      },
+      {
+        "ruby": "な",
+        "key": "な",
+        "base": "だ"
+      },
+      {
+        "ruby": "言葉",
+        "key": "言葉",
+        "rt": "ことば"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "特に",
+        "key": "特に",
+        "rt": "とくに"
+      },
+      {
+        "ruby": "大切",
+        "key": "大切",
+        "rt": "たいせつ"
+      },
+      {
+        "ruby": "です",
+        "key": "です"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "窓口",
+        "key": "窓口",
+        "rt": "まどぐち"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "お金",
+        "key": "お金",
+        "rt": "おかね"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "引き出し",
+        "key": "引き出し",
+        "base": "引き出す",
+        "rt": "ひきだし"
+      },
+      {
+        "ruby": "たい",
+        "key": "たい"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "です",
+        "key": "です"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "と言う",
+        "key": "と言う",
+        "rt": "とゆう"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "係",
+        "key": "係",
+        "rt": "かかり"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "人",
+        "key": "人",
+        "rt": "ひと"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "書類",
+        "key": "書類",
+        "rt": "しょるい"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "渡し",
+        "key": "渡し",
+        "base": "渡す",
+        "rt": "わたし"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "くれ",
+        "key": "くれ",
+        "base": "呉れる"
+      },
+      {
+        "ruby": "まし",
+        "key": "まし",
+        "base": "ます"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "キャッシュ",
+        "key": "キャッシュ"
+      },
+      {
+        "ruby": "カード",
+        "key": "カード"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "通帳",
+        "key": "通帳",
+        "rt": "つうちょう"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "出し",
+        "key": "出し",
+        "base": "出す",
+        "rt": "だし"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "金額",
+        "key": "金額",
+        "rt": "きんがく"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "確認",
+        "key": "確認",
+        "rt": "かくにん"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "ATM",
+        "key": "ATM"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "残高",
+        "key": "残高",
+        "rt": "ざんだか"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "調べ",
+        "key": "調べ",
+        "base": "調べる",
+        "rt": "しらべ"
+      },
+      {
+        "ruby": "たり",
+        "key": "たり"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "振込",
+        "key": "振込",
+        "base": "振り込み",
+        "rt": "ふりこみ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "たり",
+        "key": "たり"
+      },
+      {
+        "ruby": "でき",
+        "key": "でき",
+        "base": "出来る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "海外",
+        "key": "海外",
+        "rt": "かいがい"
+      },
+      {
+        "ruby": "から",
+        "key": "から"
+      },
+      {
+        "ruby": "来",
+        "key": "来",
+        "base": "来る",
+        "rt": "き"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "私",
+        "key": "私",
+        "rt": "わたくし"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "100",
+        "key": "100"
+      },
+      {
+        "ruby": "ドル",
+        "key": "ドル"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "円",
+        "key": "円",
+        "rt": "えん"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "両替",
+        "key": "両替",
+        "rt": "りょうがえ"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "もらい",
+        "key": "もらい",
+        "base": "貰う"
+      },
+      {
+        "ruby": "まし",
+        "key": "まし",
+        "base": "ます"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "金利",
+        "key": "金利",
+        "rt": "きんり"
+      },
+      {
+        "ruby": "や",
+        "key": "や"
+      },
+      {
+        "ruby": "手数料",
+        "key": "手数料",
+        "rt": "てすうりょう"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "つい",
+        "key": "つい",
+        "base": "つく"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "も",
+        "key": "も"
+      },
+      {
+        "ruby": "聞い",
+        "key": "聞い",
+        "base": "聞く",
+        "rt": "きい"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "み",
+        "key": "み",
+        "base": "見る"
+      },
+      {
+        "ruby": "ましょう",
+        "key": "ましょう",
+        "base": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "お金",
+        "key": "お金",
+        "rt": "おかね"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "関する",
+        "key": "関する",
+        "rt": "かんする"
+      },
+      {
+        "ruby": "会話",
+        "key": "会話",
+        "rt": "かいわ"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "緊張",
+        "key": "緊張",
+        "rt": "きんちょう"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "ゆっくり",
+        "key": "ゆっくり"
+      },
+      {
+        "ruby": "話せ",
+        "key": "話せ",
+        "base": "話す",
+        "rt": "はなせ"
+      },
+      {
+        "ruby": "ば",
+        "key": "ば"
+      },
+      {
+        "ruby": "大丈夫",
+        "key": "大丈夫",
+        "rt": "だいじょうぶ"
+      },
+      {
+        "ruby": "です",
+        "key": "です"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "口座",
+        "key": "口座",
+        "rt": "こうざ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "預金",
+        "key": "預金",
+        "rt": "よきん"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "残高",
+        "key": "残高",
+        "rt": "ざんだか"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "いっ",
+        "key": "いっ",
+        "base": "言う"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "言葉",
+        "key": "言葉",
+        "rt": "ことば"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "覚えれ",
+        "key": "覚えれ",
+        "base": "覚える",
+        "rt": "おぼえれ"
+      },
+      {
+        "ruby": "ば",
+        "key": "ば"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "銀行",
+        "key": "銀行",
+        "rt": "ぎんこう"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "手続き",
+        "key": "手続き",
+        "rt": "てつづき"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "ぐっ",
+        "key": "ぐっ"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "簡単",
+        "key": "簡単",
+        "rt": "かんたん"
+      },
+      {
+        "ruby": "に",
+        "key": "に",
+        "base": "だ"
+      },
+      {
+        "ruby": "なり",
+        "key": "なり",
+        "base": "成る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ]
+  ]
+}

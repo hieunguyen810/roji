@@ -1,0 +1,1607 @@
+{
+  "id": "postoffice",
+  "name": "Post Office",
+  "nameJa": "郵便局",
+  "width": 960,
+  "height": 540,
+  "background": "/scenes/postoffice-bg.svg",
+  "connections": [
+    {
+      "to": "bank",
+      "label": "銀行へ",
+      "bbox": [
+        4,
+        4,
+        140,
+        52
+      ]
+    },
+    {
+      "to": "office",
+      "label": "会社へ",
+      "bbox": [
+        810,
+        4,
+        146,
+        52
+      ]
+    },
+    {
+      "to": "street",
+      "label": "渋谷の街へ",
+      "bbox": [
+        4,
+        478,
+        140,
+        58
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "kanban",
+      "label": "看板",
+      "bbox": [
+        190,
+        0,
+        220,
+        60
+      ],
+      "vocab": {
+        "word": "看板",
+        "reading": "かんばん",
+        "meaning": "signboard",
+        "jlpt": "N3",
+        "example": "緑の看板が見える。",
+        "exampleFurigana": [
+          {
+            "ruby": "緑",
+            "key": "緑",
+            "rt": "みどり"
+          },
+          {
+            "ruby": "の",
+            "key": "の"
+          },
+          {
+            "ruby": "看板",
+            "key": "看板",
+            "rt": "かんばん"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "見える",
+            "key": "見える",
+            "rt": "みえる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "madoguchi",
+      "label": "窓口",
+      "bbox": [
+        250,
+        180,
+        220,
+        340
+      ],
+      "vocab": {
+        "word": "窓口",
+        "reading": "まどぐち",
+        "meaning": "service counter",
+        "jlpt": "N3",
+        "example": "窓口で手続きをする。",
+        "dialogue": [
+          {
+            "speaker": "あなた",
+            "ja": "この荷物を東京まで送りたいのですが。",
+            "en": "I'd like to send this parcel to Tokyo."
+          },
+          {
+            "speaker": "局員",
+            "ja": "重さを量ります。住所を書いてください。",
+            "en": "I'll weigh it. Please write the address."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "窓口",
+            "key": "窓口",
+            "rt": "まどぐち"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "手続き",
+            "key": "手続き",
+            "rt": "てつづき"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "yuubinuke",
+      "label": "郵便受け",
+      "bbox": [
+        500,
+        150,
+        450,
+        390
+      ],
+      "vocab": {
+        "word": "郵便受け",
+        "reading": "ゆうびんうけ",
+        "meaning": "mailbox",
+        "jlpt": "N3",
+        "example": "手紙を郵便受けに入れる。",
+        "exampleFurigana": [
+          {
+            "ruby": "手紙",
+            "key": "手紙",
+            "rt": "てがみ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "郵便受け",
+            "key": "郵便受け",
+            "rt": "ゆうびんうけ"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "入れる",
+            "key": "入れる",
+            "rt": "いれる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "kitte",
+      "label": "ATM",
+      "bbox": [
+        205,
+        120,
+        70,
+        35
+      ],
+      "vocab": {
+        "word": "ATM",
+        "reading": "えーてぃーえむ",
+        "meaning": "ATM",
+        "jlpt": "N5",
+        "example": "ATMでお金を下ろす。",
+        "exampleFurigana": [
+          {
+            "ruby": "ATM",
+            "key": "ATM"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "お金",
+            "key": "お金",
+            "rt": "おかね"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "下ろす",
+            "key": "下ろす",
+            "rt": "おろす"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "tegami",
+      "label": "扉",
+      "bbox": [
+        0,
+        150,
+        190,
+        210
+      ],
+      "vocab": {
+        "word": "扉",
+        "reading": "とびら",
+        "meaning": "door",
+        "jlpt": "N4",
+        "example": "扉を開ける。",
+        "exampleFurigana": [
+          {
+            "ruby": "扉",
+            "key": "扉",
+            "rt": "とびら"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "開ける",
+            "key": "開ける",
+            "rt": "あける"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "hagaki",
+      "label": "はがき",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "はがき",
+        "reading": "はがき",
+        "meaning": "postcard",
+        "jlpt": "N4",
+        "example": "はがきを出す。",
+        "exampleFurigana": [
+          {
+            "ruby": "はがき",
+            "key": "はがき",
+            "base": "葉書"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "出す",
+            "key": "出す",
+            "rt": "だす"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "fuuto",
+      "label": "封筒",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "封筒",
+        "reading": "ふうとう",
+        "meaning": "envelope",
+        "jlpt": "N3",
+        "example": "封筒に住所を書く。",
+        "exampleFurigana": [
+          {
+            "ruby": "封筒",
+            "key": "封筒",
+            "rt": "ふうとう"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "住所",
+            "key": "住所",
+            "rt": "じゅうしょ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "書く",
+            "key": "書く",
+            "rt": "かく"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "nimotsu",
+      "label": "荷物",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "荷物",
+        "reading": "にもつ",
+        "meaning": "parcel",
+        "jlpt": "N3",
+        "example": "荷物を送る。",
+        "exampleFurigana": [
+          {
+            "ruby": "荷物",
+            "key": "荷物",
+            "rt": "にもつ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "送る",
+            "key": "送る",
+            "rt": "おくる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "hakari",
+      "label": "はかり",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "はかり",
+        "reading": "はかり",
+        "meaning": "scale",
+        "jlpt": "N3",
+        "example": "はかりで重さを量る。",
+        "exampleFurigana": [
+          {
+            "ruby": "はかり",
+            "key": "はかり",
+            "base": "図る"
+          },
+          {
+            "ruby": "で",
+            "key": "で",
+            "base": "だ"
+          },
+          {
+            "ruby": "重さ",
+            "key": "重さ",
+            "rt": "おもさ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "量る",
+            "key": "量る",
+            "base": "測る",
+            "rt": "はかる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "denpyo",
+      "label": "伝票",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "伝票",
+        "reading": "でんぴょう",
+        "meaning": "form slip",
+        "jlpt": "N2",
+        "example": "伝票に名前を書く。",
+        "exampleFurigana": [
+          {
+            "ruby": "伝票",
+            "key": "伝票",
+            "rt": "でんぴょう"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "名前",
+            "key": "名前",
+            "rt": "なまえ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "書く",
+            "key": "書く",
+            "rt": "かく"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "yuubinbangou",
+      "label": "郵便番号",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "郵便番号",
+        "reading": "ゆうびんばんごう",
+        "meaning": "postal code",
+        "jlpt": "N2",
+        "example": "郵便番号を確認する。",
+        "notes": "Japanese postal codes have seven digits.",
+        "exampleFurigana": [
+          {
+            "ruby": "郵便番号",
+            "key": "郵便番号",
+            "rt": "ゆうびんばんごう"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "確認",
+            "key": "確認",
+            "rt": "かくにん"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "kyokuin",
+      "label": "局員",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "局員",
+        "reading": "きょくいん",
+        "meaning": "post office clerk",
+        "jlpt": "N2",
+        "example": "局員に送料を聞く。",
+        "exampleFurigana": [
+          {
+            "ruby": "局員",
+            "key": "局員",
+            "rt": "きょくいん"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "送料",
+            "key": "送料",
+            "rt": "そうりょう"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "聞く",
+            "key": "聞く",
+            "rt": "きく"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "haitatsu",
+      "label": "配達",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "配達",
+        "reading": "はいたつ",
+        "meaning": "delivery",
+        "jlpt": "N3",
+        "example": "配達は明日です。",
+        "exampleFurigana": [
+          {
+            "ruby": "配達",
+            "key": "配達",
+            "rt": "はいたつ"
+          },
+          {
+            "ruby": "は",
+            "key": "は"
+          },
+          {
+            "ruby": "明日",
+            "key": "明日",
+            "rt": "あす"
+          },
+          {
+            "ruby": "です",
+            "key": "です"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "tokei",
+      "label": "時計",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "時計",
+        "reading": "とけい",
+        "meaning": "clock",
+        "jlpt": "N5",
+        "example": "時計を見る。",
+        "exampleFurigana": [
+          {
+            "ruby": "時計",
+            "key": "時計",
+            "rt": "とけい"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "見る",
+            "key": "見る",
+            "rt": "みる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    }
+  ],
+  "story": [
+    "午前中に郵便局へ行きます。緑色の看板が目に入り、ドアを開けると、窓口で待つ人の姿が見えます。カウンターのそばには切手や封筒、小さな箱が並んでいます。",
+    "切手を貼った手紙を出すため、まず住所を確認します。はがきと封筒、それに荷物を送るための伝票もあります。郵便番号を書き間違えないように気をつけます。",
+    "「この荷物を東京まで送りたいのですが」と伝えると、局員が重さを量り、送料を教えてくれました。速達にするかどうかも聞かれます。",
+    "郵便局の言葉は、手紙を書く人と受け取る人をつなぎます。住所、郵便番号、切手、配達。日本では今も大切にされている、丁寧な言葉の世界です。"
+  ],
+  "errands": [
+    {
+      "text": "切手を買う。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "八十円の切手を三枚ください。",
+          "en": "Three 80-yen stamps, please."
+        },
+        {
+          "speaker": "局員",
+          "ja": "こちらです。合計二百四十円です。",
+          "en": "Here you are. That's 240 yen total."
+        }
+      ]
+    },
+    {
+      "text": "はがきに住所と名前を書く。",
+      "dialogue": [
+        {
+          "speaker": "局員",
+          "ja": "宛名と差出人を書いてください。",
+          "en": "Please write the address and the sender."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "郵便番号も必要ですか？",
+          "en": "Is the postal code needed too?"
+        },
+        {
+          "speaker": "局員",
+          "ja": "はい、七桁を書いてください。",
+          "en": "Yes, please write all seven digits."
+        }
+      ]
+    },
+    {
+      "text": "荷物の重さを量ってもらう。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "この荷物を量ってもらえますか？",
+          "en": "Could you weigh this parcel?"
+        },
+        {
+          "speaker": "局員",
+          "ja": "一キログラムです。東京まで八百円です。",
+          "en": "It's one kilo. 800 yen to Tokyo."
+        }
+      ]
+    },
+    {
+      "text": "速達で送るかどうかを決める。",
+      "dialogue": [
+        {
+          "speaker": "局員",
+          "ja": "普通郵便と速達、どちらにしますか？",
+          "en": "Would you like regular mail or express?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "速達でお願いします。明日着きますか？",
+          "en": "Express, please. Will it arrive tomorrow?"
+        }
+      ]
+    },
+    {
+      "text": "伝票に名前を書く。",
+      "dialogue": [
+        {
+          "speaker": "局員",
+          "ja": "伝票に名前と電話番号を書いてください。",
+          "en": "Please write your name and phone number on the form."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "ここでいいですか？",
+          "en": "Is this okay?"
+        }
+      ]
+    },
+    {
+      "text": "切手をはがきに貼る。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "切手を貼りました。これで出せますか？",
+          "en": "I've stuck the stamp. Can I send it now?"
+        },
+        {
+          "speaker": "局員",
+          "ja": "はい、郵便受けに入れてください。",
+          "en": "Yes, please put it in the mailbox."
+        }
+      ]
+    },
+    {
+      "text": "配達日を聞く。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "大阪まで何日で届きますか？",
+          "en": "How many days to Osaka?"
+        },
+        {
+          "speaker": "局員",
+          "ja": "普通郵便で二日から三日です。",
+          "en": "Two to three days by regular mail."
+        }
+      ]
+    },
+    {
+      "text": "局員に住所の書き方を聞く。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "この住所の書き方は合っていますか？",
+          "en": "Is this address written correctly?"
+        },
+        {
+          "speaker": "局員",
+          "ja": "はい、大丈夫です。番地も書いてありますね。",
+          "en": "Yes, it's fine. You've included the block number, too."
+        }
+      ]
+    }
+  ],
+  "storyFurigana": [
+    [
+      {
+        "ruby": "午前中",
+        "key": "午前中",
+        "rt": "ごぜんちゅう"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "郵便局",
+        "key": "郵便局",
+        "rt": "ゆうびんきょく"
+      },
+      {
+        "ruby": "へ",
+        "key": "へ"
+      },
+      {
+        "ruby": "行き",
+        "key": "行き",
+        "base": "行く",
+        "rt": "いき"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "緑色",
+        "key": "緑色",
+        "rt": "みどりいろ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "看板",
+        "key": "看板",
+        "rt": "かんばん"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "目",
+        "key": "目",
+        "rt": "め"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "入り",
+        "key": "入り",
+        "base": "入る",
+        "rt": "はいり"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "ドア",
+        "key": "ドア"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "開ける",
+        "key": "開ける",
+        "rt": "あける"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "窓口",
+        "key": "窓口",
+        "rt": "まどぐち"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "待つ",
+        "key": "待つ",
+        "rt": "まつ"
+      },
+      {
+        "ruby": "人",
+        "key": "人",
+        "rt": "ひと"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "姿",
+        "key": "姿",
+        "rt": "すがた"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "見え",
+        "key": "見え",
+        "base": "見える",
+        "rt": "みえ"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "カウンター",
+        "key": "カウンター"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "そば",
+        "key": "そば",
+        "base": "側"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "切手",
+        "key": "切手",
+        "rt": "きって"
+      },
+      {
+        "ruby": "や",
+        "key": "や"
+      },
+      {
+        "ruby": "封筒",
+        "key": "封筒",
+        "rt": "ふうとう"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "小さな",
+        "key": "小さな",
+        "rt": "ちいさな"
+      },
+      {
+        "ruby": "箱",
+        "key": "箱",
+        "rt": "ばこ"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "並ん",
+        "key": "並ん",
+        "base": "並ぶ",
+        "rt": "ならん"
+      },
+      {
+        "ruby": "で",
+        "key": "で",
+        "base": "て"
+      },
+      {
+        "ruby": "い",
+        "key": "い",
+        "base": "居る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "切手",
+        "key": "切手",
+        "rt": "きって"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "貼っ",
+        "key": "貼っ",
+        "base": "張る",
+        "rt": "はっ"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "手紙",
+        "key": "手紙",
+        "rt": "てがみ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "出す",
+        "key": "出す",
+        "rt": "だす"
+      },
+      {
+        "ruby": "ため",
+        "key": "ため",
+        "base": "為"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "まず",
+        "key": "まず",
+        "base": "先ず"
+      },
+      {
+        "ruby": "住所",
+        "key": "住所",
+        "rt": "じゅうしょ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "確認",
+        "key": "確認",
+        "rt": "かくにん"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "はがき",
+        "key": "はがき",
+        "base": "葉書"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "封筒",
+        "key": "封筒",
+        "rt": "ふうとう"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "それ",
+        "key": "それ",
+        "base": "其れ"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "荷物",
+        "key": "荷物",
+        "rt": "にもつ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "送る",
+        "key": "送る",
+        "rt": "おくる"
+      },
+      {
+        "ruby": "ため",
+        "key": "ため",
+        "base": "為"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "伝票",
+        "key": "伝票",
+        "rt": "でんぴょう"
+      },
+      {
+        "ruby": "も",
+        "key": "も"
+      },
+      {
+        "ruby": "あり",
+        "key": "あり",
+        "base": "有る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "郵便番号",
+        "key": "郵便番号",
+        "rt": "ゆうびんばんごう"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "書き",
+        "key": "書き",
+        "base": "書く",
+        "rt": "かき"
+      },
+      {
+        "ruby": "間違え",
+        "key": "間違え",
+        "base": "間違える",
+        "rt": "まちがえ"
+      },
+      {
+        "ruby": "ない",
+        "key": "ない"
+      },
+      {
+        "ruby": "よう",
+        "key": "よう",
+        "base": "様"
+      },
+      {
+        "ruby": "に",
+        "key": "に",
+        "base": "だ"
+      },
+      {
+        "ruby": "気",
+        "key": "気",
+        "rt": "き"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "つけ",
+        "key": "つけ",
+        "base": "付ける"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "この",
+        "key": "この",
+        "base": "此の"
+      },
+      {
+        "ruby": "荷物",
+        "key": "荷物",
+        "rt": "にもつ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "東京",
+        "key": "東京",
+        "rt": "とうきょう"
+      },
+      {
+        "ruby": "まで",
+        "key": "まで"
+      },
+      {
+        "ruby": "送り",
+        "key": "送り",
+        "base": "送る",
+        "rt": "おくり"
+      },
+      {
+        "ruby": "たい",
+        "key": "たい"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "です",
+        "key": "です"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "伝える",
+        "key": "伝える",
+        "rt": "つたえる"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "局員",
+        "key": "局員",
+        "rt": "きょくいん"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "重さ",
+        "key": "重さ",
+        "rt": "おもさ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "量り",
+        "key": "量り",
+        "base": "測る",
+        "rt": "はかり"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "送料",
+        "key": "送料",
+        "rt": "そうりょう"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "教え",
+        "key": "教え",
+        "base": "教える",
+        "rt": "おしえ"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "くれ",
+        "key": "くれ",
+        "base": "呉れる"
+      },
+      {
+        "ruby": "まし",
+        "key": "まし",
+        "base": "ます"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "速達",
+        "key": "速達",
+        "rt": "そくたつ"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "する",
+        "key": "する",
+        "base": "為る"
+      },
+      {
+        "ruby": "か",
+        "key": "か"
+      },
+      {
+        "ruby": "どう",
+        "key": "どう"
+      },
+      {
+        "ruby": "か",
+        "key": "か"
+      },
+      {
+        "ruby": "も",
+        "key": "も"
+      },
+      {
+        "ruby": "聞か",
+        "key": "聞か",
+        "base": "聞く",
+        "rt": "きか"
+      },
+      {
+        "ruby": "れ",
+        "key": "れ",
+        "base": "れる"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "郵便局",
+        "key": "郵便局",
+        "rt": "ゆうびんきょく"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "言葉",
+        "key": "言葉",
+        "rt": "ことば"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "手紙",
+        "key": "手紙",
+        "rt": "てがみ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "書く",
+        "key": "書く",
+        "rt": "かく"
+      },
+      {
+        "ruby": "人",
+        "key": "人",
+        "rt": "ひと"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "受け取る",
+        "key": "受け取る",
+        "rt": "うけとる"
+      },
+      {
+        "ruby": "人",
+        "key": "人",
+        "rt": "ひと"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "つなぎ",
+        "key": "つなぎ",
+        "base": "繋ぐ"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "住所",
+        "key": "住所",
+        "rt": "じゅうしょ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "郵便番号",
+        "key": "郵便番号",
+        "rt": "ゆうびんばんごう"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "切手",
+        "key": "切手",
+        "rt": "きって"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "配達",
+        "key": "配達",
+        "rt": "はいたつ"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "日本",
+        "key": "日本",
+        "rt": "にっぽん"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "今",
+        "key": "今",
+        "rt": "いま"
+      },
+      {
+        "ruby": "も",
+        "key": "も"
+      },
+      {
+        "ruby": "大切",
+        "key": "大切",
+        "rt": "たいせつ"
+      },
+      {
+        "ruby": "に",
+        "key": "に",
+        "base": "だ"
+      },
+      {
+        "ruby": "さ",
+        "key": "さ",
+        "base": "為る"
+      },
+      {
+        "ruby": "れ",
+        "key": "れ",
+        "base": "れる"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "いる",
+        "key": "いる",
+        "base": "居る"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "丁寧",
+        "key": "丁寧",
+        "rt": "ていねい"
+      },
+      {
+        "ruby": "な",
+        "key": "な",
+        "base": "だ"
+      },
+      {
+        "ruby": "言葉",
+        "key": "言葉",
+        "rt": "ことば"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "世界",
+        "key": "世界",
+        "rt": "せかい"
+      },
+      {
+        "ruby": "です",
+        "key": "です"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ]
+  ]
+}

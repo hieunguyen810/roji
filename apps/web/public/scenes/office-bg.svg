@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of an office with desks and computers">
+  <style>.ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; } .thin { stroke: #2b2320; stroke-width: 1.3; }</style>
+  <rect width="960" height="540" fill="#e6e0d5"/>
+  <rect y="0" width="960" height="80" fill="#3f4d4a"/>
+  <g id="keikoto" data-bbox="280,20,320,40">
+    <rect x="280" y="20" width="320" height="40" rx="8" fill="#fff8ee" class="ink"/>
+  </g>
+  <rect y="500" width="960" height="40" fill="#c9bda8"/>
+  <g fill="#4f46e5" opacity="0.25"><rect x="40" y="80" width="120" height="40"/><rect x="600" y="80" width="120" height="40"/></g>
+
+  <g id="mado" data-bbox="130,210,180,110">
+    <rect x="130" y="210" width="180" height="110" fill="#cfe3ef" class="ink"/>
+    <path d="M220 210 V320" class="thin" fill="none"/>
+  </g>
+
+  <g id="pc" data-bbox="120,270,160,80">
+    <rect x="120" y="270" width="160" height="68" rx="4" fill="#2b2320" class="ink"/>
+    <rect x="130" y="280" width="140" height="48" fill="#6fa8c7"/>
+    <rect x="180" y="338" width="40" height="12" fill="#8f8a80" class="thin"/>
+  </g>
+  <g id="doryo" data-bbox="210,295,130,125">
+    <circle cx="275" cy="310" r="22" fill="#efc04a" class="ink"/>
+    <path d="M235 420 Q275 335 315 420 Z" fill="#d1495b" class="ink"/>
+  </g>
+  <g id="desk" data-bbox="100,330,450,90">
+    <rect x="100" y="330" width="450" height="22" rx="4" fill="#fff8ee" class="ink"/>
+    <path d="M120 352 V440 M530 352 V440" class="thin" fill="none"/>
+  </g>
+  <g id="isu" data-bbox="220,330,120,140">
+    <rect x="220" y="380" width="120" height="28" rx="8" fill="#3f4d4a" class="ink"/>
+    <rect x="232" y="408" width="96" height="52" rx="8" fill="#8f8a80" class="thin"/>
+    <path d="M245 460 V480 M315 460 V480" class="thin" fill="none"/>
+  </g>
+  <g id="joshi" data-bbox="430,290,110,140">
+    <circle cx="485" cy="308" r="22" fill="#efc04a" class="ink"/>
+    <path d="M445 420 Q485 335 525 420 Z" fill="#4f46e5" class="ink"/>
+  </g>
+
+  <g class="thin" fill="#fff8ee"><rect x="600" y="300" width="150" height="60" rx="4"/><rect x="780" y="300" width="150" height="60" rx="4"/></g>
+  <g fill="#3f4d4a" class="thin"><circle cx="720" cy="440" r="30"/><circle cx="850" cy="440" r="30"/></g>
+</svg>

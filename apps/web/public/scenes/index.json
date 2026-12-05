@@ -1,0 +1,100 @@
+[
+  {
+    "id": "street",
+    "name": "Shibuya Street",
+    "nameJa": "渋谷の街",
+    "src": "/scenes/street.json",
+    "background": "/scenes/street-bg.svg"
+  },
+  {
+    "id": "conbini",
+    "name": "Convenience Store",
+    "nameJa": "コンビニ",
+    "src": "/scenes/conbini.json",
+    "background": "/scenes/conbini-bg.svg"
+  },
+  {
+    "id": "school",
+    "name": "Classroom",
+    "nameJa": "教室",
+    "src": "/scenes/school.json",
+    "background": "/scenes/school-bg.svg"
+  },
+  {
+    "id": "hospital",
+    "name": "Hospital",
+    "nameJa": "病院",
+    "src": "/scenes/hospital.json",
+    "background": "/scenes/hospital-bg.svg"
+  },
+  {
+    "id": "bank",
+    "name": "Bank",
+    "nameJa": "銀行",
+    "src": "/scenes/bank.json",
+    "background": "/scenes/bank-bg.svg"
+  },
+  {
+    "id": "restaurant",
+    "name": "Restaurant",
+    "nameJa": "レストラン",
+    "src": "/scenes/restaurant.json",
+    "background": "/scenes/restaurant-bg.svg"
+  },
+  {
+    "id": "station",
+    "name": "Train Station",
+    "nameJa": "駅",
+    "src": "/scenes/station.json",
+    "background": "/scenes/station-bg.svg"
+  },
+  {
+    "id": "park",
+    "name": "Park",
+    "nameJa": "公園",
+    "src": "/scenes/park.json",
+    "background": "/scenes/park-bg.svg"
+  },
+  {
+    "id": "shrine",
+    "name": "Shinto Shrine",
+    "nameJa": "神社",
+    "src": "/scenes/shrine.json",
+    "background": "/scenes/shrine-bg.svg"
+  },
+  {
+    "id": "office",
+    "name": "Office",
+    "nameJa": "会社",
+    "src": "/scenes/office.json",
+    "background": "/scenes/office-bg.svg"
+  },
+  {
+    "id": "home",
+    "name": "Japanese Home",
+    "nameJa": "家",
+    "src": "/scenes/home.json",
+    "background": "/scenes/home-bg.svg"
+  },
+  {
+    "id": "library",
+    "name": "Library",
+    "nameJa": "図書館",
+    "src": "/scenes/library.json",
+    "background": "/scenes/library-bg.svg"
+  },
+  {
+    "id": "postoffice",
+    "name": "Post Office",
+    "nameJa": "郵便局",
+    "src": "/scenes/postoffice.json",
+    "background": "/scenes/postoffice-bg.svg"
+  },
+  {
+    "id": "onsen",
+    "name": "Hot Spring",
+    "nameJa": "温泉",
+    "src": "/scenes/onsen.json",
+    "background": "/scenes/onsen-bg.svg"
+  }
+]

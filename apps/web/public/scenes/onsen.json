@@ -1,0 +1,1567 @@
+{
+  "id": "onsen",
+  "name": "Hot Spring",
+  "nameJa": "温泉",
+  "width": 960,
+  "height": 540,
+  "background": "/scenes/onsen-bg.svg",
+  "connections": [
+    {
+      "to": "shrine",
+      "label": "神社へ",
+      "bbox": [
+        4,
+        4,
+        140,
+        52
+      ]
+    },
+    {
+      "to": "park",
+      "label": "公園へ",
+      "bbox": [
+        406,
+        4,
+        148,
+        52
+      ]
+    },
+    {
+      "to": "home",
+      "label": "家へ",
+      "bbox": [
+        810,
+        4,
+        146,
+        52
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "rotenburo",
+      "label": "露天風呂",
+      "bbox": [
+        300,
+        280,
+        420,
+        240
+      ],
+      "vocab": {
+        "word": "露天風呂",
+        "reading": "ろてんぶろ",
+        "meaning": "outdoor hot spring bath",
+        "jlpt": "N2",
+        "example": "露天風呂に入る。",
+        "dialogue": [
+          {
+            "speaker": "友人",
+            "ja": "露天風呂は外の空気が気持ちいいですよ。",
+            "en": "The outdoor bath feels great with the fresh air."
+          },
+          {
+            "speaker": "あなた",
+            "ja": "湯気が立っていて、とても温かいですね。",
+            "en": "There's a lot of steam, and it's so warm."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "露天風呂",
+            "key": "露天風呂",
+            "rt": "ろてんふろ"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "入る",
+            "key": "入る",
+            "rt": "はいる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "yubune",
+      "label": "湯船",
+      "bbox": [
+        330,
+        340,
+        280,
+        160
+      ],
+      "vocab": {
+        "word": "湯船",
+        "reading": "ゆぶね",
+        "meaning": "bathtub",
+        "jlpt": "N3",
+        "example": "湯船に浸かる。",
+        "exampleFurigana": [
+          {
+            "ruby": "湯船",
+            "key": "湯船",
+            "rt": "ゆぶね"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "浸かる",
+            "key": "浸かる",
+            "rt": "つかる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "yuge",
+      "label": "湯気",
+      "bbox": [
+        350,
+        190,
+        250,
+        90
+      ],
+      "vocab": {
+        "word": "湯気",
+        "reading": "ゆげ",
+        "meaning": "steam",
+        "jlpt": "N2",
+        "example": "湯気が立ちのぼる。",
+        "exampleFurigana": [
+          {
+            "ruby": "湯気",
+            "key": "湯気",
+            "rt": "ゆげ"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "立ちのぼる",
+            "key": "立ちのぼる",
+            "rt": "たちのぼる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "datsuijo",
+      "label": "脱衣所",
+      "bbox": [
+        490,
+        120,
+        240,
+        180
+      ],
+      "vocab": {
+        "word": "脱衣所",
+        "reading": "だついじょ",
+        "meaning": "changing room",
+        "jlpt": "N2",
+        "example": "脱衣所で着替える。",
+        "examples": [
+          "脱衣所にロッカーがあります。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "脱衣所",
+            "key": "脱衣所",
+            "rt": "だついしょ"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "着替える",
+            "key": "着替える",
+            "rt": "きがえる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "脱衣所",
+              "key": "脱衣所",
+              "rt": "だついしょ"
+            },
+            {
+              "ruby": "に",
+              "key": "に"
+            },
+            {
+              "ruby": "ロッカー",
+              "key": "ロッカー"
+            },
+            {
+              "ruby": "が",
+              "key": "が"
+            },
+            {
+              "ruby": "あり",
+              "key": "あり",
+              "base": "有る"
+            },
+            {
+              "ruby": "ます",
+              "key": "ます"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "taoru",
+      "label": "生け垣",
+      "bbox": [
+        55,
+        230,
+        190,
+        160
+      ],
+      "vocab": {
+        "word": "生け垣",
+        "reading": "いけがき",
+        "meaning": "hedge",
+        "jlpt": "N2",
+        "example": "生け垣が続く。",
+        "notes": "Do not let your towel touch the bath water.",
+        "exampleFurigana": [
+          {
+            "ruby": "生け垣",
+            "key": "生け垣",
+            "rt": "いけがき"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "続く",
+            "key": "続く",
+            "rt": "つづく"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "iwa",
+      "label": "岩",
+      "bbox": [
+        500,
+        250,
+        160,
+        130
+      ],
+      "vocab": {
+        "word": "岩",
+        "reading": "いわ",
+        "meaning": "rock",
+        "jlpt": "N3",
+        "example": "岩の間からお湯が出る。",
+        "exampleFurigana": [
+          {
+            "ruby": "岩",
+            "key": "岩",
+            "rt": "いわ"
+          },
+          {
+            "ruby": "の",
+            "key": "の"
+          },
+          {
+            "ruby": "間",
+            "key": "間",
+            "rt": "あいだ"
+          },
+          {
+            "ruby": "から",
+            "key": "から"
+          },
+          {
+            "ruby": "お",
+            "key": "お",
+            "base": "御"
+          },
+          {
+            "ruby": "湯",
+            "key": "湯",
+            "rt": "ゆ"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "出る",
+            "key": "出る",
+            "rt": "でる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "take",
+      "label": "窓",
+      "bbox": [
+        760,
+        60,
+        180,
+        380
+      ],
+      "vocab": {
+        "word": "窓",
+        "reading": "まど",
+        "meaning": "window",
+        "jlpt": "N5",
+        "example": "窓を開ける。",
+        "exampleFurigana": [
+          {
+            "ruby": "窓",
+            "key": "窓",
+            "rt": "まど"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "開ける",
+            "key": "開ける",
+            "rt": "あける"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "andon",
+      "label": "手すり",
+      "bbox": [
+        45,
+        125,
+        160,
+        90
+      ],
+      "vocab": {
+        "word": "手すり",
+        "reading": "てすり",
+        "meaning": "handrail",
+        "jlpt": "N3",
+        "example": "手すりにつかまる。",
+        "exampleFurigana": [
+          {
+            "ruby": "手すり",
+            "key": "手すり",
+            "base": "手摺",
+            "rt": "てすり"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "つかまる",
+            "key": "つかまる",
+            "base": "捕まる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "kirouka",
+      "label": "木の縁",
+      "bbox": [
+        0,
+        420,
+        300,
+        120
+      ],
+      "vocab": {
+        "word": "木の縁",
+        "reading": "きのふち",
+        "meaning": "wooden edge",
+        "jlpt": "N3",
+        "example": "木の縁に座る。",
+        "exampleFurigana": [
+          {
+            "ruby": "木の縁",
+            "key": "木の縁",
+            "rt": "きのえん"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "座る",
+            "key": "座る",
+            "rt": "すわる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "kawa",
+      "label": "砂利",
+      "bbox": [
+        660,
+        400,
+        300,
+        140
+      ],
+      "vocab": {
+        "word": "砂利",
+        "reading": "じゃり",
+        "meaning": "gravel",
+        "jlpt": "N2",
+        "example": "砂利を敷く。",
+        "exampleFurigana": [
+          {
+            "ruby": "砂利",
+            "key": "砂利",
+            "rt": "じゃり"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "敷く",
+            "key": "敷く",
+            "rt": "しく"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "sekken",
+      "label": "石けん",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "石けん",
+        "reading": "せっけん",
+        "meaning": "soap",
+        "jlpt": "N4",
+        "example": "石けんで体を洗う。",
+        "exampleFurigana": [
+          {
+            "ruby": "石けん",
+            "key": "石けん",
+            "base": "石鹸",
+            "rt": "せっけん"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "体",
+            "key": "体",
+            "rt": "からだ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "洗う",
+            "key": "洗う",
+            "rt": "あらう"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "ondo",
+      "label": "温度",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "温度",
+        "reading": "おんど",
+        "meaning": "temperature",
+        "jlpt": "N3",
+        "example": "お湯の温度を確認する。",
+        "dialogue": [
+          {
+            "speaker": "あなた",
+            "ja": "このお湯は少し熱いですね。",
+            "en": "This water is a little hot, isn't it?"
+          },
+          {
+            "speaker": "他の客",
+            "ja": "そうですね。でも、とても気持ちいいです。",
+            "en": "Yes, but it feels really good."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "お",
+            "key": "お",
+            "base": "御"
+          },
+          {
+            "ruby": "湯",
+            "key": "湯",
+            "rt": "ゆ"
+          },
+          {
+            "ruby": "の",
+            "key": "の"
+          },
+          {
+            "ruby": "温度",
+            "key": "温度",
+            "rt": "おんど"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "確認",
+            "key": "確認",
+            "rt": "かくにん"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "yukata",
+      "label": "浴衣",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "浴衣",
+        "reading": "ゆかた",
+        "meaning": "yukata",
+        "jlpt": "N3",
+        "example": "浴衣を着る。",
+        "exampleFurigana": [
+          {
+            "ruby": "浴衣",
+            "key": "浴衣",
+            "rt": "ゆかた"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "着る",
+            "key": "着る",
+            "rt": "きる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "nyuuyokuchuui",
+      "label": "入浴の注意",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "入浴の注意",
+        "reading": "にゅうよくのちゅうい",
+        "meaning": "bathing precautions",
+        "jlpt": "N2",
+        "example": "入浴の注意を読む。",
+        "notes": "Wash before entering the bath; never put towels in the water.",
+        "exampleFurigana": [
+          {
+            "ruby": "入浴の注意",
+            "key": "入浴の注意",
+            "rt": "にゅうよくのちゅうい"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "読む",
+            "key": "読む",
+            "rt": "よむ"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    }
+  ],
+  "story": [
+    "山の中の温泉旅館に着きました。木の廊下を歩くと、湯気の匂いが漂ってきます。脱衣所で着替えをして、いざ露天風呂へ。",
+    "岩で囲まれたお湯に足を入れると、体がぱっと温かくなります。外には竹と木々が見え、川の音が静かに聞こえます。湯気が上がる中で、時間を忘れます。",
+    "「熱くないですか」と声をかけられたので、「ちょうどいいです」と答えます。湯船に肩まで浸かり、ゆっくり呼吸を整えます。",
+    "温泉には、日本の暮らしに欠かせない言葉がたくさんあります。湯船、脱衣所、露天風呂、入浴の注意。旅の思い出と一緒に、これらの言葉も覚えておきましょう。"
+  ],
+  "errands": [
+    {
+      "text": "脱衣所で着替える。",
+      "dialogue": [
+        {
+          "speaker": "友人",
+          "ja": "先に着替えておきますね。",
+          "en": "I'll change first."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "はい、ロッカーに荷物を入れます。",
+          "en": "Yes, I'll put my things in the locker."
+        }
+      ]
+    },
+    {
+      "text": "入浴の注意を読む。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "入浴の注意に何と書いてありますか？",
+          "en": "What does the bathing notice say?"
+        },
+        {
+          "speaker": "友人",
+          "ja": "体を洗ってから入り、タオルは湯船に入れないことです。",
+          "en": "Wash first, and don't put towels in the bath."
+        }
+      ]
+    },
+    {
+      "text": "湯船の温度を確認する。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "このお湯、熱くないですか？",
+          "en": "Is this water too hot?"
+        },
+        {
+          "speaker": "他の客",
+          "ja": "ちょうどいいですよ。ゆっくり入ってください。",
+          "en": "It's just right. Take your time."
+        }
+      ]
+    },
+    {
+      "text": "露天風呂で川の音を聞く。",
+      "dialogue": [
+        {
+          "speaker": "友人",
+          "ja": "川の音が聞こえますね。",
+          "en": "You can hear the river, can't you?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "ええ、静かで気持ちが落ち着きます。",
+          "en": "Yes, it's quiet and calming."
+        }
+      ]
+    },
+    {
+      "text": "石けんで体を洗う。",
+      "dialogue": [
+        {
+          "speaker": "友人",
+          "ja": "石けんはどこにありますか？",
+          "en": "Where is the soap?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "カウンターのそばにありました。",
+          "en": "It was by the counter."
+        }
+      ]
+    },
+    {
+      "text": "タオルを湯船に入れない。",
+      "dialogue": [
+        {
+          "speaker": "友人",
+          "ja": "タオルは頭にのせましょう。",
+          "en": "Put the towel on your head."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "あ、そうですね。湯船に入れないようにします。",
+          "en": "Oh, right. I'll keep it out of the water."
+        }
+      ]
+    },
+    {
+      "text": "浴衣を着て廊下を歩く。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "浴衣の着方が分かりません。",
+          "en": "I don't know how to wear a yukata."
+        },
+        {
+          "speaker": "友人",
+          "ja": "左前が基本です。手伝いますよ。",
+          "en": "Left side over right is the rule. I'll help."
+        }
+      ]
+    },
+    {
+      "text": "帰りに「ありがとうございました」と言う。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "ありがとうございました。とても気持ちよかったです。",
+          "en": "Thank you very much. That was wonderful."
+        },
+        {
+          "speaker": "店員",
+          "ja": "またお越しください。",
+          "en": "Please come again."
+        }
+      ]
+    }
+  ],
+  "storyFurigana": [
+    [
+      {
+        "ruby": "山",
+        "key": "山",
+        "rt": "やま"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "中",
+        "key": "中",
+        "rt": "なか"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "温泉",
+        "key": "温泉",
+        "rt": "おんせん"
+      },
+      {
+        "ruby": "旅館",
+        "key": "旅館",
+        "rt": "りょかん"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "着き",
+        "key": "着き",
+        "base": "着く",
+        "rt": "つき"
+      },
+      {
+        "ruby": "まし",
+        "key": "まし",
+        "base": "ます"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "木",
+        "key": "木",
+        "rt": "き"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "廊下",
+        "key": "廊下",
+        "rt": "ろうか"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "歩く",
+        "key": "歩く",
+        "rt": "あるく"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "湯気",
+        "key": "湯気",
+        "rt": "ゆげ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "匂い",
+        "key": "匂い",
+        "rt": "におい"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "漂っ",
+        "key": "漂っ",
+        "base": "漂う",
+        "rt": "ただよっ"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "き",
+        "key": "き",
+        "base": "来る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "脱衣所",
+        "key": "脱衣所",
+        "rt": "だついしょ"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "着替え",
+        "key": "着替え",
+        "rt": "きがえ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "いざ",
+        "key": "いざ"
+      },
+      {
+        "ruby": "露天風呂",
+        "key": "露天風呂",
+        "rt": "ろてんふろ"
+      },
+      {
+        "ruby": "へ",
+        "key": "へ"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "岩",
+        "key": "岩",
+        "rt": "いわ"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "囲ま",
+        "key": "囲ま",
+        "base": "囲む",
+        "rt": "かこま"
+      },
+      {
+        "ruby": "れ",
+        "key": "れ",
+        "base": "れる"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "お",
+        "key": "お",
+        "base": "御"
+      },
+      {
+        "ruby": "湯",
+        "key": "湯",
+        "rt": "ゆ"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "足",
+        "key": "足",
+        "rt": "あし"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "入れる",
+        "key": "入れる",
+        "rt": "いれる"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "体",
+        "key": "体",
+        "rt": "からだ"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "ぱっ",
+        "key": "ぱっ"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "温かく",
+        "key": "温かく",
+        "base": "温かい",
+        "rt": "あたたかく"
+      },
+      {
+        "ruby": "なり",
+        "key": "なり",
+        "base": "成る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "外に",
+        "key": "外に",
+        "rt": "そとに"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "竹",
+        "key": "竹",
+        "rt": "たけ"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "木々",
+        "key": "木々",
+        "rt": "きぎ"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "見え",
+        "key": "見え",
+        "base": "見える",
+        "rt": "みえ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "川",
+        "key": "川",
+        "rt": "かわ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "音",
+        "key": "音",
+        "rt": "おと"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "静か",
+        "key": "静か",
+        "rt": "しずか"
+      },
+      {
+        "ruby": "に",
+        "key": "に",
+        "base": "だ"
+      },
+      {
+        "ruby": "聞こえ",
+        "key": "聞こえ",
+        "base": "聞こえる",
+        "rt": "きこえ"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "湯気",
+        "key": "湯気",
+        "rt": "ゆげ"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "上がる",
+        "key": "上がる",
+        "rt": "あがる"
+      },
+      {
+        "ruby": "中",
+        "key": "中",
+        "rt": "なか"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "時間",
+        "key": "時間",
+        "rt": "じかん"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "忘れ",
+        "key": "忘れ",
+        "base": "忘れる",
+        "rt": "わすれ"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "熱く",
+        "key": "熱く",
+        "base": "熱い",
+        "rt": "あつく"
+      },
+      {
+        "ruby": "ない",
+        "key": "ない",
+        "base": "無い"
+      },
+      {
+        "ruby": "です",
+        "key": "です"
+      },
+      {
+        "ruby": "か",
+        "key": "か"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "声",
+        "key": "声",
+        "rt": "こえ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "かけ",
+        "key": "かけ",
+        "base": "掛ける"
+      },
+      {
+        "ruby": "られ",
+        "key": "られ",
+        "base": "られる"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "で",
+        "key": "で",
+        "base": "だ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "ちょうど",
+        "key": "ちょうど",
+        "base": "丁度"
+      },
+      {
+        "ruby": "いい",
+        "key": "いい",
+        "base": "良い"
+      },
+      {
+        "ruby": "です",
+        "key": "です"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "答え",
+        "key": "答え",
+        "base": "答える",
+        "rt": "こたえ"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "湯船",
+        "key": "湯船",
+        "rt": "ゆぶね"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "肩",
+        "key": "肩",
+        "rt": "かた"
+      },
+      {
+        "ruby": "まで",
+        "key": "まで"
+      },
+      {
+        "ruby": "浸かり",
+        "key": "浸かり",
+        "base": "浸かる",
+        "rt": "つかり"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "ゆっくり",
+        "key": "ゆっくり"
+      },
+      {
+        "ruby": "呼吸",
+        "key": "呼吸",
+        "rt": "こきゅう"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "整え",
+        "key": "整え",
+        "base": "整える",
+        "rt": "ととのえ"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "温泉",
+        "key": "温泉",
+        "rt": "おんせん"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "日本",
+        "key": "日本",
+        "rt": "にっぽん"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "暮らし",
+        "key": "暮らし",
+        "rt": "くらし"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "欠かせ",
+        "key": "欠かせ",
+        "base": "欠かす",
+        "rt": "かかせ"
+      },
+      {
+        "ruby": "ない",
+        "key": "ない"
+      },
+      {
+        "ruby": "言葉",
+        "key": "言葉",
+        "rt": "ことば"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "たくさん",
+        "key": "たくさん",
+        "base": "沢山"
+      },
+      {
+        "ruby": "あり",
+        "key": "あり",
+        "base": "有る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "湯船",
+        "key": "湯船",
+        "rt": "ゆぶね"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "脱衣所",
+        "key": "脱衣所",
+        "rt": "だついしょ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "露天風呂",
+        "key": "露天風呂",
+        "rt": "ろてんふろ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "入浴の注意",
+        "key": "入浴の注意",
+        "rt": "にゅうよくのちゅうい"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "旅",
+        "key": "旅",
+        "rt": "たび"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "思い出",
+        "key": "思い出",
+        "rt": "おもいで"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "一緒に",
+        "key": "一緒に",
+        "rt": "いっしょに"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "これ",
+        "key": "これ",
+        "base": "此れ"
+      },
+      {
+        "ruby": "ら",
+        "key": "ら",
+        "base": "等"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "言葉",
+        "key": "言葉",
+        "rt": "ことば"
+      },
+      {
+        "ruby": "も",
+        "key": "も"
+      },
+      {
+        "ruby": "覚え",
+        "key": "覚え",
+        "base": "覚える",
+        "rt": "おぼえ"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "おき",
+        "key": "おき",
+        "base": "置く"
+      },
+      {
+        "ruby": "ましょう",
+        "key": "ましょう",
+        "base": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ]
+  ]
+}

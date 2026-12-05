@@ -1,0 +1,527 @@
+{
+  "metadata": {
+    "name": "Roji Geo Cross-References",
+    "sources": [
+      "出典: 地球地図日本 (Global Map Japan) — via dataofjapan/land",
+      "Prefecture facts: curated editorial data; population approx. 2020 census."
+    ]
+  },
+  "byPrefecture": {
+    "1": {
+      "topicIds": [
+        "EX-GEO-00001",
+        "EX-GEO-00004"
+      ],
+      "galleryIds": [
+        "JP-cobas-166757",
+        "JP-hdm-2213",
+        "JP-adeac-R100000094_I000058677_00"
+      ],
+      "placeIds": []
+    },
+    "13": {
+      "topicIds": [
+        "EX-GEO-00001",
+        "EX-GEO-00003",
+        "EX-GEO-00008"
+      ],
+      "galleryIds": [
+        "JP-cobas-166763"
+      ],
+      "placeIds": [
+        "street",
+        "conbini",
+        "school",
+        "hospital",
+        "bank",
+        "station",
+        "park",
+        "office",
+        "home",
+        "library",
+        "postoffice"
+      ]
+    },
+    "26": {
+      "topicIds": [
+        "EX-GEO-00001",
+        "EX-GEO-00007"
+      ],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660",
+        "JP-cobas-58264"
+      ],
+      "placeIds": [
+        "restaurant",
+        "shrine"
+      ]
+    },
+    "40": {
+      "topicIds": [
+        "EX-GEO-00001"
+      ],
+      "galleryIds": [
+        "JP-cobas-166749"
+      ],
+      "placeIds": []
+    },
+    "19": {
+      "topicIds": [
+        "EX-GEO-00002",
+        "EX-GEO-00009"
+      ],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-76821"
+      ],
+      "placeIds": []
+    },
+    "22": {
+      "topicIds": [
+        "EX-GEO-00002"
+      ],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660",
+        "JP-cobas-76821"
+      ],
+      "placeIds": []
+    },
+    "11": {
+      "topicIds": [
+        "EX-GEO-00003"
+      ],
+      "galleryIds": [],
+      "placeIds": []
+    },
+    "12": {
+      "topicIds": [
+        "EX-GEO-00003"
+      ],
+      "galleryIds": [],
+      "placeIds": []
+    },
+    "14": {
+      "topicIds": [
+        "EX-GEO-00003"
+      ],
+      "galleryIds": [],
+      "placeIds": []
+    },
+    "33": {
+      "topicIds": [
+        "EX-GEO-00005"
+      ],
+      "galleryIds": [
+        "JP-cobas-166748"
+      ],
+      "placeIds": []
+    },
+    "34": {
+      "topicIds": [
+        "EX-GEO-00005"
+      ],
+      "galleryIds": [
+        "JP-cobas-166748"
+      ],
+      "placeIds": []
+    },
+    "35": {
+      "topicIds": [
+        "EX-GEO-00005"
+      ],
+      "galleryIds": [
+        "JP-cobas-166748"
+      ],
+      "placeIds": []
+    },
+    "37": {
+      "topicIds": [
+        "EX-GEO-00005"
+      ],
+      "galleryIds": [
+        "JP-cobas-166748"
+      ],
+      "placeIds": []
+    },
+    "38": {
+      "topicIds": [
+        "EX-GEO-00005"
+      ],
+      "galleryIds": [
+        "JP-cobas-166748"
+      ],
+      "placeIds": []
+    },
+    "27": {
+      "topicIds": [
+        "EX-GEO-00008"
+      ],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660"
+      ],
+      "placeIds": []
+    },
+    "20": {
+      "topicIds": [
+        "EX-GEO-00009"
+      ],
+      "galleryIds": [
+        "JP-cobas-166738"
+      ],
+      "placeIds": []
+    },
+    "43": {
+      "topicIds": [
+        "EX-GEO-00009"
+      ],
+      "galleryIds": [
+        "JP-cobas-166749",
+        "JP-cobas-166758"
+      ],
+      "placeIds": [
+        "onsen"
+      ]
+    },
+    "46": {
+      "topicIds": [
+        "EX-GEO-00009"
+      ],
+      "galleryIds": [
+        "JP-cobas-166749",
+        "JP-cobas-166758"
+      ],
+      "placeIds": []
+    },
+    "47": {
+      "topicIds": [
+        "EX-GEO-00010"
+      ],
+      "galleryIds": [],
+      "placeIds": []
+    },
+    "2": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166747"
+      ],
+      "placeIds": []
+    },
+    "3": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166747"
+      ],
+      "placeIds": []
+    },
+    "4": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166747"
+      ],
+      "placeIds": []
+    },
+    "5": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166747"
+      ],
+      "placeIds": []
+    },
+    "6": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166747"
+      ],
+      "placeIds": []
+    },
+    "7": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166747"
+      ],
+      "placeIds": []
+    },
+    "31": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166748"
+      ],
+      "placeIds": []
+    },
+    "32": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166748"
+      ],
+      "placeIds": []
+    },
+    "36": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166748"
+      ],
+      "placeIds": []
+    },
+    "39": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166748"
+      ],
+      "placeIds": []
+    },
+    "15": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660"
+      ],
+      "placeIds": []
+    },
+    "16": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660"
+      ],
+      "placeIds": []
+    },
+    "17": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660"
+      ],
+      "placeIds": []
+    },
+    "18": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660"
+      ],
+      "placeIds": []
+    },
+    "21": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660"
+      ],
+      "placeIds": []
+    },
+    "23": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660"
+      ],
+      "placeIds": []
+    },
+    "24": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660"
+      ],
+      "placeIds": []
+    },
+    "25": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660"
+      ],
+      "placeIds": []
+    },
+    "28": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660"
+      ],
+      "placeIds": []
+    },
+    "29": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660"
+      ],
+      "placeIds": []
+    },
+    "30": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660"
+      ],
+      "placeIds": []
+    },
+    "41": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166749"
+      ],
+      "placeIds": []
+    },
+    "42": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166749"
+      ],
+      "placeIds": []
+    },
+    "44": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166749",
+        "JP-cobas-166758"
+      ],
+      "placeIds": []
+    },
+    "45": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166749",
+        "JP-cobas-166758"
+      ],
+      "placeIds": []
+    }
+  },
+  "byRegion": {
+    "hokkaido": {
+      "topicIds": [
+        "EX-GEO-00001",
+        "EX-GEO-00004"
+      ],
+      "galleryIds": [
+        "JP-cobas-166757",
+        "JP-hdm-2213",
+        "JP-adeac-R100000094_I000058677_00"
+      ],
+      "placeIds": []
+    },
+    "kanto": {
+      "topicIds": [
+        "EX-GEO-00001",
+        "EX-GEO-00003",
+        "EX-GEO-00008"
+      ],
+      "galleryIds": [
+        "JP-cobas-166763"
+      ],
+      "placeIds": []
+    },
+    "kinki": {
+      "topicIds": [
+        "EX-GEO-00001",
+        "EX-GEO-00007",
+        "EX-GEO-00008"
+      ],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660",
+        "JP-cobas-58264"
+      ],
+      "placeIds": []
+    },
+    "kyushu-okinawa": {
+      "topicIds": [
+        "EX-GEO-00001",
+        "EX-GEO-00009",
+        "EX-GEO-00010"
+      ],
+      "galleryIds": [
+        "JP-cobas-166749",
+        "JP-cobas-166758"
+      ],
+      "placeIds": []
+    },
+    "chubu": {
+      "topicIds": [
+        "EX-GEO-00002",
+        "EX-GEO-00009"
+      ],
+      "galleryIds": [
+        "JP-cobas-166738",
+        "JP-cobas-175660",
+        "JP-cobas-76821"
+      ],
+      "placeIds": []
+    },
+    "chugoku": {
+      "topicIds": [
+        "EX-GEO-00005"
+      ],
+      "galleryIds": [
+        "JP-cobas-166748"
+      ],
+      "placeIds": []
+    },
+    "shikoku": {
+      "topicIds": [
+        "EX-GEO-00005"
+      ],
+      "galleryIds": [
+        "JP-cobas-166748"
+      ],
+      "placeIds": []
+    },
+    "tohoku": {
+      "topicIds": [],
+      "galleryIds": [
+        "JP-cobas-166747"
+      ],
+      "placeIds": []
+    }
+  },
+  "byLayer": {
+    "地形": {
+      "topicIds": [
+        "EX-GEO-00001",
+        "EX-GEO-00002",
+        "EX-GEO-00003",
+        "EX-GEO-00004",
+        "EX-GEO-00005",
+        "EX-GEO-00009",
+        "EX-GEO-00010"
+      ],
+      "galleryIds": [
+        "JP-cobas-166763",
+        "JP-cobas-166747",
+        "JP-cobas-166748",
+        "JP-cobas-166738",
+        "JP-cobas-166749",
+        "JP-cobas-166758",
+        "JP-cobas-166757",
+        "JP-cobas-175660"
+      ]
+    },
+    "気候": {
+      "topicIds": [
+        "EX-GEO-00004",
+        "EX-GEO-00006",
+        "EX-GEO-00010"
+      ],
+      "galleryIds": []
+    },
+    "名産": {
+      "topicIds": [
+        "EX-GEO-00004",
+        "EX-GEO-00005",
+        "EX-GEO-00007",
+        "EX-GEO-00008",
+        "EX-GEO-00010"
+      ],
+      "galleryIds": [
+        "JP-hdm-2213",
+        "JP-adeac-R100000094_I000058677_00",
+        "JP-cobas-76821",
+        "JP-cobas-58264"
+      ]
+    }
+  }
+}

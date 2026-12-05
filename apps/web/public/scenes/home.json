@@ -1,0 +1,1547 @@
+{
+  "id": "home",
+  "name": "Japanese Home",
+  "nameJa": "家",
+  "width": 960,
+  "height": 540,
+  "background": "/scenes/home-bg.svg",
+  "connections": [
+    {
+      "to": "conbini",
+      "label": "コンビニへ",
+      "bbox": [
+        4,
+        4,
+        140,
+        52
+      ]
+    },
+    {
+      "to": "park",
+      "label": "公園へ",
+      "bbox": [
+        810,
+        4,
+        146,
+        52
+      ]
+    },
+    {
+      "to": "library",
+      "label": "図書館へ",
+      "bbox": [
+        4,
+        60,
+        32,
+        170
+      ]
+    },
+    {
+      "to": "restaurant",
+      "label": "レストランへ",
+      "bbox": [
+        924,
+        60,
+        32,
+        170
+      ]
+    },
+    {
+      "to": "onsen",
+      "label": "温泉へ",
+      "bbox": [
+        406,
+        4,
+        148,
+        18
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "genkan",
+      "label": "押入れ",
+      "bbox": [
+        300,
+        255,
+        190,
+        65
+      ],
+      "vocab": {
+        "word": "押入れ",
+        "reading": "おしいれ",
+        "meaning": "closet",
+        "jlpt": "N2",
+        "example": "押入れに布団をしまう。",
+        "dialogue": [
+          {
+            "speaker": "家族",
+            "ja": "おかえり！",
+            "en": "Welcome home!"
+          },
+          {
+            "speaker": "あなた",
+            "ja": "ただいま。今日は少し遅くなりました。",
+            "en": "I'm home. I'm a little late today."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "押入れ",
+            "key": "押入れ",
+            "base": "押し入れ",
+            "rt": "おしいれ"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "布団",
+            "key": "布団",
+            "rt": "ふとん"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "しまう",
+            "key": "しまう",
+            "base": "仕舞う"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "kutsu",
+      "label": "靴",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "靴",
+        "reading": "くつ",
+        "meaning": "shoes",
+        "jlpt": "N5",
+        "example": "靴を脱いで上がる。",
+        "exampleFurigana": [
+          {
+            "ruby": "靴",
+            "key": "靴",
+            "rt": "くつ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "脱い",
+            "key": "脱い",
+            "base": "脱ぐ",
+            "rt": "ぬい"
+          },
+          {
+            "ruby": "で",
+            "key": "で",
+            "base": "て"
+          },
+          {
+            "ruby": "上がる",
+            "key": "上がる",
+            "rt": "あがる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "tatami",
+      "label": "畳",
+      "bbox": [
+        0,
+        320,
+        960,
+        220
+      ],
+      "vocab": {
+        "word": "畳",
+        "reading": "たたみ",
+        "meaning": "tatami mat",
+        "jlpt": "N2",
+        "example": "畳の部屋で休む。",
+        "notes": "Do not step on tatami with shoes on.",
+        "exampleFurigana": [
+          {
+            "ruby": "畳",
+            "key": "畳",
+            "rt": "たたみ"
+          },
+          {
+            "ruby": "の",
+            "key": "の"
+          },
+          {
+            "ruby": "部屋",
+            "key": "部屋",
+            "rt": "へや"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "休む",
+            "key": "休む",
+            "rt": "やすむ"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "lowtable",
+      "label": "低いテーブル",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "低いテーブル",
+        "reading": "ひくいテーブル",
+        "meaning": "low table",
+        "jlpt": "N4",
+        "example": "低いテーブルでお茶を飲む。",
+        "exampleFurigana": [
+          {
+            "ruby": "低いテーブル",
+            "key": "低いテーブル",
+            "rt": "ひくいてーぶる"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "お茶",
+            "key": "お茶",
+            "rt": "おちゃ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "飲む",
+            "key": "飲む",
+            "rt": "のむ"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "ocha",
+      "label": "お茶",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "お茶",
+        "reading": "おちゃ",
+        "meaning": "tea",
+        "jlpt": "N5",
+        "example": "お茶を飲む。",
+        "dialogue": [
+          {
+            "speaker": "家族",
+            "ja": "お茶を淹れました。どうぞ。",
+            "en": "I made tea. Please have some."
+          },
+          {
+            "speaker": "あなた",
+            "ja": "ありがとう。温かくていいですね。",
+            "en": "Thank you. It's warm and nice."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "お茶",
+            "key": "お茶",
+            "rt": "おちゃ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "飲む",
+            "key": "飲む",
+            "rt": "のむ"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "shoji",
+      "label": "障子",
+      "bbox": [
+        390,
+        25,
+        215,
+        200
+      ],
+      "vocab": {
+        "word": "障子",
+        "reading": "しょうじ",
+        "meaning": "paper sliding screen",
+        "jlpt": "N2",
+        "example": "障子を開けて庭を見る。",
+        "exampleFurigana": [
+          {
+            "ruby": "障子",
+            "key": "障子",
+            "rt": "しょうじ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "開け",
+            "key": "開け",
+            "base": "開ける",
+            "rt": "あけ"
+          },
+          {
+            "ruby": "て",
+            "key": "て"
+          },
+          {
+            "ruby": "庭",
+            "key": "庭",
+            "rt": "にわ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "見る",
+            "key": "見る",
+            "rt": "みる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "niwa",
+      "label": "庭",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "庭",
+        "reading": "にわ",
+        "meaning": "garden",
+        "jlpt": "N5",
+        "example": "庭に花が咲いている。",
+        "exampleFurigana": [
+          {
+            "ruby": "庭",
+            "key": "庭",
+            "rt": "にわ"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "花",
+            "key": "花",
+            "rt": "はな"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "咲い",
+            "key": "咲い",
+            "base": "咲く",
+            "rt": "さい"
+          },
+          {
+            "ruby": "て",
+            "key": "て"
+          },
+          {
+            "ruby": "いる",
+            "key": "いる",
+            "base": "居る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "zabuton",
+      "label": "座布団",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "座布団",
+        "reading": "ざぶとん",
+        "meaning": "cushion",
+        "jlpt": "N3",
+        "example": "座布団に座る。",
+        "exampleFurigana": [
+          {
+            "ruby": "座布団",
+            "key": "座布団",
+            "rt": "ざふとん"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "座る",
+            "key": "座る",
+            "rt": "すわる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "daidokoro",
+      "label": "台所",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "台所",
+        "reading": "だいどころ",
+        "meaning": "kitchen",
+        "jlpt": "N3",
+        "example": "台所で料理をする。",
+        "exampleFurigana": [
+          {
+            "ruby": "台所",
+            "key": "台所",
+            "rt": "だいどころ"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "料理",
+            "key": "料理",
+            "rt": "りょうり"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "yushoku",
+      "label": "夕食",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "夕食",
+        "reading": "ゆうしょく",
+        "meaning": "dinner",
+        "jlpt": "N4",
+        "example": "夕食の支度を手伝う。",
+        "exampleFurigana": [
+          {
+            "ruby": "夕食",
+            "key": "夕食",
+            "rt": "ゆうしょく"
+          },
+          {
+            "ruby": "の",
+            "key": "の"
+          },
+          {
+            "ruby": "支度",
+            "key": "支度",
+            "rt": "したく"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "手伝う",
+            "key": "手伝う",
+            "rt": "てつだう"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "hashi",
+      "label": "箸",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "箸",
+        "reading": "はし",
+        "meaning": "chopsticks",
+        "jlpt": "N5",
+        "example": "箸で食べる。",
+        "notes": "Never stick chopsticks upright in a bowl of rice.",
+        "exampleFurigana": [
+          {
+            "ruby": "箸",
+            "key": "箸",
+            "rt": "はし"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "食べる",
+            "key": "食べる",
+            "rt": "たべる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "ofuro",
+      "label": "お風呂",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "お風呂",
+        "reading": "おふろ",
+        "meaning": "bath",
+        "jlpt": "N4",
+        "example": "夜にお風呂に入る。",
+        "exampleFurigana": [
+          {
+            "ruby": "夜",
+            "key": "夜",
+            "rt": "よる"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "お風呂",
+            "key": "お風呂",
+            "rt": "おふろ"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "入る",
+            "key": "入る",
+            "rt": "はいる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "tokei",
+      "label": "時計",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "時計",
+        "reading": "とけい",
+        "meaning": "clock",
+        "jlpt": "N5",
+        "example": "壁の時計を見る。",
+        "exampleFurigana": [
+          {
+            "ruby": "壁",
+            "key": "壁",
+            "rt": "かべ"
+          },
+          {
+            "ruby": "の",
+            "key": "の"
+          },
+          {
+            "ruby": "時計",
+            "key": "時計",
+            "rt": "とけい"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "見る",
+            "key": "見る",
+            "rt": "みる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "kazoku",
+      "label": "家族",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "家族",
+        "reading": "かぞく",
+        "meaning": "family",
+        "jlpt": "N5",
+        "example": "家族と話す。",
+        "exampleFurigana": [
+          {
+            "ruby": "家族",
+            "key": "家族",
+            "rt": "かぞく"
+          },
+          {
+            "ruby": "と",
+            "key": "と"
+          },
+          {
+            "ruby": "話す",
+            "key": "話す",
+            "rt": "はなす"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    }
+  ],
+  "story": [
+    "一日の終わりに、家族の家に帰ります。玄関で靴を脱ぎ、「ただいま」と言うと、台所から「おかえり」と返ってきました。",
+    "居間には畳が敷かれ、低いテーブルの上にお茶の湯のみがあります。窓の向こうには小さな庭が見え、障子を通した光が部屋をやわらかく照らしています。",
+    "夕食の支度を手伝い、皿を並べます。「いただきます」と言って箸を取ると、家族が今日の出来事を話し始めました。",
+    "家は、最もリラックスできる日本語の教室です。挨拶、食事、片付け。毎日の習慣の中で使う言葉こそ、いちばん覚えやすいものです。"
+  ],
+  "errands": [
+    {
+      "text": "玄関で「ただいま」と言う。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "ただいま！",
+          "en": "I'm home!"
+        },
+        {
+          "speaker": "家族",
+          "ja": "おかえり。今日はどうだった？",
+          "en": "Welcome home. How was your day?"
+        }
+      ]
+    },
+    {
+      "text": "家族に今日の出来事を話す。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "今日、新しい言葉をたくさん覚えました。",
+          "en": "I learned lots of new words today."
+        },
+        {
+          "speaker": "家族",
+          "ja": "そうですか。どんな言葉？",
+          "en": "Really? What kind of words?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "たとえば「玄関」と「障子」です。",
+          "en": "For example, 'entrance' and 'paper screen'."
+        }
+      ]
+    },
+    {
+      "text": "台所で夕食の支度を手伝う。",
+      "dialogue": [
+        {
+          "speaker": "家族",
+          "ja": "皿を並べてくれますか？",
+          "en": "Could you set out the plates?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "はい、箸も一緒に置きます。",
+          "en": "Yes, I'll put the chopsticks out too."
+        }
+      ]
+    },
+    {
+      "text": "「いただきます」と「ごちそうさまでした」を言う。",
+      "dialogue": [
+        {
+          "speaker": "家族",
+          "ja": "いただきます。",
+          "en": "Let's eat."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "いただきます。ごちそうさまでした。",
+          "en": "Thanks for the meal. It was delicious."
+        }
+      ]
+    },
+    {
+      "text": "お風呂の用意をする。",
+      "dialogue": [
+        {
+          "speaker": "家族",
+          "ja": "お風呂がわきましたよ。",
+          "en": "The bath is ready."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "はい、先に入ります。タオルを持って行きます。",
+          "en": "OK, I'll go in first. I'll bring a towel."
+        }
+      ]
+    },
+    {
+      "text": "障子を開けて庭を見る。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "庭の花がきれいに咲いていますね。",
+          "en": "The flowers in the garden are beautiful."
+        },
+        {
+          "speaker": "家族",
+          "ja": "春になると、もっと増えますよ。",
+          "en": "There will be more in spring."
+        }
+      ]
+    },
+    {
+      "text": "翌日の予定を家族と確認する。",
+      "dialogue": [
+        {
+          "speaker": "家族",
+          "ja": "明日は何時に起きますか？",
+          "en": "What time will you get up tomorrow?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "七時に起きて、駅まで歩きます。",
+          "en": "I'll get up at seven and walk to the station."
+        }
+      ]
+    },
+    {
+      "text": "寝る前に「おやすみなさい」と言う。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "おやすみなさい。",
+          "en": "Good night."
+        },
+        {
+          "speaker": "家族",
+          "ja": "おやすみ。よく休んでください。",
+          "en": "Good night. Rest well."
+        }
+      ]
+    }
+  ],
+  "storyFurigana": [
+    [
+      {
+        "ruby": "一日",
+        "key": "一日",
+        "rt": "いちにち"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "終わり",
+        "key": "終わり",
+        "rt": "おわり"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "家族",
+        "key": "家族",
+        "rt": "かぞく"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "家",
+        "key": "家",
+        "rt": "いえ"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "帰り",
+        "key": "帰り",
+        "base": "返る",
+        "rt": "かえり"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "玄関",
+        "key": "玄関",
+        "rt": "げんかん"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "靴",
+        "key": "靴",
+        "rt": "くつ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "脱ぎ",
+        "key": "脱ぎ",
+        "base": "脱ぐ",
+        "rt": "ぬぎ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "ただいま",
+        "key": "ただいま",
+        "base": "只今"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "と言う",
+        "key": "と言う",
+        "rt": "とゆう"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "台所",
+        "key": "台所",
+        "rt": "だいどころ"
+      },
+      {
+        "ruby": "から",
+        "key": "から"
+      },
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "お",
+        "key": "お",
+        "base": "御"
+      },
+      {
+        "ruby": "かえり",
+        "key": "かえり",
+        "base": "帰り"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "返っ",
+        "key": "返っ",
+        "base": "返る",
+        "rt": "かえっ"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "き",
+        "key": "き",
+        "base": "来る"
+      },
+      {
+        "ruby": "まし",
+        "key": "まし",
+        "base": "ます"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "居間",
+        "key": "居間",
+        "rt": "いま"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "畳",
+        "key": "畳",
+        "rt": "たたみ"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "敷か",
+        "key": "敷か",
+        "base": "敷く",
+        "rt": "しか"
+      },
+      {
+        "ruby": "れ",
+        "key": "れ",
+        "base": "れる"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "低いテーブル",
+        "key": "低いテーブル",
+        "rt": "ひくいてーぶる"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "上",
+        "key": "上",
+        "rt": "うえ"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "お茶",
+        "key": "お茶",
+        "rt": "おちゃ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "湯のみ",
+        "key": "湯のみ",
+        "base": "湯飲み",
+        "rt": "ゆのみ"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "あり",
+        "key": "あり",
+        "base": "有る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "窓",
+        "key": "窓",
+        "rt": "まど"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "向こう",
+        "key": "向こう",
+        "rt": "むこう"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "小さな",
+        "key": "小さな",
+        "rt": "ちいさな"
+      },
+      {
+        "ruby": "庭",
+        "key": "庭",
+        "rt": "にわ"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "見え",
+        "key": "見え",
+        "base": "見える",
+        "rt": "みえ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "障子",
+        "key": "障子",
+        "rt": "しょうじ"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "通し",
+        "key": "通し",
+        "base": "通す",
+        "rt": "とおし"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "光",
+        "key": "光",
+        "rt": "ひかり"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "部屋",
+        "key": "部屋",
+        "rt": "へや"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "やわらかく",
+        "key": "やわらかく",
+        "base": "軟らかい"
+      },
+      {
+        "ruby": "照らし",
+        "key": "照らし",
+        "base": "照らす",
+        "rt": "てらし"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "い",
+        "key": "い",
+        "base": "居る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "夕食",
+        "key": "夕食",
+        "rt": "ゆうしょく"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "支度",
+        "key": "支度",
+        "rt": "したく"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "手伝い",
+        "key": "手伝い",
+        "base": "手伝う",
+        "rt": "てつだい"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "皿",
+        "key": "皿",
+        "rt": "さら"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "並べ",
+        "key": "並べ",
+        "base": "並べる",
+        "rt": "ならべ"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "いただき",
+        "key": "いただき",
+        "base": "頂く"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "言っ",
+        "key": "言っ",
+        "base": "言う",
+        "rt": "いっ"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "箸",
+        "key": "箸",
+        "rt": "はし"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "取る",
+        "key": "取る",
+        "rt": "とる"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "家族",
+        "key": "家族",
+        "rt": "かぞく"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "今日",
+        "key": "今日",
+        "rt": "きょう"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "出来事",
+        "key": "出来事",
+        "rt": "できごと"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "話し",
+        "key": "話し",
+        "base": "話す",
+        "rt": "はなし"
+      },
+      {
+        "ruby": "始め",
+        "key": "始め",
+        "base": "始める",
+        "rt": "はじめ"
+      },
+      {
+        "ruby": "まし",
+        "key": "まし",
+        "base": "ます"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "家",
+        "key": "家",
+        "rt": "いえ"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "最も",
+        "key": "最も",
+        "rt": "もっとも"
+      },
+      {
+        "ruby": "リラックス",
+        "key": "リラックス"
+      },
+      {
+        "ruby": "できる",
+        "key": "できる",
+        "base": "出来る"
+      },
+      {
+        "ruby": "日本語",
+        "key": "日本語",
+        "rt": "にっぽんご"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "教室",
+        "key": "教室",
+        "rt": "きょうしつ"
+      },
+      {
+        "ruby": "です",
+        "key": "です"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "挨拶",
+        "key": "挨拶",
+        "rt": "あいさつ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "食事",
+        "key": "食事",
+        "rt": "しょくじ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "片付け",
+        "key": "片付け",
+        "rt": "かたづけ"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "毎日",
+        "key": "毎日",
+        "rt": "まいにち"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "習慣",
+        "key": "習慣",
+        "rt": "しゅうかん"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "中",
+        "key": "中",
+        "rt": "なか"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "使う",
+        "key": "使う",
+        "rt": "つかう"
+      },
+      {
+        "ruby": "言葉",
+        "key": "言葉",
+        "rt": "ことば"
+      },
+      {
+        "ruby": "こそ",
+        "key": "こそ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "いちばん",
+        "key": "いちばん",
+        "base": "一番"
+      },
+      {
+        "ruby": "覚え",
+        "key": "覚え",
+        "base": "覚える",
+        "rt": "おぼえ"
+      },
+      {
+        "ruby": "やすい",
+        "key": "やすい",
+        "base": "易い"
+      },
+      {
+        "ruby": "もの",
+        "key": "もの",
+        "base": "物"
+      },
+      {
+        "ruby": "です",
+        "key": "です"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,1825 @@
+{
+  "metadata": {
+    "name": "Roji Science Units",
+    "description": "Elementary science (理科) inquiry units for grades 5 and 6.",
+    "count": 12,
+    "grades": [
+      "小学5年",
+      "小学6年"
+    ],
+    "fields": [
+      "生物",
+      "物理",
+      "化学",
+      "地学",
+      "宇宙"
+    ],
+    "diagrams": [
+      "flower",
+      "moon",
+      "combustion",
+      "circuit",
+      "lever",
+      "strata"
+    ],
+    "sources": [
+      "Curated editorial content for Roji, based on Japanese elementary science units."
+    ]
+  },
+  "fields": [
+    {
+      "id": "生物",
+      "nameKana": "せいぶつ",
+      "name": {
+        "en": "Living things",
+        "vi": "Sinh vật"
+      }
+    },
+    {
+      "id": "物理",
+      "nameKana": "ぶつり",
+      "name": {
+        "en": "Physics",
+        "vi": "Vật lý"
+      }
+    },
+    {
+      "id": "化学",
+      "nameKana": "かがく",
+      "name": {
+        "en": "Chemistry",
+        "vi": "Hóa học"
+      }
+    },
+    {
+      "id": "地学",
+      "nameKana": "ちがく",
+      "name": {
+        "en": "Earth science",
+        "vi": "Địa chất"
+      }
+    },
+    {
+      "id": "宇宙",
+      "nameKana": "うちゅう",
+      "name": {
+        "en": "Space",
+        "vi": "Vũ trụ"
+      }
+    }
+  ],
+  "units": [
+    {
+      "id": "plant-reproduction",
+      "grade": "小学5年",
+      "field": "生物",
+      "diagramId": "flower",
+      "nameJa": "植物の受精と種子",
+      "nameKana": "しょくぶつのじゅせいとたね",
+      "name": {
+        "en": "Plant Reproduction and Seeds",
+        "vi": "Sinh sản và hạt của thực vật"
+      },
+      "description": {
+        "ja": "花のめしべとおしべのはたらきを調べ、種ができるまでを追う単元。",
+        "en": "Trace how pollination leads to seed formation, from pistil and stamen to the ovary.",
+        "vi": "Tìm hiểu vai trò của nhụy và nhị, quá trình thụ phấn tạo hạt."
+      },
+      "question": {
+        "ja": "花はどうやって種になるの？",
+        "en": "How does a flower become a seed?",
+        "vi": "Hoa trở thành hạt như thế nào?"
+      },
+      "concepts": [
+        {
+          "termJa": "めしべ",
+          "kana": "めしべ",
+          "term": {
+            "en": "pistil",
+            "vi": "nhụy"
+          },
+          "noteJa": "花の中心にあり、先に花粉がつく。"
+        },
+        {
+          "termJa": "おしべ",
+          "kana": "おしべ",
+          "term": {
+            "en": "stamen",
+            "vi": "nhị"
+          },
+          "noteJa": "花粉を作る部分。"
+        },
+        {
+          "termJa": "子房",
+          "kana": "しぼう",
+          "term": {
+            "en": "ovary",
+            "vi": "bầu noãn"
+          },
+          "noteJa": "めしべの下のふくらんだ部分。種はここで育つ。"
+        },
+        {
+          "termJa": "受精",
+          "kana": "じゅせい",
+          "term": {
+            "en": "fertilization",
+            "vi": "thụ tinh"
+          },
+          "noteJa": "花粉と胚珠が結びつくこと。"
+        }
+      ],
+      "observe": [
+        {
+          "ja": "花をじょうぶに取り、がくと花びらを観察する。",
+          "en": "Carefully pick a flower and observe its sepals and petals.",
+          "vi": "Hái một bông hoa, quan sát đài và cánh hoa."
+        },
+        {
+          "ja": "めしべの先に白い粉（花粉）がついているか調べる。",
+          "en": "Check whether pollen sticks to the tip of the pistil.",
+          "vi": "Kiểm tra phấn hoa có dính trên đầu nhụy không."
+        },
+        {
+          "ja": "おしべの花粉をめしべの先に軽くつける。",
+          "en": "Gently brush stamen pollen onto the pistil tip.",
+          "vi": "Chạm nhẹ phấn hoa từ nhị vào đầu nhụy."
+        },
+        {
+          "ja": "数日後、子房がふくらんで種になる様子を記録する。",
+          "en": "Record how the ovary swells and becomes a seed over several days.",
+          "vi": "Ghi lại sự phát triển của bầu noãn thành hạt sau vài ngày."
+        }
+      ],
+      "check": [
+        {
+          "q": {
+            "ja": "花粉がつくのは花のどの部分？",
+            "en": "Which part of the flower receives pollen?",
+            "vi": "Phấn hoa dính vào bộ phận nào của hoa?"
+          },
+          "choices": [
+            {
+              "ja": "めしべの先",
+              "en": "tip of the pistil",
+              "vi": "đầu nhụy"
+            },
+            {
+              "ja": "花びら",
+              "en": "petal",
+              "vi": "cánh hoa"
+            },
+            {
+              "ja": "根",
+              "en": "root",
+              "vi": "rễ"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "めしべの先は少し粘り気があって、花粉がつきやすいよ。",
+            "en": "The pistil tip is slightly sticky, so pollen attaches easily.",
+            "vi": "Đầu nhụy hơi dính nên phấn hoa dễ bám."
+          }
+        },
+        {
+          "q": {
+            "ja": "種ができる場所はどこ？",
+            "en": "Where does the seed form?",
+            "vi": "Hạt hình thành ở đâu?"
+          },
+          "choices": [
+            {
+              "ja": "子房の中",
+              "en": "inside the ovary",
+              "vi": "trong bầu noãn"
+            },
+            {
+              "ja": "花びら",
+              "en": "petal",
+              "vi": "cánh hoa"
+            },
+            {
+              "ja": "葉",
+              "en": "leaf",
+              "vi": "lá"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "花の中心のめしべの下、子房の中で種が育つよ。",
+            "en": "The seed grows inside the ovary, below the pistil at the flower's centre.",
+            "vi": "Hạt phát triển trong bầu noãn, dưới nhụy ở giữa hoa."
+          }
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": []
+    },
+    {
+      "id": "animal-body",
+      "grade": "小学5年",
+      "field": "生物",
+      "diagramId": null,
+      "nameJa": "動物のからだと環境",
+      "nameKana": "どうぶつのからだとかんきょう",
+      "name": {
+        "en": "Animal Bodies and Their Environment",
+        "vi": "Cơ thể động vật và môi trường"
+      },
+      "description": {
+        "ja": "動物のからだの形や感覚が、暮らす場所と食べものにどう関係するかを調べる。",
+        "en": "Examine how an animal's shape and senses relate to where it lives and what it eats.",
+        "vi": "Tìm hiểu hình dáng và giác quan của động vật liên quan thế nào đến nơi sống và thức ăn."
+      },
+      "question": {
+        "ja": "動物のからだは、暮らし方に合わせてどう変わっているの？",
+        "en": "How do animals' bodies change to fit their way of life?",
+        "vi": "Cơ thể động vật thay đổi thế nào để phù hợp với cách sống?"
+      },
+      "concepts": [
+        {
+          "termJa": "適応",
+          "kana": "てきおう",
+          "term": {
+            "en": "adaptation",
+            "vi": "thích nghi"
+          },
+          "noteJa": "暮らしに合ったからだの形や習性。"
+        },
+        {
+          "termJa": "えら",
+          "kana": "えら",
+          "term": {
+            "en": "gills",
+            "vi": "mang"
+          },
+          "noteJa": "魚が水中で酸素を取り込む器官。"
+        },
+        {
+          "termJa": "肺",
+          "kana": "はい",
+          "term": {
+            "en": "lungs",
+            "vi": "phổi"
+          },
+          "noteJa": "陸上動物が空気中の酸素を取り込む器官。"
+        },
+        {
+          "termJa": "五感",
+          "kana": "ごかん",
+          "term": {
+            "en": "five senses",
+            "vi": "năm giác quan"
+          },
+          "noteJa": "視覚・聴覚・嗅覚・味覚・触覚。"
+        }
+      ],
+      "observe": [
+        {
+          "ja": "鳥のくちばしの形を3種類比べる。",
+          "en": "Compare the beaks of three kinds of birds.",
+          "vi": "So sánh mỏ của ba loại chim."
+        },
+        {
+          "ja": "魚のえらと陸上動物の肺を比べる。",
+          "en": "Compare fish gills with the lungs of land animals.",
+          "vi": "So sánh mang cá với phổi của động vật trên cạn."
+        },
+        {
+          "ja": "自分の五感で得られる情報をリストにする。",
+          "en": "List information you get through your five senses.",
+          "vi": "Liệt kê thông tin nhận được qua năm giác quan."
+        },
+        {
+          "ja": "からだの形と暮らしの関係をまとめる。",
+          "en": "Summarise how body shape relates to lifestyle.",
+          "vi": "Tóm tắt mối liên hệ giữa hình dáng cơ thể và cách sống."
+        }
+      ],
+      "check": [
+        {
+          "q": {
+            "ja": "魚が水中で酸素をとる器官は？",
+            "en": "Which organ do fish use to take oxygen in water?",
+            "vi": "Cá dùng cơ quan nào để lấy oxy trong nước?"
+          },
+          "choices": [
+            {
+              "ja": "えら",
+              "en": "gills",
+              "vi": "mang"
+            },
+            {
+              "ja": "肺",
+              "en": "lungs",
+              "vi": "phổi"
+            },
+            {
+              "ja": "皮膚",
+              "en": "skin",
+              "vi": "da"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "魚はえらで水中の酸素を取り出しているよ。",
+            "en": "Fish extract dissolved oxygen through their gills.",
+            "vi": "Cá lấy oxy hòa tan qua mang."
+          }
+        },
+        {
+          "q": {
+            "ja": "細く長いくちばしは、何に向いている？",
+            "en": "What is a long, thin beak good for?",
+            "vi": "Mỏ dài và mảnh phù hợp với việc gì?"
+          },
+          "choices": [
+            {
+              "ja": "泥の中の虫をつかまえる",
+              "en": "catching worms in mud",
+              "vi": "bắt sâu trong bùn"
+            },
+            {
+              "ja": "種を割る",
+              "en": "cracking seeds",
+              "vi": "bẻ hạt"
+            },
+            {
+              "ja": "肉を切る",
+              "en": "cutting meat",
+              "vi": "cắt thịt"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "シギなどは細いくちばしで泥の中の小さな生き物をつかまえるよ。",
+            "en": "Sandpipers use thin beaks to pick small creatures out of mud.",
+            "vi": "Dên biển dùng mỏ mảnh để bắt sinh vật nhỏ trong bùn."
+          }
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": []
+    },
+    {
+      "id": "light",
+      "grade": "小学5年",
+      "field": "物理",
+      "diagramId": null,
+      "nameJa": "光の性質",
+      "nameKana": "ひかりのせいしつ",
+      "name": {
+        "en": "Properties of Light",
+        "vi": "Tính chất của ánh sáng"
+      },
+      "description": {
+        "ja": "光の直進・反射・屈折を調べ、影や見え方の不思議を考える。",
+        "en": "Investigate straight-line travel, reflection and refraction, and explain shadows and appearances.",
+        "vi": "Tìm hiểu sự truyền thẳng, phản xạ và khúc xạ của ánh sáng."
+      },
+      "question": {
+        "ja": "光はどんなふうに進むの？",
+        "en": "How does light travel?",
+        "vi": "Ánh sáng truyền đi như thế nào?"
+      },
+      "concepts": [
+        {
+          "termJa": "直進",
+          "kana": "ちょくしん",
+          "term": {
+            "en": "rectilinear propagation",
+            "vi": "truyền thẳng"
+          },
+          "noteJa": "光は同じ向きにまっすぐ進む。"
+        },
+        {
+          "termJa": "反射",
+          "kana": "はんしゃ",
+          "term": {
+            "en": "reflection",
+            "vi": "phản xạ"
+          },
+          "noteJa": "物体に当たった光が戻ってくること。"
+        },
+        {
+          "termJa": "屈折",
+          "kana": "くっせつ",
+          "term": {
+            "en": "refraction",
+            "vi": "khúc xạ"
+          },
+          "noteJa": "空気と水などで光の向きが変わること。"
+        },
+        {
+          "termJa": "影",
+          "kana": "かげ",
+          "term": {
+            "en": "shadow",
+            "vi": "bóng"
+          },
+          "noteJa": "光が遮られてできる暗い部分。"
+        }
+      ],
+      "observe": [
+        {
+          "ja": "暗い部屋で懐中電灯の光を紙に当てる。",
+          "en": "Shine a torch on paper in a dark room.",
+          "vi": "Chiếu đèn pin vào giấy trong phòng tối."
+        },
+        {
+          "ja": "鏡に光を当てて、向きが変わることを見る。",
+          "en": "Shine light on a mirror and watch it change direction.",
+          "vi": "Chiếu sáng vào gương và quan sát hướng đổi."
+        },
+        {
+          "ja": "水を入れたコップに鉛筆を入れて見え方を比べる。",
+          "en": "Put a pencil in a glass of water and compare how it looks.",
+          "vi": "Đặt bút chì vào cốc nước và so sánh cách nhìn."
+        },
+        {
+          "ja": "光の進み方を矢印で図に書く。",
+          "en": "Draw arrows to show how the light travelled.",
+          "vi": "Vẽ mũi tên thể hiện đường đi của ánh sáng."
+        }
+      ],
+      "check": [
+        {
+          "q": {
+            "ja": "光が物体に当たって戻ってくることを何という？",
+            "en": "What is light bouncing back called?",
+            "vi": "Ánh sáng bật lại khi chạm vật gọi là gì?"
+          },
+          "choices": [
+            {
+              "ja": "反射",
+              "en": "reflection",
+              "vi": "phản xạ"
+            },
+            {
+              "ja": "屈折",
+              "en": "refraction",
+              "vi": "khúc xạ"
+            },
+            {
+              "ja": "直進",
+              "en": "straight travel",
+              "vi": "truyền thẳng"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "鏡や水面で光が跳ね返るのが反射だよ。",
+            "en": "Light bouncing off a mirror or water is reflection.",
+            "vi": "Ánh sáng bật lại trên gương hoặc mặt nước là phản xạ."
+          }
+        },
+        {
+          "q": {
+            "ja": "水の中の鉛筆が曲がって見えるのはなぜ？",
+            "en": "Why does a pencil in water look bent?",
+            "vi": "Vì sao bút chì trong nước trông bị gãy?"
+          },
+          "choices": [
+            {
+              "ja": "光が屈折するから",
+              "en": "light refracts",
+              "vi": "ánh sáng bị khúc xạ"
+            },
+            {
+              "ja": "光が消えるから",
+              "en": "light disappears",
+              "vi": "ánh sáng biến mất"
+            },
+            {
+              "ja": "鉛筆が本当に曲がるから",
+              "en": "the pencil really bends",
+              "vi": "bút chì thật sự bị cong"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "空気と水の境で光の向きが変わるため、曲がって見えるよ。",
+            "en": "Light changes direction at the air–water boundary, so it looks bent.",
+            "vi": "Ánh sáng đổi hướng ở ranh giới không khí–nước nên trông bút bị gãy."
+          }
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": []
+    },
+    {
+      "id": "sound",
+      "grade": "小学5年",
+      "field": "物理",
+      "diagramId": null,
+      "nameJa": "音の性質",
+      "nameKana": "おとのせいしつ",
+      "name": {
+        "en": "Properties of Sound",
+        "vi": "Tính chất của âm thanh"
+      },
+      "description": {
+        "ja": "音が振動で生まれ、空気などを伝わって届くことを実験で確かめる。",
+        "en": "Use experiments to show that sound comes from vibration and travels through air and solids.",
+        "vi": "Thực nghiệm chứng minh âm thanh phát sinh từ dao động và truyền qua không khí."
+      },
+      "question": {
+        "ja": "音はどうやって伝わるの？",
+        "en": "How does sound travel?",
+        "vi": "Âm thanh truyền đi như thế nào?"
+      },
+      "concepts": [
+        {
+          "termJa": "振動",
+          "kana": "しんどう",
+          "term": {
+            "en": "vibration",
+            "vi": "dao động"
+          },
+          "noteJa": "物体が小さく繰り返し動くこと。"
+        },
+        {
+          "termJa": "音の高さ",
+          "kana": "おとのたかさ",
+          "term": {
+            "en": "pitch",
+            "vi": "độ cao của âm"
+          },
+          "noteJa": "振動の速さで決まる。"
+        },
+        {
+          "termJa": "音量",
+          "kana": "おんりょう",
+          "term": {
+            "en": "volume",
+            "vi": "độ to"
+          },
+          "noteJa": "振動の大きさで決まる。"
+        },
+        {
+          "termJa": "伝播",
+          "kana": "でんぱ",
+          "term": {
+            "en": "propagation",
+            "vi": "sự truyền"
+          },
+          "noteJa": "音が周りへ広がっていくこと。"
+        }
+      ],
+      "observe": [
+        {
+          "ja": "ピアノやギターの弦を弾き、振動を見る。",
+          "en": "Pluck a piano or guitar string and watch it vibrate.",
+          "vi": "Gảy dây đàn và quan sát sự dao động."
+        },
+        {
+          "ja": "コップに水を入れ、指でこすって音を出す。",
+          "en": "Rub a wet finger around a glass rim to make a sound.",
+          "vi": "Dùng ngón tay ướt chà miệng ly để tạo âm."
+        },
+        {
+          "ja": "糸電話で音が伝わることを確かめる。",
+          "en": "Use a string telephone to show sound travelling.",
+          "vi": "Dùng điện thoại dây để kiểm tra âm truyền đi."
+        },
+        {
+          "ja": "高い音と低い音の違いを振動の速さと結びつける。",
+          "en": "Relate high and low sounds to speed of vibration.",
+          "vi": "Liên hệ âm cao/thấp với tốc độ dao động."
+        }
+      ],
+      "check": [
+        {
+          "q": {
+            "ja": "音のもとは何？",
+            "en": "What produces sound?",
+            "vi": "Nguồn gốc của âm thanh là gì?"
+          },
+          "choices": [
+            {
+              "ja": "振動",
+              "en": "vibration",
+              "vi": "dao động"
+            },
+            {
+              "ja": "光",
+              "en": "light",
+              "vi": "ánh sáng"
+            },
+            {
+              "ja": "熱",
+              "en": "heat",
+              "vi": "nhiệt"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "物体が振動すると周りの空気も揺れて音になるよ。",
+            "en": "A vibrating object shakes the surrounding air, making sound.",
+            "vi": "Vật dao động làm không khí rung và tạo ra âm thanh."
+          }
+        },
+        {
+          "q": {
+            "ja": "振動が速くなると音はどうなる？",
+            "en": "What happens when vibration gets faster?",
+            "vi": "Dao động nhanh hơn thì âm thanh thế nào?"
+          },
+          "choices": [
+            {
+              "ja": "高くなる",
+              "en": "it gets higher",
+              "vi": "cao hơn"
+            },
+            {
+              "ja": "低くなる",
+              "en": "it gets lower",
+              "vi": "thấp hơn"
+            },
+            {
+              "ja": "大きくなる",
+              "en": "it gets louder",
+              "vi": "to hơn"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "1秒間の振動数が多いほど高い音になるよ。",
+            "en": "More vibrations per second make a higher pitch.",
+            "vi": "Dao động nhiều lần mỗi giây tạo cao độ cao hơn."
+          }
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": []
+    },
+    {
+      "id": "moon-sun",
+      "grade": "小学5年",
+      "field": "宇宙",
+      "diagramId": "moon",
+      "nameJa": "月と太陽",
+      "nameKana": "つきとたいよう",
+      "name": {
+        "en": "The Moon and the Sun",
+        "vi": "Mặt trăng và Mặt trời"
+      },
+      "description": {
+        "ja": "月の満ち欠けを観察し、太陽の光の反射と月の公転で説明する。",
+        "en": "Observe the phases of the Moon and explain them by reflected sunlight and orbit.",
+        "vi": "Quan sát các pha của Mặt trăng và giải thích bằng ánh sáng phản xạ và quỹ đạo."
+      },
+      "question": {
+        "ja": "月の形はなぜ毎日変わるの？",
+        "en": "Why does the Moon look different each day?",
+        "vi": "Vì sao Mặt trăng trông khác mỗi ngày?"
+      },
+      "concepts": [
+        {
+          "termJa": "満ち欠け",
+          "kana": "みちかけ",
+          "term": {
+            "en": "phases of the Moon",
+            "vi": "các pha của Mặt trăng"
+          },
+          "noteJa": "月の見え方が変わること。"
+        },
+        {
+          "termJa": "反射",
+          "kana": "はんしゃ",
+          "term": {
+            "en": "reflection",
+            "vi": "phản xạ"
+          },
+          "noteJa": "月は太陽の光を反射して光る。"
+        },
+        {
+          "termJa": "公転",
+          "kana": "こうてん",
+          "term": {
+            "en": "revolution",
+            "vi": "quỹ đạo"
+          },
+          "noteJa": "月が地球のまわりを回ること。"
+        },
+        {
+          "termJa": "新月",
+          "kana": "しんげつ",
+          "term": {
+            "en": "new moon",
+            "vi": "trăng mới"
+          },
+          "noteJa": "月が太陽と地球の間にあるとき。"
+        }
+      ],
+      "observe": [
+        {
+          "ja": "8日間、同じ時間に月の形をスケッチする。",
+          "en": "Sketch the Moon at the same time for eight days.",
+          "vi": "Vẽ Mặt trăng vào cùng một giờ trong tám ngày."
+        },
+        {
+          "ja": "球と懐中電灯で太陽・地球・月の関係を再現する。",
+          "en": "Model Sun–Earth–Moon with a ball and torch.",
+          "vi": "Mô phỏng Mặt trời–Trái Đất–Mặt trăng bằng bóng và đèn."
+        },
+        {
+          "ja": "月が太陽の光を反射して光ることを確認する。",
+          "en": "Confirm that the Moon shines by reflected sunlight.",
+          "vi": "Kiểm tra Mặt trăng sáng do phản xạ ánh sáng Mặt trời."
+        },
+        {
+          "ja": "満月と新月の位置を図にまとめる。",
+          "en": "Draw the positions of full moon and new moon.",
+          "vi": "Vẽ vị trí trăng tròn và trăng mới."
+        }
+      ],
+      "check": [
+        {
+          "q": {
+            "ja": "月が光って見える理由は？",
+            "en": "Why does the Moon appear to shine?",
+            "vi": "Vì sao Mặt trăng trông sáng?"
+          },
+          "choices": [
+            {
+              "ja": "太陽の光を反射している",
+              "en": "it reflects sunlight",
+              "vi": "phản xạ ánh sáng Mặt trời"
+            },
+            {
+              "ja": "自分で光っている",
+              "en": "it makes its own light",
+              "vi": "tự phát sáng"
+            },
+            {
+              "ja": "地球の光を受けている",
+              "en": "it receives light from Earth",
+              "vi": "nhận sáng từ Trái Đất"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "月は自分では光らず、太陽の光を反射しているよ。",
+            "en": "The Moon does not glow on its own; it reflects sunlight.",
+            "vi": "Mặt trăng không tự phát sáng mà phản xạ ánh sáng Mặt trời."
+          }
+        },
+        {
+          "q": {
+            "ja": "月が地球のまわりを一周するのは約何日？",
+            "en": "About how long is one Moon orbit?",
+            "vi": "Mặt trăng đi hết một vòng quanh Trái Đất trong bao lâu?"
+          },
+          "choices": [
+            {
+              "ja": "約27日",
+              "en": "about 27 days",
+              "vi": "khoảng 27 ngày"
+            },
+            {
+              "ja": "約7日",
+              "en": "about 7 days",
+              "vi": "khoảng 7 ngày"
+            },
+            {
+              "ja": "約365日",
+              "en": "about 365 days",
+              "vi": "khoảng 365 ngày"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "月は約27日かけて地球のまわりを一周するよ。",
+            "en": "The Moon takes about 27 days to orbit Earth.",
+            "vi": "Mặt trăng mất khoảng 27 ngày để đi một vòng quanh Trái Đất."
+          }
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": []
+    },
+    {
+      "id": "solutions-combustion",
+      "grade": "小学5年",
+      "field": "化学",
+      "diagramId": "combustion",
+      "nameJa": "水溶液と燃焼",
+      "nameKana": "すいようえきとねんしょう",
+      "name": {
+        "en": "Solutions and Combustion",
+        "vi": "Dung dịch và sự cháy"
+      },
+      "description": {
+        "ja": "ものが溶けることと燃えることを、酸素や二酸化炭素の視点から調べる。",
+        "en": "Study dissolving and burning through the roles of oxygen and carbon dioxide.",
+        "vi": "Tìm hiểu hòa tan và cháy qua vai trò của oxy và carbon dioxide."
+      },
+      "question": {
+        "ja": "ものが燃えるとき、何が起きているの？",
+        "en": "What happens when something burns?",
+        "vi": "Chuyện gì xảy ra khi vật cháy?"
+      },
+      "concepts": [
+        {
+          "termJa": "酸素",
+          "kana": "さんそ",
+          "term": {
+            "en": "oxygen",
+            "vi": "oxy"
+          },
+          "noteJa": "燃焼を支える気体。"
+        },
+        {
+          "termJa": "二酸化炭素",
+          "kana": "にさんかたんそ",
+          "term": {
+            "en": "carbon dioxide",
+            "vi": "carbon dioxide"
+          },
+          "noteJa": "燃焼で多く生じる気体。"
+        },
+        {
+          "termJa": "燃焼",
+          "kana": "ねんしょう",
+          "term": {
+            "en": "combustion",
+            "vi": "sự cháy"
+          },
+          "noteJa": "酸素と結びついて熱と光を出すこと。"
+        },
+        {
+          "termJa": "水溶液",
+          "kana": "すいようえき",
+          "term": {
+            "en": "aqueous solution",
+            "vi": "dung dịch nước"
+          },
+          "noteJa": "物質が水に溶けたもの。"
+        }
+      ],
+      "observe": [
+        {
+          "ja": "ロウソクをガラス瓶で覆い、火が消えるまで見る。",
+          "en": "Cover a candle with a jar and watch the flame go out.",
+          "vi": "Úp bình thủy tinh lên nến và xem ngọn lửa tắt."
+        },
+        {
+          "ja": "燃えた後の気体を石灰水で調べる。",
+          "en": "Test the gas after burning with limewater.",
+          "vi": "Thử khí sau khi cháy bằng nước vôi trong."
+        },
+        {
+          "ja": "塩や砂糖を水に溶かして違いを比べる。",
+          "en": "Dissolve salt and sugar in water and compare.",
+          "vi": "Hòa muối và đường vào nước rồi so sánh."
+        },
+        {
+          "ja": "燃えるために必要なものをまとめる。",
+          "en": "Summarise what is needed for burning.",
+          "vi": "Tóm tắt điều kiện cần để cháy."
+        }
+      ],
+      "check": [
+        {
+          "q": {
+            "ja": "燃焼に必要な気体は？",
+            "en": "Which gas is needed for burning?",
+            "vi": "Khí nào cần cho sự cháy?"
+          },
+          "choices": [
+            {
+              "ja": "酸素",
+              "en": "oxygen",
+              "vi": "oxy"
+            },
+            {
+              "ja": "窒素",
+              "en": "nitrogen",
+              "vi": "nitơ"
+            },
+            {
+              "ja": "二酸化炭素",
+              "en": "carbon dioxide",
+              "vi": "carbon dioxide"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "酸素がなければ火は続かないよ。",
+            "en": "A flame cannot continue without oxygen.",
+            "vi": "Không có oxy thì lửa không cháy tiếp."
+          }
+        },
+        {
+          "q": {
+            "ja": "燃えた後に多くできる気体は？",
+            "en": "Which gas is produced in large amounts by burning?",
+            "vi": "Khí nào tạo ra nhiều sau khi cháy?"
+          },
+          "choices": [
+            {
+              "ja": "二酸化炭素",
+              "en": "carbon dioxide",
+              "vi": "carbon dioxide"
+            },
+            {
+              "ja": "酸素",
+              "en": "oxygen",
+              "vi": "oxy"
+            },
+            {
+              "ja": "水素",
+              "en": "hydrogen",
+              "vi": "hydro"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "木炭やロウソクが燃えると二酸化炭素ができるよ。",
+            "en": "Burning charcoal or wax produces carbon dioxide.",
+            "vi": "Than hoặc sáp cháy tạo ra carbon dioxide."
+          }
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": []
+    },
+    {
+      "id": "plants-environment",
+      "grade": "小学6年",
+      "field": "生物",
+      "diagramId": null,
+      "nameJa": "植物と環境",
+      "nameKana": "しょくぶつとかんきょう",
+      "name": {
+        "en": "Plants and Their Environment",
+        "vi": "Thực vật và môi trường"
+      },
+      "description": {
+        "ja": "光合成・蒸散・葉の並びなど、植物が環境に適応する仕組みを調べる。",
+        "en": "Investigate photosynthesis, transpiration and leaf arrangement as plant adaptations.",
+        "vi": "Tìm hiểu quang hợp, thoát hơi nước và cách xếp lá như sự thích nghi của thực vật."
+      },
+      "question": {
+        "ja": "植物は環境に合わせてどんな工夫をしているの？",
+        "en": "How do plants adapt to their environment?",
+        "vi": "Thực vật thích nghi với môi trường bằng cách nào?"
+      },
+      "concepts": [
+        {
+          "termJa": "光合成",
+          "kana": "こうごうせい",
+          "term": {
+            "en": "photosynthesis",
+            "vi": "quang hợp"
+          },
+          "noteJa": "光を使って栄養分を作ること。"
+        },
+        {
+          "termJa": "蒸散",
+          "kana": "じょうさん",
+          "term": {
+            "en": "transpiration",
+            "vi": "thoát hơi nước"
+          },
+          "noteJa": "葉から水が蒸発すること。"
+        },
+        {
+          "termJa": "でんぷん",
+          "kana": "でんぷん",
+          "term": {
+            "en": "starch",
+            "vi": "tinh bột"
+          },
+          "noteJa": "光合成で作られる栄養分。"
+        },
+        {
+          "termJa": "適応",
+          "kana": "てきおう",
+          "term": {
+            "en": "adaptation",
+            "vi": "thích nghi"
+          },
+          "noteJa": "環境に合った形や働き。"
+        }
+      ],
+      "observe": [
+        {
+          "ja": "日当たりの違う場所の葉の色と大きさを比べる。",
+          "en": "Compare leaf colour and size in sunny and shady places.",
+          "vi": "So sánh màu và kích thước lá ở nơi nắng và bóng râm."
+        },
+        {
+          "ja": "葉にビニール袋をかぶせ、水滴を観察する。",
+          "en": "Bag a leaf and observe water droplets inside.",
+          "vi": "Bọc túi ni lông vào lá và quan sát giọt nước."
+        },
+        {
+          "ja": "水生植物と陸生植物の葉の形を比べる。",
+          "en": "Compare leaves of aquatic and land plants.",
+          "vi": "So sánh lá thực vật nước và thực vật cạn."
+        },
+        {
+          "ja": "光を受ける葉の並びを観察する。",
+          "en": "Observe how leaves are arranged to catch light.",
+          "vi": "Quan sát cách xếp lá để nhận ánh sáng."
+        }
+      ],
+      "check": [
+        {
+          "q": {
+            "ja": "光合成で作られる栄養分は？",
+            "en": "What nutrient is made by photosynthesis?",
+            "vi": "Chất dinh dưỡng tạo ra trong quang hợp là gì?"
+          },
+          "choices": [
+            {
+              "ja": "でんぷん",
+              "en": "starch",
+              "vi": "tinh bột"
+            },
+            {
+              "ja": "たんぱく質",
+              "en": "protein",
+              "vi": "đạm"
+            },
+            {
+              "ja": "脂肪",
+              "en": "fat",
+              "vi": "chất béo"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "葉緑体が光を使ってでんぷんを作るよ。",
+            "en": "Chloroplasts use light to make starch.",
+            "vi": "Lục lạp dùng ánh sáng để tạo tinh bột."
+          }
+        },
+        {
+          "q": {
+            "ja": "葉から水が蒸発することを何という？",
+            "en": "What is water evaporating from leaves called?",
+            "vi": "Nước bay hơi từ lá gọi là gì?"
+          },
+          "choices": [
+            {
+              "ja": "蒸散",
+              "en": "transpiration",
+              "vi": "thoát hơi nước"
+            },
+            {
+              "ja": "呼吸",
+              "en": "respiration",
+              "vi": "hô hấp"
+            },
+            {
+              "ja": "発酵",
+              "en": "fermentation",
+              "vi": "lên men"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "葉の気孔から水が出ていくのが蒸散だよ。",
+            "en": "Water leaves through stomata in a process called transpiration.",
+            "vi": "Nước thoát qua khí khổng trên lá gọi là thoát hơi nước."
+          }
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": []
+    },
+    {
+      "id": "electricity",
+      "grade": "小学6年",
+      "field": "物理",
+      "diagramId": "circuit",
+      "nameJa": "電気の性質",
+      "nameKana": "でんきのせいしつ",
+      "name": {
+        "en": "Electricity: Series and Parallel Circuits",
+        "vi": "Điện: mạch nối tiếp và song song"
+      },
+      "description": {
+        "ja": "直列・並列の回路を作り、電球の明るさと電流の違いを調べる。",
+        "en": "Build series and parallel circuits and compare brightness and current.",
+        "vi": "Lắp mạch nối tiếp và song song, so sánh độ sáng và dòng điện."
+      },
+      "question": {
+        "ja": "直列と並列、回路はどう違うの？",
+        "en": "How do series and parallel circuits differ?",
+        "vi": "Mạch nối tiếp và song song khác nhau thế nào?"
+      },
+      "concepts": [
+        {
+          "termJa": "直列",
+          "kana": "ちょくれつ",
+          "term": {
+            "en": "series circuit",
+            "vi": "mạch nối tiếp"
+          },
+          "noteJa": "部品を一列に続げた回路。"
+        },
+        {
+          "termJa": "並列",
+          "kana": "へいれつ",
+          "term": {
+            "en": "parallel circuit",
+            "vi": "mạch song song"
+          },
+          "noteJa": "部品を分岐してつないだ回路。"
+        },
+        {
+          "termJa": "電流",
+          "kana": "でんりゅう",
+          "term": {
+            "en": "electric current",
+            "vi": "dòng điện"
+          },
+          "noteJa": "電気の流れ。"
+        },
+        {
+          "termJa": "電圧",
+          "kana": "でんあつ",
+          "term": {
+            "en": "voltage",
+            "vi": "điện áp"
+          },
+          "noteJa": "電気を押し出す力。"
+        }
+      ],
+      "observe": [
+        {
+          "ja": "電池と豆電球で直列回路を作る。",
+          "en": "Build a series circuit with a battery and bulb.",
+          "vi": "Lắp mạch nối tiếp bằng pin và bóng đèn."
+        },
+        {
+          "ja": "並列回路を作り、球の明るさを比べる。",
+          "en": "Build a parallel circuit and compare bulb brightness.",
+          "vi": "Lắp mạch song song và so sánh độ sáng."
+        },
+        {
+          "ja": "一つの球を外したときの変化を観察する。",
+          "en": "Observe what happens when one bulb is removed.",
+          "vi": "Quan sát điều gì xảy ra khi tháo một bóng đèn."
+        },
+        {
+          "ja": "スイッチの位置による違いを調べる。",
+          "en": "Test how switch position affects the circuit.",
+          "vi": "Kiểm tra vị trí công tắc ảnh hưởng thế nào."
+        }
+      ],
+      "check": [
+        {
+          "q": {
+            "ja": "一つの電球が切れても他の電球がつくのはどちらの回路？",
+            "en": "Which circuit keeps other bulbs lit if one fails?",
+            "vi": "Mạch nào giữ các bóng khác sáng khi một bóng hỏng?"
+          },
+          "choices": [
+            {
+              "ja": "並列",
+              "en": "parallel",
+              "vi": "song song"
+            },
+            {
+              "ja": "直列",
+              "en": "series",
+              "vi": "nối tiếp"
+            },
+            {
+              "ja": "どちらも同じ",
+              "en": "both the same",
+              "vi": "cả hai như nhau"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "並列は分岐しているので、一つが切れてもほかには電流が流れるよ。",
+            "en": "Parallel branches let current flow through the others.",
+            "vi": "Mạch song song có nhánh riêng nên dòng vẫn chạy qua bóng khác."
+          }
+        },
+        {
+          "q": {
+            "ja": "直列で電球を増やすと明るさはどうなる？",
+            "en": "What happens to brightness as more bulbs are added in series?",
+            "vi": "Thêm bóng vào mạch nối tiếp thì độ sáng thế nào?"
+          },
+          "choices": [
+            {
+              "ja": "暗くなる",
+              "en": "they get dimmer",
+              "vi": "tối hơn"
+            },
+            {
+              "ja": "明るくなる",
+              "en": "they get brighter",
+              "vi": "sáng hơn"
+            },
+            {
+              "ja": "変わらない",
+              "en": "unchanged",
+              "vi": "không đổi"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "電圧が分けられるので、電球が増えると一つずつ暗くなるよ。",
+            "en": "Voltage is shared, so each bulb gets dimmer.",
+            "vi": "Điện áp được chia nên mỗi bóng mờ dần."
+          }
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": []
+    },
+    {
+      "id": "heat",
+      "grade": "小学6年",
+      "field": "物理",
+      "diagramId": null,
+      "nameJa": "熱の伝わり方",
+      "nameKana": "ねつのつたわりかた",
+      "name": {
+        "en": "How Heat Moves",
+        "vi": "Sự truyền nhiệt"
+      },
+      "description": {
+        "ja": "伝導・対流・放射の違いを、身近な実験で確かめる。",
+        "en": "Distinguish conduction, convection and radiation with everyday experiments.",
+        "vi": "Phân biệt dẫn nhiệt, đối lưu và bức xạ bằng thí nghiệm quen thuộc."
+      },
+      "question": {
+        "ja": "熱はどのように伝わるの？",
+        "en": "How does heat move?",
+        "vi": "Nhiệt truyền đi như thế nào?"
+      },
+      "concepts": [
+        {
+          "termJa": "伝導",
+          "kana": "でんどう",
+          "term": {
+            "en": "conduction",
+            "vi": "dẫn nhiệt"
+          },
+          "noteJa": "物体の中を熱が伝わること。"
+        },
+        {
+          "termJa": "対流",
+          "kana": "たいりゅう",
+          "term": {
+            "en": "convection",
+            "vi": "đối lưu"
+          },
+          "noteJa": "液体・気体の流れで熱が運ばれること。"
+        },
+        {
+          "termJa": "放射",
+          "kana": "ほうしゃ",
+          "term": {
+            "en": "radiation",
+            "vi": "bức xạ"
+          },
+          "noteJa": "光や赤外線で熱が伝わること。"
+        },
+        {
+          "termJa": "熱膨張",
+          "kana": "ねつぼうちょう",
+          "term": {
+            "en": "thermal expansion",
+            "vi": "giãn nở nhiệt"
+          },
+          "noteJa": "温めると大きくなること。"
+        }
+      ],
+      "observe": [
+        {
+          "ja": "金属の棒の一端を熱し、反対端の蝋が落ちるまで見る。",
+          "en": "Heat one end of a metal rod and watch wax fall from the other.",
+          "vi": "Đốt một đầu thanh kim loại và xem sáp ở đầu kia rơi."
+        },
+        {
+          "ja": "水を温め、色の違いで対流の流れを見る。",
+          "en": "Warm water and watch convection using colour differences.",
+          "vi": "Đun nước và quan sát dòng đối lưu qua màu."
+        },
+        {
+          "ja": "太陽の暖かさを手で感じ、放射を確認する。",
+          "en": "Feel the Sun's warmth to confirm radiation.",
+          "vi": "Cảm nhận sự ấm áp của Mặt trời để nhận biết bức xạ."
+        },
+        {
+          "ja": "バイメタルのふきとけを観察する。",
+          "en": "Observe a bimetal strip bending when heated.",
+          "vi": "Quan sát thanh song kim loại uốn khi nóng."
+        }
+      ],
+      "check": [
+        {
+          "q": {
+            "ja": "金属の棒の中を伝わる熱の移動は？",
+            "en": "Heat travelling along a metal rod is mainly?",
+            "vi": "Nhiệt truyền trong thanh kim loại chủ yếu là?"
+          },
+          "choices": [
+            {
+              "ja": "伝導",
+              "en": "conduction",
+              "vi": "dẫn nhiệt"
+            },
+            {
+              "ja": "対流",
+              "en": "convection",
+              "vi": "đối lưu"
+            },
+            {
+              "ja": "放射",
+              "en": "radiation",
+              "vi": "bức xạ"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "金属は熱を伝えやすいので、伝導で熱が移るよ。",
+            "en": "Metal conducts heat well, so heat moves by conduction.",
+            "vi": "Kim loại dẫn nhiệt tốt nên nhiệt truyền bằng dẫn nhiệt."
+          }
+        },
+        {
+          "q": {
+            "ja": "温かい水が上へ、冷たい水が下へ動くことを何という？",
+            "en": "What is warm water rising and cold water sinking called?",
+            "vi": "Nước nóng dâng lên, nước lạnh chìm xuống gọi là gì?"
+          },
+          "choices": [
+            {
+              "ja": "対流",
+              "en": "convection",
+              "vi": "đối lưu"
+            },
+            {
+              "ja": "伝導",
+              "en": "conduction",
+              "vi": "dẫn nhiệt"
+            },
+            {
+              "ja": "蒸発",
+              "en": "evaporation",
+              "vi": "bay hơi"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "水の流れによって熱が運ばれるのが対流だよ。",
+            "en": "Heat carried by the movement of water is convection.",
+            "vi": "Nhiệt được mang theo dòng nước gọi là đối lưu."
+          }
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": []
+    },
+    {
+      "id": "lever-pulley",
+      "grade": "小学6年",
+      "field": "物理",
+      "diagramId": "lever",
+      "nameJa": "てこ・滑車",
+      "nameKana": "てこ・かっしゃ",
+      "name": {
+        "en": "Levers and Pulleys",
+        "vi": "Đòn bẩy và ròng rọc"
+      },
+      "description": {
+        "ja": "てこや滑車を使うと、少ない力で重い物を持ち上げられる仕組みを調べる。",
+        "en": "Explore how levers and pulleys let a small force lift a heavy load.",
+        "vi": "Tìm hiểu đòn bẩy và ròng rọc giúp nâng vật nặng với lực nhỏ."
+      },
+      "question": {
+        "ja": "てこを使うと、なぜ重いものが軽く持ち上がるの？",
+        "en": "Why does a lever make a heavy load easier to lift?",
+        "vi": "Vì sao đòn bẩy giúp nhấc vật nặng dễ hơn?"
+      },
+      "concepts": [
+        {
+          "termJa": "支点",
+          "kana": "してん",
+          "term": {
+            "en": "fulcrum",
+            "vi": "điểm tựa"
+          },
+          "noteJa": "てこが回る中心の点。"
+        },
+        {
+          "termJa": "力点",
+          "kana": "りょくてん",
+          "term": {
+            "en": "effort point",
+            "vi": "điểm tác dụng lực"
+          },
+          "noteJa": "力を加える場所。"
+        },
+        {
+          "termJa": "作用点",
+          "kana": "さようてん",
+          "term": {
+            "en": "load point",
+            "vi": "điểm chịu tải"
+          },
+          "noteJa": "重い物を置く場所。"
+        },
+        {
+          "termJa": "滑車",
+          "kana": "かっしゃ",
+          "term": {
+            "en": "pulley",
+            "vi": "ròng rọc"
+          },
+          "noteJa": "車輪とロープで力の向きを変える道具。"
+        }
+      ],
+      "observe": [
+        {
+          "ja": "定規と消しゴムでてこを作る。",
+          "en": "Make a lever with a ruler and an eraser.",
+          "vi": "Làm đòn bẩy bằng thước và cục tẩy."
+        },
+        {
+          "ja": "支点の位置を変えて、必要な力を比べる。",
+          "en": "Move the fulcrum and compare the force needed.",
+          "vi": "Dời điểm tựa và so sánh lực cần thiết."
+        },
+        {
+          "ja": "動滑車で重りを持ち上げてみる。",
+          "en": "Lift a weight using a movable pulley.",
+          "vi": "Nâng vật bằng ròng rọc di động."
+        },
+        {
+          "ja": "力×腕の長さの関係を数値で確認する。",
+          "en": "Check the force × arm-length relation numerically.",
+          "vi": "Kiểm tra quan hệ lực × cánh tay đòn bằng số."
+        }
+      ],
+      "check": [
+        {
+          "q": {
+            "ja": "てこが回る中心の点を何という？",
+            "en": "What is the pivot point of a lever called?",
+            "vi": "Điểm mà đòn bẩy xoay quanh gọi là gì?"
+          },
+          "choices": [
+            {
+              "ja": "支点",
+              "en": "fulcrum",
+              "vi": "điểm tựa"
+            },
+            {
+              "ja": "力点",
+              "en": "effort point",
+              "vi": "điểm tác dụng lực"
+            },
+            {
+              "ja": "作用点",
+              "en": "load point",
+              "vi": "điểm chịu tải"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "消しゴムなどを置いた、てこの中心になる点が支点だよ。",
+            "en": "The point the lever turns around is the fulcrum.",
+            "vi": "Điểm mà đòn bẩy xoay quanh là điểm tựa."
+          }
+        },
+        {
+          "q": {
+            "ja": "重い物を支点の近くに置くと、必要な力はどうなる？",
+            "en": "If the load is placed close to the fulcrum, what happens to the effort?",
+            "vi": "Đặt vật nặng gần điểm tựa thì lực cần thế nào?"
+          },
+          "choices": [
+            {
+              "ja": "大きくなる",
+              "en": "it gets larger",
+              "vi": "lớn hơn"
+            },
+            {
+              "ja": "小さくなる",
+              "en": "it gets smaller",
+              "vi": "nhỏ hơn"
+            },
+            {
+              "ja": "変わらない",
+              "en": "unchanged",
+              "vi": "không đổi"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "作用点が支点に近いほど、重い物には大きな力が必要だよ。",
+            "en": "The closer the load is to the fulcrum, the more force is needed.",
+            "vi": "Vật càng gần điểm tựa thì cần lực càng lớn."
+          }
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": []
+    },
+    {
+      "id": "strata-earthquakes",
+      "grade": "小学6年",
+      "field": "地学",
+      "diagramId": "strata",
+      "nameJa": "地層・地震・火山",
+      "nameKana": "ちそう・じしん・かざん",
+      "name": {
+        "en": "Strata, Earthquakes and Volcanoes",
+        "vi": "Tầng địa chất, động đất và núi lửa"
+      },
+      "description": {
+        "ja": "地層や化石から過去を読み取り、地震・火山の分布と仕組みを考える。",
+        "en": "Read the past from strata and fossils, and examine where and why earthquakes and volcanoes occur.",
+        "vi": "Đọc quá khứ qua tầng địa chất và hóa thạch, tìm hiểu động đất và núi lửa."
+      },
+      "question": {
+        "ja": "地層から、昔の日本のことが何がわかるの？",
+        "en": "What can strata tell us about ancient Japan?",
+        "vi": "Tầng địa chất cho biết gì về Nhật Bản cổ đại?"
+      },
+      "concepts": [
+        {
+          "termJa": "地層",
+          "kana": "ちそう",
+          "term": {
+            "en": "stratum",
+            "vi": "tầng địa chất"
+          },
+          "noteJa": "砂や泥が積み重なってできた層。"
+        },
+        {
+          "termJa": "化石",
+          "kana": "かせき",
+          "term": {
+            "en": "fossil",
+            "vi": "hóa thạch"
+          },
+          "noteJa": "地層に残る昔の生物の痕跡。"
+        },
+        {
+          "termJa": "堆積",
+          "kana": "たいせき",
+          "term": {
+            "en": "deposition",
+            "vi": "trầm tích"
+          },
+          "noteJa": "土砂が積み重なること。"
+        },
+        {
+          "termJa": "地震",
+          "kana": "じしん",
+          "term": {
+            "en": "earthquake",
+            "vi": "động đất"
+          },
+          "noteJa": "地盤が揺れること。"
+        }
+      ],
+      "observe": [
+        {
+          "ja": "色の違う砂を重ねて、地層を作る。",
+          "en": "Layer coloured sands to model strata.",
+          "vi": "Xếp các lớp cát màu để mô phỏng tầng địa chất."
+        },
+        {
+          "ja": "化石のレプリカを観察し、昔の環境を推測する。",
+          "en": "Observe fossil replicas and infer the ancient environment.",
+          "vi": "Quan sát bản sao hóa thạch và suy luận môi trường xưa."
+        },
+        {
+          "ja": "下の層ほど古いことを確認する。",
+          "en": "Confirm that lower layers are older.",
+          "vi": "Xác nhận lớp dưới cùng là lớp cổ nhất."
+        },
+        {
+          "ja": "地震と火山の分布を日本地図にプロットする。",
+          "en": "Plot earthquakes and volcanoes on a map of Japan.",
+          "vi": "Đánh dấu động đất và núi lửa trên bản đồ Nhật Bản."
+        }
+      ],
+      "check": [
+        {
+          "q": {
+            "ja": "一般的に、地層の下のほうの層は？",
+            "en": "Generally, the lower layers of strata are?",
+            "vi": "Nhìn chung, lớp địa chất ở dưới là?"
+          },
+          "choices": [
+            {
+              "ja": "古い",
+              "en": "older",
+              "vi": "cổ hơn"
+            },
+            {
+              "ja": "新しい",
+              "en": "newer",
+              "vi": "mới hơn"
+            },
+            {
+              "ja": "同じ",
+              "en": "the same age",
+              "vi": "cùng tuổi"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "先に積み重なったものが下になるので、下ほど古いよ。",
+            "en": "What was deposited first lies at the bottom, so lower layers are older.",
+            "vi": "Vật liệu lắng đọng trước nằm dưới cùng nên lớp dưới cổ hơn."
+          }
+        },
+        {
+          "q": {
+            "ja": "地層に残る生物の痕跡を何という？",
+            "en": "What is a trace of ancient life in strata called?",
+            "vi": "Dấu vết sinh vật cổ trong tầng địa chất gọi là gì?"
+          },
+          "choices": [
+            {
+              "ja": "化石",
+              "en": "fossil",
+              "vi": "hóa thạch"
+            },
+            {
+              "ja": "鉱物",
+              "en": "mineral",
+              "vi": "khoáng vật"
+            },
+            {
+              "ja": "結晶",
+              "en": "crystal",
+              "vi": "tinh thể"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "貝殻や骨が地層の中で化石として残ることがあるよ。",
+            "en": "Shells and bones can survive in strata as fossils.",
+            "vi": "Vỏ sò và xương có thể còn lại trong tầng địa chất thành hóa thạch."
+          }
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": []
+    },
+    {
+      "id": "classification-evolution",
+      "grade": "小学6年",
+      "field": "生物",
+      "diagramId": null,
+      "nameJa": "生物の分類と進化",
+      "nameKana": "せいぶつのぶんるいとしんか",
+      "name": {
+        "en": "Classification and Evolution of Living Things",
+        "vi": "Phân loại và tiến hóa của sinh vật"
+      },
+      "description": {
+        "ja": "生物を特徴で分類し、化石の記録から長い時間の変化をたどる。",
+        "en": "Classify living things by features and trace long-term change through the fossil record.",
+        "vi": "Phân loại sinh vật theo đặc điểm và theo dõi sự thay đổi qua hóa thạch."
+      },
+      "question": {
+        "ja": "生物はどうやって分類され、どう変わってきたの？",
+        "en": "How are living things classified, and how have they changed?",
+        "vi": "Sinh vật được phân loại thế nào và đã thay đổi ra sao?"
+      },
+      "concepts": [
+        {
+          "termJa": "分類",
+          "kana": "ぶんるい",
+          "term": {
+            "en": "classification",
+            "vi": "phân loại"
+          },
+          "noteJa": "共通の特徴でグループに分けること。"
+        },
+        {
+          "termJa": "進化",
+          "kana": "しんか",
+          "term": {
+            "en": "evolution",
+            "vi": "tiến hóa"
+          },
+          "noteJa": "長い時間で生物が変わっていくこと。"
+        },
+        {
+          "termJa": "脊椎動物",
+          "kana": "せきついどうぶつ",
+          "term": {
+            "en": "vertebrates",
+            "vi": "động vật có xương sống"
+          },
+          "noteJa": "背骨を持つ動物。"
+        },
+        {
+          "termJa": "適応",
+          "kana": "てきおう",
+          "term": {
+            "en": "adaptation",
+            "vi": "thích nghi"
+          },
+          "noteJa": "環境に合った形になること。"
+        }
+      ],
+      "observe": [
+        {
+          "ja": "身近な生物を「花が咲く／咲かない」などで分ける。",
+          "en": "Group familiar organisms by features such as flowering.",
+          "vi": "Nhóm sinh vật quen thuộc theo đặc điểm như có hoa hay không."
+        },
+        {
+          "ja": "骨格標本を見て脊椎動物の共通点を探す。",
+          "en": "Examine skeletons to find features shared by vertebrates.",
+          "vi": "Xem bộ xương để tìm điểm chung của động vật có xương sống."
+        },
+        {
+          "ja": "馬の化石の連続性を図で追う。",
+          "en": "Trace the sequence of horse fossils in a diagram.",
+          "vi": "Theo dõi chuỗi hóa thạch ngựa bằng sơ đồ."
+        },
+        {
+          "ja": "分類の基準による違いを話し合う。",
+          "en": "Discuss how results change with different criteria.",
+          "vi": "Thảo luận cách kết quả thay đổi theo tiêu chí phân loại."
+        }
+      ],
+      "check": [
+        {
+          "q": {
+            "ja": "分類の基準として不適切なものは？",
+            "en": "Which is a poor criterion for classification?",
+            "vi": "Tiêu chí nào không phù hợp để phân loại?"
+          },
+          "choices": [
+            {
+              "ja": "名前の長さ",
+              "en": "length of the name",
+              "vi": "độ dài của tên"
+            },
+            {
+              "ja": "からだの特徴",
+              "en": "body features",
+              "vi": "đặc điểm cơ thể"
+            },
+            {
+              "ja": "花が咲くか",
+              "en": "whether it flowers",
+              "vi": "có hoa hay không"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "分類には生物の特徴を使うよ。名前の長さは関係ないね。",
+            "en": "Classification uses biological features, not the length of a name.",
+            "vi": "Phân loại dựa trên đặc điểm sinh học, không phải độ dài tên."
+          }
+        },
+        {
+          "q": {
+            "ja": "馬の祖先が少しずつ変わってきたことを何という？",
+            "en": "What do we call the gradual change in horses over time?",
+            "vi": "Sự thay đổi dần dần của tổ tiên ngựa gọi là gì?"
+          },
+          "choices": [
+            {
+              "ja": "進化",
+              "en": "evolution",
+              "vi": "tiến hóa"
+            },
+            {
+              "ja": "分類",
+              "en": "classification",
+              "vi": "phân loại"
+            },
+            {
+              "ja": "繁殖",
+              "en": "reproduction",
+              "vi": "sinh sản"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "ja": "長い時間をかけて形が変わっていくのが進化だよ。",
+            "en": "Change in form over long periods is evolution.",
+            "vi": "Sự thay đổi hình dạng qua thời gian dài là tiến hóa."
+          }
+        }
+      ],
+      "topicIds": [],
+      "galleryIds": []
+    }
+  ]
+}

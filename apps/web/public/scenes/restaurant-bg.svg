@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a Japanese restaurant interior">
+  <style>.ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; } .thin { stroke: #2b2320; stroke-width: 1.3; }</style>
+  <rect width="960" height="540" fill="#f3e9d8"/>
+  <rect y="0" width="960" height="130" fill="#c08a5e"/>
+  <g fill="#fff8ee" class="thin"><rect x="120" y="20" width="150" height="28"/><rect x="420" y="20" width="150" height="28"/><rect x="720" y="20" width="150" height="28"/></g>
+  <rect y="470" width="960" height="70" fill="#c9bda8"/>
+
+  <g id="menu" data-bbox="0,140,160,150">
+    <rect x="0" y="140" width="160" height="150" fill="#fff8ee" class="ink"/>
+    <g class="thin" fill="none"><path d="M0 190 H160 M0 240 H160 M55 140 V290 M110 140 V290"/></g>
+  </g>
+  <g id="bill" data-bbox="280,195,40,30">
+    <path d="M280 195 H320 L310 225 H290 Z" fill="#efc04a" class="ink"/>
+    <path d="M300 225 V240" class="thin" fill="none"/>
+  </g>
+  <g id="kitchen" data-bbox="590,210,120,130">
+    <rect x="590" y="210" width="120" height="130" fill="#3f4d4a" class="ink"/>
+    <rect x="605" y="225" width="90" height="115" fill="#2b2320" class="thin"/>
+    <circle cx="680" cy="285" r="4" fill="#efc04a"/>
+  </g>
+
+  <g id="table" data-bbox="80,330,300,80">
+    <rect x="80" y="330" width="300" height="22" rx="4" fill="#c08a5e" class="ink"/>
+    <path d="M110 352 V410 M350 352 V410" class="thin" fill="none"/>
+  </g>
+  <g id="order" data-bbox="320,360,140,110">
+    <rect x="320" y="360" width="140" height="26" rx="6" fill="#d1495b" class="ink"/>
+    <rect x="330" y="386" width="120" height="70" rx="6" fill="#d1495b" class="thin"/>
+    <path d="M330 456 V480 M450 456 V480" class="thin" fill="none"/>
+  </g>
+
+  <g class="thin" fill="#c08a5e">
+    <rect x="420" y="330" width="140" height="16" rx="3"/>
+    <rect x="660" y="360" width="200" height="18" rx="3"/>
+  </g>
+  <g fill="#fff8ee" class="thin"><rect x="200" y="120" width="80" height="20"/><rect x="440" y="120" width="80" height="20"/></g>
+</svg>

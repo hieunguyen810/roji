@@ -1,0 +1,1965 @@
+{
+  "id": "shrine",
+  "name": "Shinto Shrine",
+  "nameJa": "神社",
+  "width": 960,
+  "height": 540,
+  "background": "/scenes/shrine-bg.svg",
+  "connections": [
+    {
+      "to": "park",
+      "label": "公園へ",
+      "bbox": [
+        406,
+        4,
+        148,
+        52
+      ]
+    },
+    {
+      "to": "onsen",
+      "label": "温泉へ",
+      "bbox": [
+        810,
+        4,
+        146,
+        52
+      ]
+    },
+    {
+      "to": "school",
+      "label": "教室へ",
+      "bbox": [
+        406,
+        60,
+        148,
+        32
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "torii",
+      "label": "鳥居",
+      "bbox": [
+        635,
+        120,
+        320,
+        220
+      ],
+      "vocab": {
+        "word": "鳥居",
+        "reading": "とりい",
+        "meaning": "torii gate",
+        "jlpt": "N4",
+        "example": "赤い鳥居をくぐる。",
+        "examples": [
+          "神社の入り口に大きな鳥居がある。"
+        ],
+        "notes": "A torii marks the entrance to a Shinto shrine.",
+        "exampleFurigana": [
+          {
+            "ruby": "赤い",
+            "key": "赤い",
+            "rt": "あかい"
+          },
+          {
+            "ruby": "鳥居",
+            "key": "鳥居",
+            "rt": "とりい"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "くぐる",
+            "key": "くぐる",
+            "base": "潜る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "神社",
+              "key": "神社",
+              "rt": "じんじゃ"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "入り口",
+              "key": "入り口",
+              "rt": "いりぐち"
+            },
+            {
+              "ruby": "に",
+              "key": "に"
+            },
+            {
+              "ruby": "大きな",
+              "key": "大きな",
+              "rt": "おおきな"
+            },
+            {
+              "ruby": "鳥居",
+              "key": "鳥居",
+              "rt": "とりい"
+            },
+            {
+              "ruby": "が",
+              "key": "が"
+            },
+            {
+              "ruby": "ある",
+              "key": "ある",
+              "base": "有る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sando",
+      "label": "参道",
+      "bbox": [
+        500,
+        355,
+        460,
+        185
+      ],
+      "vocab": {
+        "word": "参道",
+        "reading": "さんどう",
+        "meaning": "shrine approach path",
+        "jlpt": "N3",
+        "example": "参道を歩いて本殿へ向かう。",
+        "examples": [
+          "参道の両側に石灯籠が並んでいる。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "参道",
+            "key": "参道",
+            "rt": "さんどう"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "歩い",
+            "key": "歩い",
+            "base": "歩く",
+            "rt": "あるい"
+          },
+          {
+            "ruby": "て",
+            "key": "て"
+          },
+          {
+            "ruby": "本殿",
+            "key": "本殿",
+            "rt": "ほんでん"
+          },
+          {
+            "ruby": "へ",
+            "key": "へ"
+          },
+          {
+            "ruby": "向かう",
+            "key": "向かう",
+            "rt": "むかう"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "参道",
+              "key": "参道",
+              "rt": "さんどう"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "両側",
+              "key": "両側",
+              "rt": "りょうがわ"
+            },
+            {
+              "ruby": "に",
+              "key": "に"
+            },
+            {
+              "ruby": "石灯籠",
+              "key": "石灯籠",
+              "rt": "いしとうろう"
+            },
+            {
+              "ruby": "が",
+              "key": "が"
+            },
+            {
+              "ruby": "並ん",
+              "key": "並ん",
+              "base": "並ぶ",
+              "rt": "ならん"
+            },
+            {
+              "ruby": "で",
+              "key": "で",
+              "base": "て"
+            },
+            {
+              "ruby": "いる",
+              "key": "いる",
+              "base": "居る"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ishidoro",
+      "label": "石灯籠",
+      "bbox": [
+        170,
+        230,
+        90,
+        150
+      ],
+      "vocab": {
+        "word": "石灯籠",
+        "reading": "いしどうろう",
+        "meaning": "stone lantern",
+        "jlpt": "N2",
+        "example": "石灯籠に灯がともる。",
+        "examples": [
+          "夜になると石灯籠がやさしく光る。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "石灯籠",
+            "key": "石灯籠",
+            "rt": "いしとうろう"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "灯",
+            "key": "灯",
+            "base": "明かり",
+            "rt": "あかり"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "ともる",
+            "key": "ともる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "夜",
+              "key": "夜",
+              "rt": "よる"
+            },
+            {
+              "ruby": "に",
+              "key": "に"
+            },
+            {
+              "ruby": "なる",
+              "key": "なる",
+              "base": "成る"
+            },
+            {
+              "ruby": "と",
+              "key": "と"
+            },
+            {
+              "ruby": "石灯籠",
+              "key": "石灯籠",
+              "rt": "いしとうろう"
+            },
+            {
+              "ruby": "が",
+              "key": "が"
+            },
+            {
+              "ruby": "やさしく",
+              "key": "やさしく",
+              "base": "優しい"
+            },
+            {
+              "ruby": "光る",
+              "key": "光る",
+              "rt": "ひかる"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "temizuya",
+      "label": "手水舎",
+      "bbox": [
+        590,
+        230,
+        120,
+        140
+      ],
+      "vocab": {
+        "word": "手水舎",
+        "reading": "てみずや",
+        "meaning": "water basin for purification",
+        "jlpt": "N2",
+        "example": "手水舎で手を洗う。",
+        "examples": [
+          "参拝の前に手水舎で手と口をすすぐ。"
+        ],
+        "dialogue": [
+          {
+            "speaker": "友人",
+            "ja": "まず手を洗いましょう。",
+            "en": "First, let's wash our hands."
+          },
+          {
+            "speaker": "あなた",
+            "ja": "柄杓を両手で持つんですね。",
+            "en": "We hold the ladle with both hands, right?"
+          }
+        ],
+        "notes": "Purify your hands and mouth before praying.",
+        "exampleFurigana": [
+          {
+            "ruby": "手水舎",
+            "key": "手水舎",
+            "rt": "ちょうずしゃ"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "手",
+            "key": "手",
+            "rt": "て"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "洗う",
+            "key": "洗う",
+            "rt": "あらう"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "参拝",
+              "key": "参拝",
+              "rt": "さんぱい"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "前",
+              "key": "前",
+              "rt": "まえ"
+            },
+            {
+              "ruby": "に",
+              "key": "に"
+            },
+            {
+              "ruby": "手水舎",
+              "key": "手水舎",
+              "rt": "ちょうずしゃ"
+            },
+            {
+              "ruby": "で",
+              "key": "で"
+            },
+            {
+              "ruby": "手",
+              "key": "手",
+              "rt": "て"
+            },
+            {
+              "ruby": "と",
+              "key": "と"
+            },
+            {
+              "ruby": "口",
+              "key": "口",
+              "rt": "くち"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "すすぐ",
+              "key": "すすぐ",
+              "base": "濯ぐ"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "honden",
+      "label": "本殿",
+      "bbox": [
+        200,
+        100,
+        270,
+        180
+      ],
+      "vocab": {
+        "word": "本殿",
+        "reading": "ほんだん",
+        "meaning": "main shrine hall",
+        "jlpt": "N2",
+        "example": "本殿に神様がいる。",
+        "examples": [
+          "本殿の前で静かに祈る。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "本殿",
+            "key": "本殿",
+            "rt": "ほんでん"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "神様",
+            "key": "神様",
+            "rt": "かみさま"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "いる",
+            "key": "いる",
+            "base": "居る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "本殿",
+              "key": "本殿",
+              "rt": "ほんでん"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "前",
+              "key": "前",
+              "rt": "まえ"
+            },
+            {
+              "ruby": "で",
+              "key": "で"
+            },
+            {
+              "ruby": "静か",
+              "key": "静か",
+              "rt": "しずか"
+            },
+            {
+              "ruby": "に",
+              "key": "に",
+              "base": "だ"
+            },
+            {
+              "ruby": "祈る",
+              "key": "祈る",
+              "rt": "いのる"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "haiden",
+      "label": "拝殿",
+      "bbox": [
+        300,
+        140,
+        200,
+        140
+      ],
+      "vocab": {
+        "word": "拝殿",
+        "reading": "はいでん",
+        "meaning": "worship hall",
+        "jlpt": "N2",
+        "example": "拝殿でお参りをする。",
+        "exampleFurigana": [
+          {
+            "ruby": "拝殿",
+            "key": "拝殿",
+            "rt": "はいでん"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "お参り",
+            "key": "お参り",
+            "rt": "おまいり"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "ema",
+      "label": "絵馬",
+      "bbox": [
+        730,
+        240,
+        90,
+        80
+      ],
+      "vocab": {
+        "word": "絵馬",
+        "reading": "えま",
+        "meaning": "votive tablet",
+        "jlpt": "N3",
+        "example": "絵馬に願いを書く。",
+        "examples": [
+          "試験の合格を絵馬に書いた。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "絵馬",
+            "key": "絵馬",
+            "rt": "えま"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "願い",
+            "key": "願い",
+            "rt": "ねがい"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "書く",
+            "key": "書く",
+            "rt": "かく"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "試験",
+              "key": "試験",
+              "rt": "しけん"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "合格",
+              "key": "合格",
+              "rt": "ごうかく"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "絵馬",
+              "key": "絵馬",
+              "rt": "えま"
+            },
+            {
+              "ruby": "に",
+              "key": "に"
+            },
+            {
+              "ruby": "書い",
+              "key": "書い",
+              "base": "書く",
+              "rt": "かい"
+            },
+            {
+              "ruby": "た",
+              "key": "た"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "omamori",
+      "label": "御守り",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "御守り",
+        "reading": "おまもり",
+        "meaning": "good-luck charm",
+        "jlpt": "N2",
+        "example": "御守りを買う。",
+        "examples": [
+          "この御守りは健康にいいです。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "御守り",
+            "key": "御守り",
+            "rt": "おまもり"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "買う",
+            "key": "買う",
+            "rt": "かう"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "この",
+              "key": "この",
+              "base": "此の"
+            },
+            {
+              "ruby": "御守り",
+              "key": "御守り",
+              "rt": "おまもり"
+            },
+            {
+              "ruby": "は",
+              "key": "は"
+            },
+            {
+              "ruby": "健康",
+              "key": "健康",
+              "rt": "けんこう"
+            },
+            {
+              "ruby": "に",
+              "key": "に",
+              "base": "だ"
+            },
+            {
+              "ruby": "いい",
+              "key": "いい",
+              "base": "良い"
+            },
+            {
+              "ruby": "です",
+              "key": "です"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "omikuji",
+      "label": "おみくじ",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "おみくじ",
+        "reading": "おみくじ",
+        "meaning": "fortune slip",
+        "jlpt": "N3",
+        "example": "おみくじを引く。",
+        "dialogue": [
+          {
+            "speaker": "友人",
+            "ja": "おみくじを引いてみましょう。",
+            "en": "Let's draw a fortune slip."
+          },
+          {
+            "speaker": "あなた",
+            "ja": "何が出るかな。大吉ならいいな。",
+            "en": "I wonder what will come out. I hope it's the best fortune."
+          },
+          {
+            "speaker": "友人",
+            "ja": "え、本当に大吉ですよ！",
+            "en": "Wow, it really is the best fortune!"
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "お",
+            "key": "お",
+            "base": "御"
+          },
+          {
+            "ruby": "みくじ",
+            "key": "みくじ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "引く",
+            "key": "引く",
+            "rt": "ひく"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "saisenbako",
+      "label": "賽銭箱",
+      "bbox": [
+        250,
+        350,
+        220,
+        70
+      ],
+      "vocab": {
+        "word": "賽銭箱",
+        "reading": "さいせんばこ",
+        "meaning": "offering box",
+        "jlpt": "N2",
+        "example": "賽銭箱にお金を入れる。",
+        "exampleFurigana": [
+          {
+            "ruby": "賽銭箱",
+            "key": "賽銭箱",
+            "rt": "さいせんばこ"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "お金",
+            "key": "お金",
+            "rt": "おかね"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "入れる",
+            "key": "入れる",
+            "rt": "いれる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "suzu",
+      "label": "鈴",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "鈴",
+        "reading": "すず",
+        "meaning": "bell",
+        "jlpt": "N4",
+        "example": "鈴を鳴らして祈る。",
+        "exampleFurigana": [
+          {
+            "ruby": "鈴",
+            "key": "鈴",
+            "rt": "すず"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "鳴らし",
+            "key": "鳴らし",
+            "base": "鳴らす",
+            "rt": "ならし"
+          },
+          {
+            "ruby": "て",
+            "key": "て"
+          },
+          {
+            "ruby": "祈る",
+            "key": "祈る",
+            "rt": "いのる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "shimenawa",
+      "label": "注連縄",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "注連縄",
+        "reading": "しめなわ",
+        "meaning": "sacred rope",
+        "jlpt": "N1",
+        "example": "注連縄が吊るしてある。",
+        "notes": "A shimenawa marks a sacred boundary.",
+        "exampleFurigana": [
+          {
+            "ruby": "注連縄",
+            "key": "注連縄",
+            "rt": "しめなわ"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "吊るし",
+            "key": "吊るし",
+            "base": "吊るす",
+            "rt": "つるし"
+          },
+          {
+            "ruby": "て",
+            "key": "て"
+          },
+          {
+            "ruby": "ある",
+            "key": "ある",
+            "base": "有る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "komainu",
+      "label": "狛犬",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "狛犬",
+        "reading": "こまいぬ",
+        "meaning": "guardian lion-dog",
+        "jlpt": "N1",
+        "example": "狛犬が本殿を守っている。",
+        "exampleFurigana": [
+          {
+            "ruby": "狛犬",
+            "key": "狛犬",
+            "rt": "こまいぬ"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "本殿",
+            "key": "本殿",
+            "rt": "ほんでん"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "守っ",
+            "key": "守っ",
+            "base": "守る",
+            "rt": "まもっ"
+          },
+          {
+            "ruby": "て",
+            "key": "て"
+          },
+          {
+            "ruby": "いる",
+            "key": "いる",
+            "base": "居る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "suginamiki",
+      "label": "杉並木",
+      "bbox": [
+        0,
+        0,
+        180,
+        540
+      ],
+      "vocab": {
+        "word": "杉並木",
+        "reading": "すぎなみき",
+        "meaning": "cedar grove",
+        "jlpt": "N2",
+        "example": "杉並木の間を歩く。",
+        "exampleFurigana": [
+          {
+            "ruby": "杉並",
+            "key": "杉並",
+            "rt": "すぎなみ"
+          },
+          {
+            "ruby": "木の間",
+            "key": "木の間",
+            "rt": "このま"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "歩く",
+            "key": "歩く",
+            "rt": "あるく"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    }
+  ],
+  "story": [
+    "年の終わりのある日、駅から歩いて神社へ向かいます。赤い鳥居をくぐると空気がぴたりと変わり、木々の間から静かな光が差し込んでいます。",
+    "参道の両側には石灯籠が並び、砂利を踏む音だけが聞こえます。手水舎で手を洗い、習った通りに口もすすぎます。",
+    "本殿の前でお賽銭を入れ、鈴を鳴らして二礼二拍手一礼をします。願いは心の中でそっと伝えました。隣では家族が御守りを選んでいます。",
+    "神社には、普段の生活では使わない言葉が多くあります。参道、拝殿、おみくじ、御守り。ひとつずつ覚えていけば、日本の伝統が少し身近に感じられるでしょう。"
+  ],
+  "errands": [
+    {
+      "text": "鳥居をくぐって参道を歩く。",
+      "dialogue": [
+        {
+          "speaker": "友人",
+          "ja": "この鳥居から先は神様の場所です。",
+          "en": "Beyond this torii is the shrine's sacred area."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "参道をまっすぐ歩きますね。",
+          "en": "Let's walk straight along the approach."
+        }
+      ]
+    },
+    {
+      "text": "手水舎で手と口をすすぐ。",
+      "dialogue": [
+        {
+          "speaker": "友人",
+          "ja": "柄杓を両手で持って、まず手を洗います。",
+          "en": "Hold the ladle with both hands and wash your hands first."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "次は口ですね。こぼさないようにします。",
+          "en": "Then the mouth. I'll be careful not to spill."
+        }
+      ]
+    },
+    {
+      "text": "賽銭を入れて鈴を鳴らして祈る。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "賽銭箱にお金を入れます。",
+          "en": "I'll put some money in the offering box."
+        },
+        {
+          "speaker": "友人",
+          "ja": "鈴を二回鳴らして、二礼二拍手一礼です。",
+          "en": "Ring the bell twice, then bow twice, clap twice, and bow once."
+        }
+      ]
+    },
+    {
+      "text": "おみくじを引いて結果を読む。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "おみくじを引いてみます。",
+          "en": "I'll draw a fortune slip."
+        },
+        {
+          "speaker": "友人",
+          "ja": "大吉ですね！運勢がいいですよ。",
+          "en": "It's the best fortune! You're in luck."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "絵馬にも書いておきましょう。",
+          "en": "Let's write it on a votive tablet too."
+        }
+      ]
+    },
+    {
+      "text": "御守りを買う。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "この御守りはいくらですか？",
+          "en": "How much is this charm?"
+        },
+        {
+          "speaker": "店員",
+          "ja": "五百円です。健康と安全に効きます。",
+          "en": "It's 500 yen. It's for health and safety."
+        }
+      ]
+    },
+    {
+      "text": "本殿の前で参拝の作法を確認する。",
+      "dialogue": [
+        {
+          "speaker": "友人",
+          "ja": "二礼二拍手一礼を忘れないでください。",
+          "en": "Don't forget: two bows, two claps, one bow."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "はい、ゆっくりやってみます。",
+          "en": "Yes, I'll do it slowly."
+        }
+      ]
+    },
+    {
+      "text": "石灯籠の数を数える。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "参道に石灯籠がたくさんありますね。",
+          "en": "There are many stone lanterns along the path."
+        },
+        {
+          "speaker": "友人",
+          "ja": "右側に六つ、左側に六つあります。",
+          "en": "There are six on the right and six on the left."
+        }
+      ]
+    },
+    {
+      "text": "狛犬と注連縄の意味を調べる。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "狛犬は何をしているんですか？",
+          "en": "What are the guardian lions doing?"
+        },
+        {
+          "speaker": "友人",
+          "ja": "本殿を守っています。注連縄は神聖な場所の印です。",
+          "en": "They guard the main hall. The sacred rope marks a holy place."
+        }
+      ]
+    }
+  ],
+  "storyFurigana": [
+    [
+      {
+        "ruby": "年",
+        "key": "年",
+        "rt": "ねん"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "終わり",
+        "key": "終わり",
+        "rt": "おわり"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "ある",
+        "key": "ある",
+        "base": "有る"
+      },
+      {
+        "ruby": "日",
+        "key": "日",
+        "rt": "ひ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "駅",
+        "key": "駅",
+        "rt": "えき"
+      },
+      {
+        "ruby": "から",
+        "key": "から"
+      },
+      {
+        "ruby": "歩い",
+        "key": "歩い",
+        "base": "歩く",
+        "rt": "あるい"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "神社",
+        "key": "神社",
+        "rt": "じんじゃ"
+      },
+      {
+        "ruby": "へ",
+        "key": "へ"
+      },
+      {
+        "ruby": "向かい",
+        "key": "向かい",
+        "base": "向かう",
+        "rt": "むかい"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "赤い",
+        "key": "赤い",
+        "rt": "あかい"
+      },
+      {
+        "ruby": "鳥居",
+        "key": "鳥居",
+        "rt": "とりい"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "くぐる",
+        "key": "くぐる",
+        "base": "潜る"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "空気",
+        "key": "空気",
+        "rt": "くうき"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "ぴたり",
+        "key": "ぴたり"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "変わり",
+        "key": "変わり",
+        "base": "変わる",
+        "rt": "かわり"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "木々",
+        "key": "木々",
+        "rt": "きぎ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "間",
+        "key": "間",
+        "rt": "あいだ"
+      },
+      {
+        "ruby": "から",
+        "key": "から"
+      },
+      {
+        "ruby": "静か",
+        "key": "静か",
+        "rt": "しずか"
+      },
+      {
+        "ruby": "な",
+        "key": "な",
+        "base": "だ"
+      },
+      {
+        "ruby": "光",
+        "key": "光",
+        "rt": "ひかり"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "差し込ん",
+        "key": "差し込ん",
+        "base": "差し込む",
+        "rt": "さしこん"
+      },
+      {
+        "ruby": "で",
+        "key": "で",
+        "base": "て"
+      },
+      {
+        "ruby": "い",
+        "key": "い",
+        "base": "居る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "参道",
+        "key": "参道",
+        "rt": "さんどう"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "両側",
+        "key": "両側",
+        "rt": "りょうがわ"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "石灯籠",
+        "key": "石灯籠",
+        "rt": "いしとうろう"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "並び",
+        "key": "並び",
+        "base": "並ぶ",
+        "rt": "ならび"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "砂利",
+        "key": "砂利",
+        "rt": "じゃり"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "踏む",
+        "key": "踏む",
+        "rt": "ふむ"
+      },
+      {
+        "ruby": "音",
+        "key": "音",
+        "rt": "おと"
+      },
+      {
+        "ruby": "だけ",
+        "key": "だけ"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "聞こえ",
+        "key": "聞こえ",
+        "base": "聞こえる",
+        "rt": "きこえ"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "手水舎",
+        "key": "手水舎",
+        "rt": "ちょうずしゃ"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "手",
+        "key": "手",
+        "rt": "て"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "洗い",
+        "key": "洗い",
+        "base": "洗う",
+        "rt": "あらい"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "習っ",
+        "key": "習っ",
+        "base": "習う",
+        "rt": "ならっ"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "通り",
+        "key": "通り",
+        "rt": "とおり"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "口",
+        "key": "口",
+        "rt": "くち"
+      },
+      {
+        "ruby": "も",
+        "key": "も"
+      },
+      {
+        "ruby": "すすぎ",
+        "key": "すすぎ",
+        "base": "濯ぐ"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "本殿",
+        "key": "本殿",
+        "rt": "ほんでん"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "前",
+        "key": "前",
+        "rt": "まえ"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "お",
+        "key": "お",
+        "base": "御"
+      },
+      {
+        "ruby": "賽銭",
+        "key": "賽銭",
+        "rt": "さいせん"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "入れ",
+        "key": "入れ",
+        "base": "入れる",
+        "rt": "いれ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "鈴",
+        "key": "鈴",
+        "rt": "すず"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "鳴らし",
+        "key": "鳴らし",
+        "base": "鳴らす",
+        "rt": "ならし"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "二",
+        "key": "二",
+        "rt": "に"
+      },
+      {
+        "ruby": "礼",
+        "key": "礼",
+        "rt": "れい"
+      },
+      {
+        "ruby": "二",
+        "key": "二",
+        "rt": "に"
+      },
+      {
+        "ruby": "拍手",
+        "key": "拍手",
+        "rt": "はくしゅ"
+      },
+      {
+        "ruby": "一礼",
+        "key": "一礼",
+        "rt": "いちれい"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "願い",
+        "key": "願い",
+        "rt": "ねがい"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "心",
+        "key": "心",
+        "rt": "こころ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "中",
+        "key": "中",
+        "rt": "なか"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "そっと",
+        "key": "そっと"
+      },
+      {
+        "ruby": "伝え",
+        "key": "伝え",
+        "base": "伝える",
+        "rt": "つたえ"
+      },
+      {
+        "ruby": "まし",
+        "key": "まし",
+        "base": "ます"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "隣",
+        "key": "隣",
+        "base": "隣り",
+        "rt": "となり"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "家族",
+        "key": "家族",
+        "rt": "かぞく"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "御守り",
+        "key": "御守り",
+        "rt": "おまもり"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "選ん",
+        "key": "選ん",
+        "base": "選ぶ",
+        "rt": "えらん"
+      },
+      {
+        "ruby": "で",
+        "key": "で",
+        "base": "て"
+      },
+      {
+        "ruby": "い",
+        "key": "い",
+        "base": "居る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "神社",
+        "key": "神社",
+        "rt": "じんじゃ"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "普段",
+        "key": "普段",
+        "rt": "ふだん"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "生活",
+        "key": "生活",
+        "rt": "せいかつ"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "使わ",
+        "key": "使わ",
+        "base": "使う",
+        "rt": "つかわ"
+      },
+      {
+        "ruby": "ない",
+        "key": "ない"
+      },
+      {
+        "ruby": "言葉",
+        "key": "言葉",
+        "rt": "ことば"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "多く",
+        "key": "多く",
+        "base": "多い",
+        "rt": "おおく"
+      },
+      {
+        "ruby": "あり",
+        "key": "あり",
+        "base": "有る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "参道",
+        "key": "参道",
+        "rt": "さんどう"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "拝殿",
+        "key": "拝殿",
+        "rt": "はいでん"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "お",
+        "key": "お",
+        "base": "御"
+      },
+      {
+        "ruby": "みくじ",
+        "key": "みくじ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "御守り",
+        "key": "御守り",
+        "rt": "おまもり"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "ひと",
+        "key": "ひと",
+        "base": "一"
+      },
+      {
+        "ruby": "つ",
+        "key": "つ"
+      },
+      {
+        "ruby": "ずつ",
+        "key": "ずつ"
+      },
+      {
+        "ruby": "覚え",
+        "key": "覚え",
+        "base": "覚える",
+        "rt": "おぼえ"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "いけ",
+        "key": "いけ",
+        "base": "行く"
+      },
+      {
+        "ruby": "ば",
+        "key": "ば"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "日本",
+        "key": "日本",
+        "rt": "にっぽん"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "伝統",
+        "key": "伝統",
+        "rt": "でんとう"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "少し",
+        "key": "少し",
+        "rt": "すこし"
+      },
+      {
+        "ruby": "身近",
+        "key": "身近",
+        "rt": "みぢか"
+      },
+      {
+        "ruby": "に",
+        "key": "に",
+        "base": "だ"
+      },
+      {
+        "ruby": "感じ",
+        "key": "感じ",
+        "base": "感ずる",
+        "rt": "かんじ"
+      },
+      {
+        "ruby": "られる",
+        "key": "られる"
+      },
+      {
+        "ruby": "でしょう",
+        "key": "でしょう",
+        "base": "です"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ]
+  ]
+}

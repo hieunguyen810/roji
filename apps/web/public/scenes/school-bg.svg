@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a Japanese classroom">
+  <style>.ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; } .thin { stroke: #2b2320; stroke-width: 1.3; }</style>
+  <rect width="960" height="540" fill="#fff8ee"/>
+  <rect y="0" width="960" height="60" fill="#d8d2c8"/>
+  <g fill="#fff8ee" class="thin"><rect x="240" y="10" width="180" height="26"/><rect x="540" y="10" width="180" height="26"/></g>
+  <rect y="310" width="960" height="230" fill="#e3dbcd"/>
+  <g class="thin" fill="none" opacity="0.4"><path d="M0 380 H960 M0 460 H960"/></g>
+
+  <g id="window" data-bbox="20,50,470,250">
+    <rect x="20" y="50" width="470" height="250" fill="#cfe3ef" class="ink"/>
+    <g class="thin" fill="none"><path d="M176 50 V300 M330 50 V300 M20 175 H490"/></g>
+    <g fill="#4f8a5b" opacity="0.5"><rect x="30" y="240" width="140" height="55"/><rect x="190" y="240" width="130" height="55"/></g>
+  </g>
+  <g id="blackboard" data-bbox="500,95,450,205">
+    <rect x="500" y="95" width="450" height="205" rx="4" fill="#3f5a52" class="ink"/>
+    <path d="M530 140 H800 M530 180 H740" stroke="#fff8ee" stroke-width="3" opacity="0.7"/>
+    <rect x="500" y="292" width="450" height="10" fill="#c08a5e" class="thin"/>
+  </g>
+  <g id="teachers-desk" data-bbox="430,285,390,65">
+    <rect x="430" y="285" width="390" height="65" rx="4" fill="#c08a5e" class="ink"/>
+    <path d="M450 350 V385 M800 350 V385" class="thin" fill="none"/>
+  </g>
+  <g id="chalk" data-bbox="400,275,60,10"><rect x="400" y="275" width="60" height="10" rx="3" fill="#fff8ee" class="thin"/></g>
+  <g id="eraser" data-bbox="470,280,25,10"><rect x="470" y="280" width="25" height="10" rx="2" fill="#4f46e5" class="thin"/></g>
+
+  <g id="desk" data-bbox="120,350,180,50">
+    <path d="M120 350 H300 L320 400 H140 Z" fill="#efc04a" class="ink"/>
+    <path d="M140 400 V440 M300 400 V440" class="thin" fill="none"/>
+  </g>
+  <g id="textbook" data-bbox="140,345,60,12"><rect x="140" y="345" width="60" height="12" fill="#d1495b" class="thin"/></g>
+  <g id="notebook" data-bbox="250,350,70,15"><rect x="250" y="350" width="70" height="15" fill="#fff8ee" class="thin"/></g>
+  <g id="pencil" data-bbox="330,350,60,8"><rect x="330" y="350" width="60" height="8" fill="#4f46e5" class="thin"/></g>
+
+  <g class="thin" fill="#efc04a" opacity="0.9">
+    <path d="M420 370 H620 L650 420 H450 Z"/><path d="M680 370 H880 L910 420 H710 Z"/>
+    <path d="M450 420 V460 M650 420 V460 M710 420 V460 M910 420 V460" fill="none"/>
+  </g>
+</svg>

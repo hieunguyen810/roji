@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a train platform">
+  <style>.ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; } .thin { stroke: #2b2320; stroke-width: 1.3; }</style>
+  <rect width="960" height="540" fill="#d8d2c8"/>
+  <g id="ticket-machine" data-bbox="280,0,400,100">
+    <rect x="280" y="0" width="400" height="100" fill="#8f8a80"/>
+    <g fill="#fff8ee" class="thin"><rect x="310" y="25" width="150" height="26"/><rect x="500" y="25" width="150" height="26"/></g>
+  </g>
+
+  <g id="train" data-bbox="110,215,650,230">
+    <rect x="110" y="215" width="650" height="230" rx="16" fill="#cfe3ef" class="ink"/>
+    <rect x="110" y="215" width="650" height="44" fill="#6fa8c7" class="thin"/>
+    <g class="thin" fill="#fff8ee">
+      <rect x="135" y="280" width="180" height="140"/><rect x="335" y="280" width="180" height="140"/><rect x="535" y="280" width="180" height="140"/>
+    </g>
+    <g fill="#6fa8c7"><rect x="150" y="295" width="150" height="40"/><rect x="350" y="295" width="150" height="40"/><rect x="550" y="295" width="150" height="40"/></g>
+  </g>
+
+  <g id="departure-board" data-bbox="175,195,180,25">
+    <rect x="175" y="195" width="180" height="25" fill="#4f46e5" class="thin"/>
+    <g fill="#fff8ee"><rect x="190" y="202" width="34" height="10"/><rect x="240" y="202" width="50" height="10"/><rect x="310" y="202" width="30" height="10"/></g>
+  </g>
+
+  <g id="ticket-gate" data-bbox="770,90,120,400">
+    <rect x="770" y="90" width="120" height="400" fill="#8f8a80" class="ink"/>
+    <rect x="790" y="120" width="80" height="70" fill="#d1495b" class="thin"/>
+    <rect x="790" y="230" width="80" height="70" fill="#fff8ee" class="thin"/>
+  </g>
+
+  <g id="platform" data-bbox="0,450,960,90">
+    <rect x="0" y="450" width="960" height="90" fill="#b9b2a6" class="thin"/>
+    <rect x="0" y="455" width="960" height="12" fill="#efc04a" class="thin"/>
+    <path d="M40 470 V540 M200 470 V540 M360 470 V540 M520 470 V540 M680 470 V540 M840 470 V540" class="thin" fill="none" opacity="0.5"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+# Optional / phase-specific dependencies.
+# Install with: pip install -r requirements-optional.txt
+# Requires system MeCab for fugashi (see https://github.com/polm/fugashi).
+
+# NLP (Phase 1+)
+fugashi==1.4.0
+unidic-lite==1.0.8
+pykakasi==2.3.0
+jreadability  # install from source if needed
+
+# SRS (Phase 3+)
+fsrs==3.1.0
+
+# AI (Phase 7+)
+# anthropic
+# openai

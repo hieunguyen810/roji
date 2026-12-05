@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a post office with mailboxes">
+  <style>.ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; } .thin { stroke: #2b2320; stroke-width: 1.3; }</style>
+  <rect width="960" height="540" fill="#f3e9d8"/>
+  <rect y="0" width="960" height="100" fill="#d8d2c8"/>
+  <rect y="470" width="960" height="70" fill="#c9bda8"/>
+
+  <g id="kanban" data-bbox="190,0,220,60">
+    <rect x="190" y="0" width="220" height="60" fill="#8f8a80" class="ink"/>
+    <g fill="#fff8ee"><rect x="215" y="18" width="170" height="14"/><rect x="240" y="40" width="120" height="10"/></g>
+  </g>
+  <g id="kitte" data-bbox="205,120,70,35">
+    <rect x="205" y="120" width="70" height="35" rx="3" fill="#4f46e5" class="ink"/>
+    <g fill="#fff8ee"><rect x="214" y="129" width="52" height="7"/></g>
+  </g>
+  <g id="tegami" data-bbox="0,150,190,210">
+    <rect x="0" y="150" width="190" height="210" fill="#cfe3ef" class="ink"/>
+    <path d="M95 150 V360" class="thin" fill="none"/>
+    <g class="thin" fill="#4f8a5b"><rect x="20" y="200" width="50" height="16"/><rect x="120" y="200" width="50" height="16"/></g>
+  </g>
+
+  <g id="madoguchi" data-bbox="250,180,220,340">
+    <rect x="250" y="180" width="220" height="340" fill="#fff8ee" class="ink"/>
+    <g class="thin" fill="none"><path d="M250 260 H470 M250 340 H470 M250 420 H470 M360 180 V520"/></g>
+    <rect x="330" y="220" width="80" height="24" fill="#d1495b" class="thin"/>
+  </g>
+  <g id="yuubinuke" data-bbox="500,150,450,390">
+    <rect x="500" y="150" width="450" height="390" fill="#8f8a80" class="ink"/>
+    <g class="thin" fill="#b9b2a6">
+      <rect x="520" y="180" width="60" height="40"/><rect x="590" y="180" width="60" height="40"/><rect x="660" y="180" width="60" height="40"/><rect x="730" y="180" width="60" height="40"/><rect x="800" y="180" width="60" height="40"/><rect x="870" y="180" width="60" height="40"/>
+      <rect x="520" y="235" width="60" height="40"/><rect x="590" y="235" width="60" height="40"/><rect x="660" y="235" width="60" height="40"/><rect x="730" y="235" width="60" height="40"/><rect x="800" y="235" width="60" height="40"/><rect x="870" y="235" width="60" height="40"/>
+      <rect x="520" y="290" width="60" height="40"/><rect x="590" y="290" width="60" height="40"/><rect x="660" y="290" width="60" height="40"/><rect x="730" y="290" width="60" height="40"/><rect x="800" y="290" width="60" height="40"/><rect x="870" y="290" width="60" height="40"/>
+      <rect x="520" y="345" width="60" height="40"/><rect x="590" y="345" width="60" height="40"/><rect x="660" y="345" width="60" height="40"/><rect x="730" y="345" width="60" height="40"/><rect x="800" y="345" width="60" height="40"/><rect x="870" y="345" width="60" height="40"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,411 @@
+{
+  "metadata": {
+    "name": "Roji Geo Points",
+    "count": 17,
+    "layers": [
+      "地形",
+      "気候",
+      "名産"
+    ]
+  },
+  "points": [
+    {
+      "id": "fuji",
+      "labelJa": "富士山",
+      "labelKana": "ふじさん",
+      "label": {
+        "en": "Mt. Fuji",
+        "vi": "Núi Phú Sĩ"
+      },
+      "lat": 35.3606,
+      "lon": 138.7274,
+      "type": "山",
+      "layers": [
+        "地形"
+      ],
+      "prefectureIds": [
+        19,
+        22
+      ],
+      "topicIds": [
+        "EX-GEO-00002",
+        "EX-GEO-00009"
+      ],
+      "galleryIds": [
+        "JP-michi-D0004040011_00000"
+      ]
+    },
+    {
+      "id": "kanto-plain",
+      "labelJa": "関東平野",
+      "labelKana": "かんとうへいや",
+      "label": {
+        "en": "Kanto Plain",
+        "vi": "Đồng bằng Kanto"
+      },
+      "lat": 35.9,
+      "lon": 139.5,
+      "type": "平野",
+      "layers": [
+        "地形"
+      ],
+      "prefectureIds": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "topicIds": [
+        "EX-GEO-00003"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "seto-inland-sea",
+      "labelJa": "瀬戸内海",
+      "labelKana": "せとないかい",
+      "label": {
+        "en": "Seto Inland Sea",
+        "vi": "Biển nội địa Seto"
+      },
+      "lat": 34.2,
+      "lon": 133.5,
+      "type": "海",
+      "layers": [
+        "地形",
+        "名産"
+      ],
+      "prefectureIds": [
+        33,
+        34,
+        35,
+        37,
+        38
+      ],
+      "topicIds": [
+        "EX-GEO-00005"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "kushiro-marsh",
+      "labelJa": "釧路湿原",
+      "labelKana": "くしろしつげん",
+      "label": {
+        "en": "Kushiro Marsh",
+        "vi": "Đầm lầy Kushiro"
+      },
+      "lat": 43.1,
+      "lon": 144.4,
+      "type": "湿原",
+      "layers": [
+        "地形",
+        "気候"
+      ],
+      "prefectureIds": [
+        1
+      ],
+      "topicIds": [
+        "EX-GEO-00004"
+      ],
+      "galleryIds": [
+        "JP-michi-D0004430171_00000"
+      ]
+    },
+    {
+      "id": "japan-alps",
+      "labelJa": "日本アルプス",
+      "labelKana": "にほんあるぷす",
+      "label": {
+        "en": "Japanese Alps",
+        "vi": "Dãy Alps Nhật Bản"
+      },
+      "lat": 36.2,
+      "lon": 137.9,
+      "type": "山脈",
+      "layers": [
+        "地形"
+      ],
+      "prefectureIds": [
+        20,
+        21
+      ],
+      "topicIds": [
+        "EX-GEO-00009"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "asama",
+      "labelJa": "浅間山",
+      "labelKana": "あさまやま",
+      "label": {
+        "en": "Mt. Asama",
+        "vi": "Núi Asama"
+      },
+      "lat": 36.4,
+      "lon": 138.6,
+      "type": "火山",
+      "layers": [
+        "地形"
+      ],
+      "prefectureIds": [
+        20
+      ],
+      "topicIds": [
+        "EX-GEO-00009"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "asoyama",
+      "labelJa": "阿蘇山",
+      "labelKana": "あそやま",
+      "label": {
+        "en": "Mt. Aso",
+        "vi": "Núi Aso"
+      },
+      "lat": 32.9,
+      "lon": 131.1,
+      "type": "火山",
+      "layers": [
+        "地形"
+      ],
+      "prefectureIds": [
+        43
+      ],
+      "topicIds": [
+        "EX-GEO-00009"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "sakurajima",
+      "labelJa": "桜島",
+      "labelKana": "さくらじま",
+      "label": {
+        "en": "Mt. Sakurajima",
+        "vi": "Núi Sakurajima"
+      },
+      "lat": 31.6,
+      "lon": 130.7,
+      "type": "火山",
+      "layers": [
+        "地形",
+        "気候"
+      ],
+      "prefectureIds": [
+        46
+      ],
+      "topicIds": [
+        "EX-GEO-00009"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "tokyo",
+      "labelJa": "東京",
+      "labelKana": "とうきょう",
+      "label": {
+        "en": "Tokyo",
+        "vi": "Tokyo"
+      },
+      "lat": 35.6895,
+      "lon": 139.6917,
+      "type": "都市",
+      "layers": [
+        "名産"
+      ],
+      "prefectureIds": [
+        13
+      ],
+      "topicIds": [
+        "EX-GEO-00008"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "osaka",
+      "labelJa": "大阪",
+      "labelKana": "おおさか",
+      "label": {
+        "en": "Osaka",
+        "vi": "Osaka"
+      },
+      "lat": 34.6937,
+      "lon": 135.5023,
+      "type": "都市",
+      "layers": [
+        "名産"
+      ],
+      "prefectureIds": [
+        27
+      ],
+      "topicIds": [
+        "EX-GEO-00008"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "kyoto",
+      "labelJa": "京都",
+      "labelKana": "きょうと",
+      "label": {
+        "en": "Kyoto",
+        "vi": "Kyoto"
+      },
+      "lat": 35.0116,
+      "lon": 135.7681,
+      "type": "都市",
+      "layers": [
+        "名産"
+      ],
+      "prefectureIds": [
+        26
+      ],
+      "topicIds": [
+        "EX-GEO-00007"
+      ],
+      "galleryIds": [
+        "JP-michi-D0004990741_00000",
+        "JP-michi-D0004500389_00000"
+      ]
+    },
+    {
+      "id": "hokkaido-dairy",
+      "labelJa": "北海道の酪農",
+      "labelKana": "ほっかいどうのらくのう",
+      "label": {
+        "en": "Hokkaido dairy farming",
+        "vi": "Chăn nuôi bò sữa Hokkaido"
+      },
+      "lat": 43.0,
+      "lon": 142.8,
+      "type": "産業",
+      "layers": [
+        "名産",
+        "気候"
+      ],
+      "prefectureIds": [
+        1
+      ],
+      "topicIds": [
+        "EX-GEO-00004"
+      ],
+      "galleryIds": [
+        "JP-hdm-2213"
+      ]
+    },
+    {
+      "id": "kyoto-temples",
+      "labelJa": "京都の寺社",
+      "labelKana": "きょうとのじしゃ",
+      "label": {
+        "en": "Kyoto temples",
+        "vi": "Đền chùa Kyoto"
+      },
+      "lat": 35.0,
+      "lon": 135.8,
+      "type": "文化",
+      "layers": [
+        "名産"
+      ],
+      "prefectureIds": [
+        26
+      ],
+      "topicIds": [
+        "EX-GEO-00007"
+      ],
+      "galleryIds": [
+        "JP-cobas-58264"
+      ]
+    },
+    {
+      "id": "okinawa",
+      "labelJa": "沖縄",
+      "labelKana": "おきなわ",
+      "label": {
+        "en": "Okinawa",
+        "vi": "Okinawa"
+      },
+      "lat": 26.2,
+      "lon": 127.7,
+      "type": "島",
+      "layers": [
+        "気候",
+        "名産"
+      ],
+      "prefectureIds": [
+        47
+      ],
+      "topicIds": [
+        "EX-GEO-00010"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "shuri",
+      "labelJa": "首里城",
+      "labelKana": "しゅりじょう",
+      "label": {
+        "en": "Shuri Castle",
+        "vi": "Thành Shuri"
+      },
+      "lat": 26.214,
+      "lon": 127.719,
+      "type": "文化",
+      "layers": [
+        "名産"
+      ],
+      "prefectureIds": [
+        47
+      ],
+      "topicIds": [
+        "EX-GEO-00010"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "sanshin",
+      "labelJa": "三線",
+      "labelKana": "さんしん",
+      "label": {
+        "en": "Sanshin",
+        "vi": "Đàn sanshin"
+      },
+      "lat": 26.2,
+      "lon": 127.68,
+      "type": "文化",
+      "layers": [
+        "名産"
+      ],
+      "prefectureIds": [
+        47
+      ],
+      "topicIds": [
+        "EX-GEO-00010"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "nara",
+      "labelJa": "奈良",
+      "labelKana": "なら",
+      "label": {
+        "en": "Nara",
+        "vi": "Nara"
+      },
+      "lat": 34.6851,
+      "lon": 135.8048,
+      "type": "都市",
+      "layers": [
+        "名産"
+      ],
+      "prefectureIds": [
+        29
+      ],
+      "topicIds": [],
+      "galleryIds": []
+    }
+  ]
+}

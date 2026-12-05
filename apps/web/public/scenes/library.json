@@ -1,0 +1,1664 @@
+{
+  "id": "library",
+  "name": "Library",
+  "nameJa": "図書館",
+  "width": 960,
+  "height": 540,
+  "background": "/scenes/library-bg.svg",
+  "connections": [
+    {
+      "to": "school",
+      "label": "教室へ",
+      "bbox": [
+        4,
+        4,
+        140,
+        52
+      ]
+    },
+    {
+      "to": "office",
+      "label": "会社へ",
+      "bbox": [
+        406,
+        4,
+        148,
+        52
+      ]
+    },
+    {
+      "to": "home",
+      "label": "家へ",
+      "bbox": [
+        810,
+        4,
+        146,
+        52
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "honana",
+      "label": "本棚",
+      "bbox": [
+        40,
+        95,
+        440,
+        400
+      ],
+      "vocab": {
+        "word": "本棚",
+        "reading": "ほんだな",
+        "meaning": "bookshelf",
+        "jlpt": "N4",
+        "example": "本棚に本が並んでいる。",
+        "exampleFurigana": [
+          {
+            "ruby": "本棚",
+            "key": "本棚",
+            "rt": "ほんだな"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "本",
+            "key": "本",
+            "rt": "ほん"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "並ん",
+            "key": "並ん",
+            "base": "並ぶ",
+            "rt": "ならん"
+          },
+          {
+            "ruby": "で",
+            "key": "で",
+            "base": "て"
+          },
+          {
+            "ruby": "いる",
+            "key": "いる",
+            "base": "居る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "hon",
+      "label": "本",
+      "bbox": [
+        60,
+        120,
+        180,
+        150
+      ],
+      "vocab": {
+        "word": "本",
+        "reading": "ほん",
+        "meaning": "book",
+        "jlpt": "N5",
+        "example": "本を読む。",
+        "examples": [
+          "この本はとても面白いです。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "本",
+            "key": "本",
+            "rt": "ほん"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "読む",
+            "key": "読む",
+            "rt": "よむ"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "この",
+              "key": "この",
+              "base": "此の"
+            },
+            {
+              "ruby": "本",
+              "key": "本",
+              "rt": "ほん"
+            },
+            {
+              "ruby": "は",
+              "key": "は"
+            },
+            {
+              "ruby": "とても",
+              "key": "とても",
+              "base": "迚も"
+            },
+            {
+              "ruby": "面白い",
+              "key": "面白い",
+              "rt": "おもしろい"
+            },
+            {
+              "ruby": "です",
+              "key": "です"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "jisho",
+      "label": "辞書",
+      "bbox": [
+        390,
+        340,
+        80,
+        50
+      ],
+      "vocab": {
+        "word": "辞書",
+        "reading": "じしょ",
+        "meaning": "dictionary",
+        "jlpt": "N3",
+        "example": "辞書で漢字を引く。",
+        "examples": [
+          "この漢字の読み方を辞書で調べる。"
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "辞書",
+            "key": "辞書",
+            "rt": "じしょ"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "漢字",
+            "key": "漢字",
+            "rt": "かんじ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "引く",
+            "key": "引く",
+            "rt": "ひく"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": [
+          [
+            {
+              "ruby": "この",
+              "key": "この",
+              "base": "此の"
+            },
+            {
+              "ruby": "漢字",
+              "key": "漢字",
+              "rt": "かんじ"
+            },
+            {
+              "ruby": "の",
+              "key": "の"
+            },
+            {
+              "ruby": "読み方",
+              "key": "読み方",
+              "rt": "よみかた"
+            },
+            {
+              "ruby": "を",
+              "key": "を"
+            },
+            {
+              "ruby": "辞書",
+              "key": "辞書",
+              "rt": "じしょ"
+            },
+            {
+              "ruby": "で",
+              "key": "で"
+            },
+            {
+              "ruby": "調べる",
+              "key": "調べる",
+              "rt": "しらべる"
+            },
+            {
+              "ruby": "。",
+              "key": "。"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dokushozukue",
+      "label": "読書机",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "読書机",
+        "reading": "どくしょづくえ",
+        "meaning": "reading desk",
+        "jlpt": "N2",
+        "example": "読書机で勉強する。",
+        "exampleFurigana": [
+          {
+            "ruby": "読書机",
+            "key": "読書机",
+            "rt": "どくしょつくえ"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "勉強",
+            "key": "勉強",
+            "rt": "べんきょう"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "shisho",
+      "label": "司書",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "司書",
+        "reading": "ししょ",
+        "meaning": "librarian",
+        "jlpt": "N2",
+        "example": "司書に本の場所を聞く。",
+        "dialogue": [
+          {
+            "speaker": "あなた",
+            "ja": "この本はどこにありますか？",
+            "en": "Where is this book?"
+          },
+          {
+            "speaker": "司書",
+            "ja": "三番の棚です。ご案内します。",
+            "en": "It's on shelf three. Let me show you."
+          }
+        ],
+        "exampleFurigana": [
+          {
+            "ruby": "司書",
+            "key": "司書",
+            "rt": "ししょ"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "本の",
+            "key": "本の",
+            "rt": "ほんの"
+          },
+          {
+            "ruby": "場所",
+            "key": "場所",
+            "rt": "ばしょ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "聞く",
+            "key": "聞く",
+            "rt": "きく"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "counter",
+      "label": "カウンター",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "カウンター",
+        "reading": "カウンター",
+        "meaning": "counter",
+        "jlpt": "N4",
+        "example": "カウンターで本を借りる。",
+        "exampleFurigana": [
+          {
+            "ruby": "カウンター",
+            "key": "カウンター"
+          },
+          {
+            "ruby": "で",
+            "key": "で"
+          },
+          {
+            "ruby": "本",
+            "key": "本",
+            "rt": "ほん"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "借りる",
+            "key": "借りる",
+            "rt": "かりる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "card",
+      "label": "図書館カード",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "図書館カード",
+        "reading": "としょかんカード",
+        "meaning": "library card",
+        "jlpt": "N3",
+        "example": "図書館カードを見せる。",
+        "exampleFurigana": [
+          {
+            "ruby": "図書館カード",
+            "key": "図書館カード",
+            "rt": "としょかんかーど"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "見せる",
+            "key": "見せる",
+            "rt": "みせる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "shimbun",
+      "label": "新聞",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "新聞",
+        "reading": "しんぶん",
+        "meaning": "newspaper",
+        "jlpt": "N4",
+        "example": "新聞を読む。",
+        "exampleFurigana": [
+          {
+            "ruby": "新聞",
+            "key": "新聞",
+            "rt": "しんぶん"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "読む",
+            "key": "読む",
+            "rt": "よむ"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "zasshi",
+      "label": "雑誌",
+      "bbox": [
+        520,
+        100,
+        440,
+        340
+      ],
+      "vocab": {
+        "word": "雑誌",
+        "reading": "ざっし",
+        "meaning": "magazine",
+        "jlpt": "N3",
+        "example": "雑誌を借りる。",
+        "exampleFurigana": [
+          {
+            "ruby": "雑誌",
+            "key": "雑誌",
+            "rt": "ざっし"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "借りる",
+            "key": "借りる",
+            "rt": "かりる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "dokushoto",
+      "label": "読書灯",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "読書灯",
+        "reading": "どくしょとう",
+        "meaning": "reading lamp",
+        "jlpt": "N2",
+        "example": "読書灯をつける。",
+        "exampleFurigana": [
+          {
+            "ruby": "読書灯",
+            "key": "読書灯",
+            "rt": "どくしょとう"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "つける",
+            "key": "つける",
+            "base": "付ける"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "mado",
+      "label": "窓",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "窓",
+        "reading": "まど",
+        "meaning": "window",
+        "jlpt": "N5",
+        "example": "窓から光が入る。",
+        "exampleFurigana": [
+          {
+            "ruby": "窓",
+            "key": "窓",
+            "rt": "まど"
+          },
+          {
+            "ruby": "から",
+            "key": "から"
+          },
+          {
+            "ruby": "光",
+            "key": "光",
+            "rt": "ひかり"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "入る",
+            "key": "入る",
+            "rt": "はいる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "henkyakubox",
+      "label": "返却ボックス",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "返却ボックス",
+        "reading": "へんきゃくボックス",
+        "meaning": "return box",
+        "jlpt": "N3",
+        "example": "返却ボックスに入れる。",
+        "exampleFurigana": [
+          {
+            "ruby": "返却ボックス",
+            "key": "返却ボックス",
+            "rt": "へんきゃくぼっくす"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "入れる",
+            "key": "入れる",
+            "rt": "いれる"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "isu",
+      "label": "椅子",
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vocab": {
+        "word": "椅子",
+        "reading": "いす",
+        "meaning": "chair",
+        "jlpt": "N4",
+        "example": "椅子に座って読む。",
+        "exampleFurigana": [
+          {
+            "ruby": "椅子",
+            "key": "椅子",
+            "rt": "いす"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "座っ",
+            "key": "座っ",
+            "base": "座る",
+            "rt": "すわっ"
+          },
+          {
+            "ruby": "て",
+            "key": "て"
+          },
+          {
+            "ruby": "読む",
+            "key": "読む",
+            "rt": "よむ"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    },
+    {
+      "id": "annaihyoji",
+      "label": "案内表示",
+      "bbox": [
+        695,
+        15,
+        110,
+        55
+      ],
+      "vocab": {
+        "word": "案内表示",
+        "reading": "あんないひょうじ",
+        "meaning": "signage",
+        "jlpt": "N3",
+        "example": "案内表示を確認する。",
+        "exampleFurigana": [
+          {
+            "ruby": "案内表示",
+            "key": "案内表示",
+            "rt": "あんないひょうじ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "確認",
+            "key": "確認",
+            "rt": "かくにん"
+          },
+          {
+            "ruby": "する",
+            "key": "する",
+            "base": "為る"
+          },
+          {
+            "ruby": "。",
+            "key": "。"
+          }
+        ],
+        "examplesFurigana": []
+      }
+    }
+  ],
+  "story": [
+    "雨の日の午後、駅の近くの図書館に入ります。入口で図書館カードを見せ、静かに中へ進みます。本棚には辞書、小説、絵本が順番に並んでいます。",
+    "閲覧室の机に座り、借りたい本を探します。タイトルが読めなくても、司書に「この本はどこにありますか」と聞けば、棚番号を教えてくれます。",
+    "本を二冊借りることにしました。「返却期限は来週の金曜日です」と言われ、カウンターで手続きをします。新聞や雑誌も自由に読めます。",
+    "図書館は、言葉をゆっくり味わう場所です。分からない漢字は辞書で引き、気になる文はノートに書き写す。そんな時間が、読む力を少しずつ育ててくれます。"
+  ],
+  "errands": [
+    {
+      "text": "図書館カードで入館する。",
+      "dialogue": [
+        {
+          "speaker": "受付",
+          "ja": "図書館カードを見せてください。",
+          "en": "Please show your library card."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "こちらです。初めて利用します。",
+          "en": "Here it is. It's my first time using it."
+        }
+      ]
+    },
+    {
+      "text": "司書に本の場所を聞く。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "すみません、この本はどこにありますか？",
+          "en": "Excuse me, where is this book?"
+        },
+        {
+          "speaker": "司書",
+          "ja": "二階の三番棚にあります。",
+          "en": "It's on shelf three on the second floor."
+        }
+      ]
+    },
+    {
+      "text": "辞書で分からない漢字を引く。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "この漢字はどう読むんですか？",
+          "en": "How do you read this kanji?"
+        },
+        {
+          "speaker": "司書",
+          "ja": "辞書で調べましょう。この漢字は「読書」の「読」です。",
+          "en": "Let's look it up. This kanji is the 'read' in 'reading'."
+        }
+      ]
+    },
+    {
+      "text": "本を二冊借りる。",
+      "dialogue": [
+        {
+          "speaker": "司書",
+          "ja": "何冊借りりますか？",
+          "en": "How many books would you like?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "二冊お願いします。",
+          "en": "Two, please."
+        },
+        {
+          "speaker": "司書",
+          "ja": "カードをカウンターに置いてください。",
+          "en": "Please place your card on the counter."
+        }
+      ]
+    },
+    {
+      "text": "返却期限を確認する。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "返却はいつまでですか？",
+          "en": "When is the due date?"
+        },
+        {
+          "speaker": "司書",
+          "ja": "来週の金曜日です。遅れる場合は連絡してください。",
+          "en": "Next Friday. Please contact us if you're late."
+        }
+      ]
+    },
+    {
+      "text": "新聞を読む。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "今日の新聞はどこにありますか？",
+          "en": "Where is today's newspaper?"
+        },
+        {
+          "speaker": "司書",
+          "ja": "窓際のテーブルにあります。",
+          "en": "On the table by the window."
+        }
+      ]
+    },
+    {
+      "text": "静かにするよう注意される。",
+      "dialogue": [
+        {
+          "speaker": "司書",
+          "ja": "すみません、図書館では静かにお願いします。",
+          "en": "Sorry, please be quiet in the library."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "すみません、電話の声が大きかったです。",
+          "en": "I'm sorry, my phone voice was too loud."
+        }
+      ]
+    },
+    {
+      "text": "読み終えた本を返却ボックスに入れる。",
+      "dialogue": [
+        {
+          "speaker": "あなた",
+          "ja": "本を返します。",
+          "en": "I'd like to return these books."
+        },
+        {
+          "speaker": "司書",
+          "ja": "返却ボックスに入れてください。ありがとうございました。",
+          "en": "Please put them in the return box. Thank you."
+        }
+      ]
+    }
+  ],
+  "storyFurigana": [
+    [
+      {
+        "ruby": "雨",
+        "key": "雨",
+        "rt": "あめ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "日",
+        "key": "日",
+        "rt": "ひ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "午後",
+        "key": "午後",
+        "rt": "ごご"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "駅",
+        "key": "駅",
+        "rt": "えき"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "近く",
+        "key": "近く",
+        "rt": "ちかく"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "図書館",
+        "key": "図書館",
+        "rt": "としょかん"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "入り",
+        "key": "入り",
+        "base": "入る",
+        "rt": "はいり"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "入口",
+        "key": "入口",
+        "base": "入り口",
+        "rt": "いりぐち"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "図書館カード",
+        "key": "図書館カード",
+        "rt": "としょかんかーど"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "見せ",
+        "key": "見せ",
+        "base": "見せる",
+        "rt": "みせ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "静か",
+        "key": "静か",
+        "rt": "しずか"
+      },
+      {
+        "ruby": "に",
+        "key": "に",
+        "base": "だ"
+      },
+      {
+        "ruby": "中",
+        "key": "中",
+        "rt": "なか"
+      },
+      {
+        "ruby": "へ",
+        "key": "へ"
+      },
+      {
+        "ruby": "進み",
+        "key": "進み",
+        "base": "進む",
+        "rt": "すすみ"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "本棚",
+        "key": "本棚",
+        "rt": "ほんだな"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "辞書",
+        "key": "辞書",
+        "rt": "じしょ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "小説",
+        "key": "小説",
+        "rt": "しょうせつ"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "絵本",
+        "key": "絵本",
+        "rt": "えほん"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "順番",
+        "key": "順番",
+        "rt": "じゅんばん"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "並ん",
+        "key": "並ん",
+        "base": "並ぶ",
+        "rt": "ならん"
+      },
+      {
+        "ruby": "で",
+        "key": "で",
+        "base": "て"
+      },
+      {
+        "ruby": "い",
+        "key": "い",
+        "base": "居る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "閲覧",
+        "key": "閲覧",
+        "rt": "えつらん"
+      },
+      {
+        "ruby": "室",
+        "key": "室",
+        "rt": "しつ"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "机",
+        "key": "机",
+        "rt": "つくえ"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "座り",
+        "key": "座り",
+        "base": "座る",
+        "rt": "すわり"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "借り",
+        "key": "借り",
+        "base": "借りる",
+        "rt": "かり"
+      },
+      {
+        "ruby": "たい",
+        "key": "たい"
+      },
+      {
+        "ruby": "本",
+        "key": "本",
+        "rt": "ほん"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "探し",
+        "key": "探し",
+        "base": "探す",
+        "rt": "さがし"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "タイトル",
+        "key": "タイトル"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "読め",
+        "key": "読め",
+        "base": "読む",
+        "rt": "よめ"
+      },
+      {
+        "ruby": "なく",
+        "key": "なく",
+        "base": "ない"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "も",
+        "key": "も"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "司書",
+        "key": "司書",
+        "rt": "ししょ"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "この",
+        "key": "この",
+        "base": "此の"
+      },
+      {
+        "ruby": "本",
+        "key": "本",
+        "rt": "ほん"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "どこ",
+        "key": "どこ",
+        "base": "何処"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "あり",
+        "key": "あり",
+        "base": "有る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "か",
+        "key": "か"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "聞け",
+        "key": "聞け",
+        "base": "聞く",
+        "rt": "きけ"
+      },
+      {
+        "ruby": "ば",
+        "key": "ば"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "棚",
+        "key": "棚",
+        "rt": "たな"
+      },
+      {
+        "ruby": "番号",
+        "key": "番号",
+        "rt": "ばんごう"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "教え",
+        "key": "教え",
+        "base": "教える",
+        "rt": "おしえ"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "くれ",
+        "key": "くれ",
+        "base": "呉れる"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "本",
+        "key": "本",
+        "rt": "ほん"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "二",
+        "key": "二",
+        "rt": "に"
+      },
+      {
+        "ruby": "冊",
+        "key": "冊",
+        "rt": "さつ"
+      },
+      {
+        "ruby": "借りる",
+        "key": "借りる",
+        "rt": "かりる"
+      },
+      {
+        "ruby": "こと",
+        "key": "こと",
+        "base": "事"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "まし",
+        "key": "まし",
+        "base": "ます"
+      },
+      {
+        "ruby": "た",
+        "key": "た"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "「",
+        "key": "「"
+      },
+      {
+        "ruby": "返却",
+        "key": "返却",
+        "rt": "へんきゃく"
+      },
+      {
+        "ruby": "期限",
+        "key": "期限",
+        "rt": "きげん"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "来週",
+        "key": "来週",
+        "rt": "らいしゅう"
+      },
+      {
+        "ruby": "の",
+        "key": "の"
+      },
+      {
+        "ruby": "金曜日",
+        "key": "金曜日",
+        "rt": "きんようひ"
+      },
+      {
+        "ruby": "です",
+        "key": "です"
+      },
+      {
+        "ruby": "」",
+        "key": "」"
+      },
+      {
+        "ruby": "と",
+        "key": "と"
+      },
+      {
+        "ruby": "言わ",
+        "key": "言わ",
+        "base": "言う",
+        "rt": "いわ"
+      },
+      {
+        "ruby": "れ",
+        "key": "れ",
+        "base": "れる"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "カウンター",
+        "key": "カウンター"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "手続き",
+        "key": "手続き",
+        "rt": "てつづき"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "し",
+        "key": "し",
+        "base": "為る"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "新聞",
+        "key": "新聞",
+        "rt": "しんぶん"
+      },
+      {
+        "ruby": "や",
+        "key": "や"
+      },
+      {
+        "ruby": "雑誌",
+        "key": "雑誌",
+        "rt": "ざっし"
+      },
+      {
+        "ruby": "も",
+        "key": "も"
+      },
+      {
+        "ruby": "自由",
+        "key": "自由",
+        "rt": "じゆう"
+      },
+      {
+        "ruby": "に",
+        "key": "に",
+        "base": "だ"
+      },
+      {
+        "ruby": "読め",
+        "key": "読め",
+        "base": "読む",
+        "rt": "よめ"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ],
+    [
+      {
+        "ruby": "図書館",
+        "key": "図書館",
+        "rt": "としょかん"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "言葉",
+        "key": "言葉",
+        "rt": "ことば"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "ゆっくり",
+        "key": "ゆっくり"
+      },
+      {
+        "ruby": "味わう",
+        "key": "味わう",
+        "rt": "あじわう"
+      },
+      {
+        "ruby": "場所",
+        "key": "場所",
+        "rt": "ばしょ"
+      },
+      {
+        "ruby": "です",
+        "key": "です"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "分から",
+        "key": "分から",
+        "base": "分かる",
+        "rt": "わから"
+      },
+      {
+        "ruby": "ない",
+        "key": "ない"
+      },
+      {
+        "ruby": "漢字",
+        "key": "漢字",
+        "rt": "かんじ"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "辞書",
+        "key": "辞書",
+        "rt": "じしょ"
+      },
+      {
+        "ruby": "で",
+        "key": "で"
+      },
+      {
+        "ruby": "引き",
+        "key": "引き",
+        "rt": "ひき"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "気",
+        "key": "気",
+        "rt": "き"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "なる",
+        "key": "なる",
+        "base": "成る"
+      },
+      {
+        "ruby": "文",
+        "key": "文",
+        "rt": "ぶん"
+      },
+      {
+        "ruby": "は",
+        "key": "は"
+      },
+      {
+        "ruby": "ノート",
+        "key": "ノート"
+      },
+      {
+        "ruby": "に",
+        "key": "に"
+      },
+      {
+        "ruby": "書き写す",
+        "key": "書き写す",
+        "rt": "かきうつす"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      },
+      {
+        "ruby": "そんな",
+        "key": "そんな"
+      },
+      {
+        "ruby": "時間",
+        "key": "時間",
+        "rt": "じかん"
+      },
+      {
+        "ruby": "が",
+        "key": "が"
+      },
+      {
+        "ruby": "、",
+        "key": "、"
+      },
+      {
+        "ruby": "読む",
+        "key": "読む",
+        "rt": "よむ"
+      },
+      {
+        "ruby": "力",
+        "key": "力",
+        "rt": "ちから"
+      },
+      {
+        "ruby": "を",
+        "key": "を"
+      },
+      {
+        "ruby": "少しずつ",
+        "key": "少しずつ",
+        "rt": "すこしずつ"
+      },
+      {
+        "ruby": "育て",
+        "key": "育て",
+        "base": "育てる",
+        "rt": "そだて"
+      },
+      {
+        "ruby": "て",
+        "key": "て"
+      },
+      {
+        "ruby": "くれ",
+        "key": "くれ",
+        "base": "呉れる"
+      },
+      {
+        "ruby": "ます",
+        "key": "ます"
+      },
+      {
+        "ruby": "。",
+        "key": "。"
+      }
+    ]
+  ]
+}

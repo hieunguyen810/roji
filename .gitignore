@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env
+.env
+.env.local
+.env.*.local
+apps/*/.env
+apps/*/.env.local
+
+# Build
+.next/
+out/
+dist/
+build/
+*.egg-info/
+*.tsbuildinfo
+
+# Test / tool caches
+.pytest_cache/
+
+# Data (large / generated)
+data/raw/
+data/processed/
+data/stroke-order/*.svg
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+
+# Turbo
+.turbo/
+
+# Alembic (keep migrations, ignore pycache)
+apps/api/alembic/__pycache__/
+apps/api/alembic/versions/__pycache__/
