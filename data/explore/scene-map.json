@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "name": "Roji Places minimap layout",
+    "note": "Curated map layout in a 0-100 coordinate space. 'positions' are the explorable scenes; landmarks/districts/roads/river/rail are map context only. A park's optional 'landmark' id means that landmark names the park, so the park draws no label of its own. Connections are derived from each scene's connections[] by scripts/generate_scene_furigana.py."
+  },
+  "positions": {
+    "street":     { "x": 25, "y": 52 },
+    "conbini":    { "x": 20, "y": 58 },
+    "school":     { "x": 36, "y": 47 },
+    "hospital":   { "x": 33, "y": 35 },
+    "bank":       { "x": 23, "y": 38 },
+    "restaurant": { "x": 34, "y": 55 },
+    "station":    { "x": 28, "y": 43 },
+    "park":       { "x": 43, "y": 71 },
+    "shrine":     { "x": 54, "y": 73 },
+    "office":     { "x": 52, "y": 33 },
+    "home":       { "x": 17, "y": 69 },
+    "library":    { "x": 48, "y": 62 },
+    "postoffice": { "x": 17, "y": 43 },
+    "onsen":      { "x": 72, "y": 80 }
+  },
+  "districts": [
+    { "nameJa": "新宿", "name": "Shinjuku",     "x": 5,  "y": 8,  "w": 30, "h": 28 },
+    { "nameJa": "渋谷", "name": "Shibuya",      "x": 8,  "y": 38, "w": 28, "h": 28 },
+    { "nameJa": "目黒", "name": "Meguro",       "x": 8,  "y": 66, "w": 28, "h": 28 },
+    { "nameJa": "千代田", "name": "Chiyoda",    "x": 45, "y": 8,  "w": 26, "h": 22 },
+    { "nameJa": "台東", "name": "Taito",        "x": 71, "y": 6,  "w": 28, "h": 24 },
+    { "nameJa": "中央", "name": "Chuo",         "x": 57, "y": 30, "w": 25, "h": 26 },
+    { "nameJa": "港",   "name": "Minato",       "x": 36, "y": 56, "w": 28, "h": 30 },
+    { "nameJa": "墨田", "name": "Sumida",       "x": 82, "y": 38, "w": 18, "h": 30 }
+  ],
+  "parks": [
+    { "nameJa": "代々木公園", "x": 33, "y": 66, "w": 10, "h": 13, "landmark": "yoyogi-park" },
+    { "nameJa": "明治神宮の森", "x": 36, "y": 59, "w": 8, "h": 8, "landmark": "meiji-jingu" },
+    { "nameJa": "新宿御苑", "x": 37, "y": 39, "w": 9, "h": 9, "landmark": "shinjuku-gyoen" },
+    { "nameJa": "上野公園", "x": 71, "y": 8, "w": 11, "h": 11, "landmark": "ueno-park" },
+    { "nameJa": "皇居外苑", "x": 57, "y": 16, "w": 11, "h": 12, "landmark": "imperial-palace" }
+  ],
+  "bridges": [[82, 20], [86, 38], [89, 56]],
+  "transit": [
+    { "name": "Chuo Line", "color": "#d97706", "points": [[4, 52], [25, 52], [52, 33], [66, 44], [84, 46], [98, 45]] },
+    { "name": "Ginza Line", "color": "#dc2626", "points": [[25, 82], [25, 52], [39, 56], [63, 29], [79, 17]] }
+  ],
+  "landmarks": [
+    { "id": "shinjuku-station",  "nameJa": "新宿駅",             "name": "Shinjuku Station",  "x": 29, "y": 18, "kind": "station",  "note": "Major JR and metro hub, with one of the world's busiest concourses." },
+    { "id": "shibuya-crossing",  "nameJa": "渋谷スクランブル交差点", "name": "Shibuya Crossing", "x": 23, "y": 49, "kind": "landmark", "note": "The famous scramble crossing where crowds flood the intersection." },
+    { "id": "meiji-jingu",       "nameJa": "明治神宮",           "name": "Meiji Shrine",      "x": 40, "y": 64, "kind": "shrine",   "note": "Shinto shrine in a quiet forest beside Yoyogi Park." },
+    { "id": "yoyogi-park",       "nameJa": "代々木公園",         "name": "Yoyogi Park",       "x": 37, "y": 73, "kind": "park",     "note": "Wide lawns and tree paths, a favourite picnic spot." },
+    { "id": "tokyo-station",     "nameJa": "東京駅",             "name": "Tokyo Station",     "x": 63, "y": 29, "kind": "station",  "note": "Red-brick terminus and the gateway to the Shinkansen." },
+    { "id": "imperial-palace",   "nameJa": "皇居",               "name": "Imperial Palace",   "x": 61, "y": 21, "kind": "landmark", "note": "Walled former castle grounds, now the Emperor's residence." },
+    { "id": "sensoji",           "nameJa": "浅草寺",             "name": "Senso-ji",          "x": 82, "y": 19, "kind": "shrine",   "note": "Tokyo's oldest temple, entered through the Kaminarimon gate." },
+    { "id": "ueno-park",         "nameJa": "上野公園",           "name": "Ueno Park",         "x": 76, "y": 13, "kind": "park",     "note": "Museums, a zoo and cherry blossoms around Shinobazu Pond." },
+    { "id": "akihabara",         "nameJa": "秋葉原",             "name": "Akihabara",         "x": 72, "y": 29, "kind": "landmark", "note": "Electronics, anime and game shops packed into a few blocks." },
+    { "id": "ginza",             "nameJa": "銀座",               "name": "Ginza",             "x": 66, "y": 44, "kind": "landmark", "note": "Upscale shopping street with flagship stores and galleries." },
+    { "id": "tokyo-tower",       "nameJa": "東京タワー",         "name": "Tokyo Tower",       "x": 57, "y": 57, "kind": "landmark", "note": "Red-and-white broadcast tower modelled on the Eiffel Tower." },
+    { "id": "odaiba",            "nameJa": "お台場",             "name": "Odaiba",            "x": 84, "y": 63, "kind": "landmark", "note": "Waterfront entertainment district across Rainbow Bridge." },
+    { "id": "meguro-station",    "nameJa": "目黒駅",             "name": "Meguro Station",    "x": 25, "y": 82, "kind": "station",  "note": "Yamanote Line station on the west side of the city." },
+    { "id": "shinagawa-station", "nameJa": "品川駅",             "name": "Shinagawa Station", "x": 50, "y": 85, "kind": "station",  "note": "Busy Shinkansen and Yamanote Line interchange." },
+    { "id": "shinjuku-gyoen",    "nameJa": "新宿御苑",           "name": "Shinjuku Gyoen",    "x": 41, "y": 43, "kind": "park",     "note": "Imperial garden mixing French, English and Japanese styles." },
+    { "id": "kanda",             "nameJa": "神田",               "name": "Kanda",             "x": 58, "y": 17, "kind": "landmark", "note": "Old book district near Tokyo Station and the Imperial Palace." },
+    { "id": "tsukiji",           "nameJa": "築地",               "name": "Tsukiji",           "x": 69, "y": 50, "kind": "landmark", "note": "Former fish-market neighbourhood, now a food destination." },
+    { "id": "asakusa",           "nameJa": "浅草",               "name": "Asakusa",           "x": 84, "y": 26, "kind": "landmark", "note": "Older downtown district known for temples and street snacks." },
+    { "id": "harajuku",          "nameJa": "原宿",               "name": "Harajuku",          "x": 39, "y": 56, "kind": "landmark", "note": "Fashion and café street next to Meiji Shrine." },
+    { "id": "shimbashi",         "nameJa": "新橋",               "name": "Shimbashi",         "x": 58, "y": 42, "kind": "station",  "note": "Business district beside Ginza, with a lively station area." },
+    { "id": "ueno-station",      "nameJa": "上野駅",             "name": "Ueno Station",      "x": 79, "y": 17, "kind": "station",  "note": "Gateway to Ueno Park and the Tohoku Shinkansen." },
+    { "id": "futako-tamagawa",   "nameJa": "二子玉川",           "name": "Futako-Tamagawa",   "x": 15, "y": 92, "kind": "landmark", "note": "Riverside shopping and residential area on the Tama River." }
+  ],
+  "river": [[79, 4], [82, 20], [86, 38], [89, 56], [96, 80]],
+  "rail": [[29, 18], [45, 12], [63, 29], [72, 29], [79, 17], [84, 26], [86, 48], [84, 63], [50, 85], [25, 82], [17, 69], [29, 18]],
+  "roads": [
+    [[4, 50], [17, 43], [25, 52], [34, 55], [48, 50], [66, 44], [84, 46], [96, 44]],
+    [[29, 10], [29, 18], [23, 38], [25, 52], [23, 66], [25, 82], [15, 92]],
+    [[17, 43], [33, 35], [52, 33], [63, 29], [72, 29], [82, 19]],
+    [[40, 64], [43, 71], [54, 73], [72, 80], [84, 63]],
+    [[48, 50], [48, 62], [50, 85], [57, 57]],
+    [[17, 69], [43, 71], [57, 57], [69, 50], [84, 63]],
+    [[61, 21], [63, 29], [66, 44], [69, 50]]
+  ]
+}

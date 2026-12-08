@@ -36,4 +36,35 @@
       <rect x="640" y="195" width="36" height="65" fill="#4f46e5"/><rect x="686" y="195" width="40" height="65" fill="#efc04a"/>
     </g>
   </g>
+  <!-- reading desk (読書机) -->
+  <g id="dokushozukue" data-bbox="480,470,260,60">
+    <rect x="480" y="470" width="260" height="14" rx="3" fill="#c08a5e" class="ink"/>
+    <path d="M500 484 V530 M720 484 V530" class="thin" fill="none"/>
+    <rect x="520" y="486" width="60" height="10" fill="#fff8ee" class="thin"/>
+  </g>
+
+  <!-- reading lamp (読書灯) -->
+  <g id="dokushoto" data-bbox="740,440,50,36">
+    <path d="M744 462 L764 444 L784 462 Z" fill="#efc04a" class="ink"/>
+    <path d="M764 462 V474" class="thin" fill="none"/>
+    <rect x="756" y="472" width="16" height="4" fill="#2b2320"/>
+  </g>
+
+  <!-- librarian (司書) -->
+  <g id="shisho" data-bbox="260,465,50,60">
+    <path d="M266 525 V490 Q285 470 304 490 V525 Z" fill="#4f46e5" class="ink"/>
+    <circle cx="285" cy="478" r="11" fill="#efc04a" class="ink"/>
+  </g>
+
+  <!-- service counter (カウンター) -->
+  <g id="counter" data-bbox="40,500,200,36">
+    <rect x="40" y="500" width="200" height="36" rx="4" fill="#c08a5e" class="ink"/>
+    <rect x="40" y="500" width="200" height="8" fill="#8f5f3d" class="thin"/>
+  </g>
+
+  <!-- book-return box (返却ボックス) -->
+  <g id="henkyakubox" data-bbox="330,500,70,36">
+    <rect x="330" y="500" width="70" height="36" rx="3" fill="#d1495b" class="ink"/>
+    <rect x="344" y="512" width="42" height="8" fill="#2b2320"/>
+  </g>
 </svg>

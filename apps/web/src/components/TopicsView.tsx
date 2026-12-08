@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { speakJapanese } from "@/lib/speech";
 import JapanMap from "@/components/JapanMap";
 import HistoryTimeline from "@/components/HistoryTimeline";
 import ScienceView from "@/components/ScienceView";
@@ -99,15 +100,6 @@ export default function TopicsView() {
       cancelled = true;
     };
   }, [category, level, query]);
-
-  function speak(text: string) {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = "ja-JP";
-    u.rate = 0.9;
-    window.speechSynthesis.cancel();
-    window.speechSynthesis.speak(u);
-  }
 
   // Select a topic from the map or timeline: expand its card and scroll to it.
   function selectTopic(id: string) {
@@ -323,7 +315,7 @@ export default function TopicsView() {
                   </div>
                   <button
                     type="button"
-                    onClick={() => speak(t.japanese)}
+                    onClick={() => speakJapanese(t.japanese)}
                     className="shrink-0 rounded-full p-2 text-[rgb(var(--color-fg-muted))] transition hover:bg-[rgb(var(--color-bg-subtle))] hover:text-[rgb(var(--color-brand))]"
                     aria-label="Play passage"
                   >

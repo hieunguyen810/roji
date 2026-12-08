@@ -1,7 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a Japanese garden with a pond">
-  <style>.ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; } .thin { stroke: #2b2320; stroke-width: 1.3; }</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a Japanese park with trees, a pond, a fountain, a slide, a jogger, a dog, and a picnic mat on the grass">
+  <style>
+    .ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; }
+    .thin { stroke: #2b2320; stroke-width: 1.3; }
+  </style>
   <rect width="960" height="540" fill="#cfe3ef"/>
+
+  <!-- sun and birds -->
+  <circle cx="860" cy="90" r="34" fill="#efc04a" class="thin"/>
+  <g class="thin" fill="none"><path d="M600 80 q8 -8 16 0 q8 -8 16 0 M650 120 q6 -6 12 0 q6 -6 12 0"/></g>
+
   <rect y="330" width="960" height="210" fill="#4f8a5b"/>
+
+  <!-- distant trees -->
+  <g fill="#4f8a5b" class="thin">
+    <circle cx="620" cy="250" r="44"/><circle cx="660" cy="270" r="34"/>
+  </g>
+  <g fill="#8f5f3d" class="thin"><rect x="614" y="280" width="12" height="50"/></g>
 
   <g id="tree" data-bbox="0,0,250,300">
     <rect x="105" y="170" width="34" height="140" fill="#8f5f3d" class="ink"/>
@@ -28,6 +42,34 @@
   <g id="bench" data-bbox="0,320,120,80">
     <ellipse cx="58" cy="370" rx="58" ry="34" fill="#8f8a80" class="ink"/>
     <path d="M20 345 q30 -20 60 0" fill="none" class="thin"/>
+  </g>
+
+  <!-- jogger (ジョギング) on the path -->
+  <g id="jogging" data-bbox="700,380,60,80">
+    <circle cx="730" cy="398" r="12" fill="#efc04a" class="ink"/>
+    <path d="M718 412 L730 440 L746 430 L752 456 M730 440 L712 456" stroke="#4f46e5" stroke-width="9" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- dog (犬) on a lead -->
+  <g id="dog" data-bbox="840,420,70,50">
+    <ellipse cx="870" cy="448" rx="26" ry="14" fill="#c08a5e" class="ink"/>
+    <circle cx="896" cy="436" r="10" fill="#c08a5e" class="ink"/>
+    <path d="M848 456 V468 M858 456 V468 M882 456 V468 M892 456 V468" class="thin" fill="none"/>
+    <path d="M840 450 Q824 440 818 426" class="thin" fill="none"/>
+  </g>
+
+  <!-- picnic mat (ピクニック) on the grass -->
+  <g id="picnic" data-bbox="620,460,150,60">
+    <rect x="620" y="460" width="150" height="60" rx="4" fill="#d1495b" class="ink"/>
+    <g class="thin"><rect x="640" y="474" width="26" height="22" fill="#fff8ee"/><rect x="700" y="474" width="26" height="22" fill="#efc04a"/></g>
+  </g>
+
+  <!-- flowers (花) by the path -->
+  <g id="flower" data-bbox="300,430,90,50">
+    <g class="thin">
+      <circle cx="320" cy="450" r="10" fill="#d1495b"/><circle cx="350" cy="446" r="10" fill="#efc04a"/><circle cx="378" cy="458" r="10" fill="#d1495b"/>
+    </g>
+    <g class="thin" fill="none"><path d="M320 460 V480 M350 456 V480 M378 468 V480"/></g>
   </g>
 
   <g fill="#4f8a5b" class="thin">

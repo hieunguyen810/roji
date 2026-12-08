@@ -46,4 +46,28 @@
     <rect x="660" y="400" width="300" height="140" fill="#b9b2a6" class="thin"/>
     <g fill="#8f8a80"><circle cx="700" cy="430" r="5"/><circle cx="760" cy="455" r="5"/><circle cx="830" cy="425" r="5"/><circle cx="900" cy="465" r="5"/><circle cx="720" cy="490" r="5"/><circle cx="870" cy="505" r="5"/></g>
   </g>
+  <!-- bath rules board (入浴の注意) -->
+  <g id="nyuuyokuchuui" data-bbox="60,62,140,50">
+    <rect x="60" y="62" width="140" height="50" rx="4" fill="#3f4d4a" class="ink"/>
+    <g fill="#fff8ee" class="thin"><rect x="76" y="76" width="50" height="10"/><rect x="76" y="94" width="108" height="10"/></g>
+  </g>
+
+  <!-- thermometer (温度) on the bath wall -->
+  <g id="ondo" data-bbox="300,200,40,70">
+    <rect x="300" y="200" width="40" height="70" rx="4" fill="#fff8ee" class="ink"/>
+    <rect x="316" y="214" width="8" height="46" rx="4" fill="#d1495b" class="thin"/>
+    <circle cx="320" cy="262" r="6" fill="#d1495b" class="thin"/>
+  </g>
+
+  <!-- hanging yukata (浴衣) -->
+  <g id="yukata" data-bbox="440,300,50,70">
+    <path d="M444 304 H486 L494 366 L460 370 L444 366 Z" fill="#4f46e5" class="ink"/>
+    <path d="M465 304 L470 320 L480 304" fill="none" class="thin"/>
+  </g>
+
+  <!-- soap dish (石けん) -->
+  <g id="sekken" data-bbox="130,470,60,36">
+    <rect x="130" y="470" width="60" height="36" rx="6" fill="#d8d2c8" class="ink"/>
+    <rect x="144" y="478" width="30" height="16" rx="6" fill="#fff8ee" class="thin"/>
+  </g>
 </svg>

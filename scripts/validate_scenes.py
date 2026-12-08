@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SCENES = ROOT / "apps" / "web" / "public" / "scenes"
-SKIP = {"dictionary.json", "index.json"}
+SKIP = {"dictionary.json", "index.json", "map.json", "vocab-index.json"}
 PUNCTUATION = re.compile(r"^[\s、。，．！？!?「」『』（）()・：:；;―〜~]+$")
 
 
@@ -189,6 +189,66 @@ def validate() -> tuple[list[str], list[str]]:
 
         if not scene.get("connections"):
             warnings.append(f"{sid}: no connections (island)")
+
+    # Minimap and palette datasets must stay in sync with the scene registry.
+    map_path = SCENES / "map.json"
+    if not map_path.exists():
+        errors.append("map.json is missing — run scripts/generate_scene_furigana.py")
+    else:
+        map_data = _load(map_path)
+        node_ids: set[str] = set()
+        for node in map_data.get("nodes", []):
+            nid = node.get("id")
+            node_ids.add(nid)
+            expected = sum(
+                1
+                for obj in scenes.get(nid, {}).get("objects", [])
+                if obj.get("bbox") and not all(v == 0 for v in obj["bbox"][:4])
+            )
+            if node.get("objectCount") != expected:
+                errors.append(
+                    f"map.json node {nid!r} has objectCount {node.get('objectCount')!r}, "
+                    f"expected {expected}"
+                )
+        for sid in ids:
+            if sid not in node_ids:
+                errors.append(f"map.json has no node for place {sid!r}")
+        for edge in map_data.get("edges", []):
+            for key in ("from", "to"):
+                if edge.get(key) not in ids:
+                    errors.append(f"map.json has an unknown {key} place {edge.get(key)!r}")
+
+        landmark_ids: set[str] = set()
+        for landmark in map_data.get("landmarks", []):
+            lid = landmark.get("id")
+            if not lid or lid in landmark_ids:
+                errors.append(f"map.json has a duplicate/blank landmark id {lid!r}")
+            landmark_ids.add(lid)
+            if not (0 <= landmark.get("x", -1) <= 100 and 0 <= landmark.get("y", -1) <= 100):
+                errors.append(f"map.json landmark {lid!r} has coordinates outside 0-100")
+        for road in map_data.get("roads", []):
+            for point in road:
+                if not (isinstance(point, list) and len(point) == 2):
+                    errors.append(f"map.json roads has an invalid point {point!r}")
+        for field in ("river", "rail"):
+            for point in map_data.get(field, []):
+                if not (isinstance(point, list) and len(point) == 2):
+                    errors.append(f"map.json {field} has an invalid point {point!r}")
+
+    vocab_path = SCENES / "vocab-index.json"
+    if not vocab_path.exists():
+        errors.append("vocab-index.json is missing — run scripts/generate_scene_furigana.py")
+    else:
+        for item in _load(vocab_path).get("items", []):
+            sid = item.get("placeId")
+            if sid not in ids:
+                errors.append(f"vocab-index.json has unknown place {sid!r}")
+                continue
+            obj_ids = {o.get("id") for o in scenes.get(sid, {}).get("objects", [])}
+            if item.get("objectId") not in obj_ids:
+                errors.append(
+                    f"vocab-index.json references unknown object {item.get('objectId')!r} in {sid}"
+                )
 
     # Every tappable segment must resolve to a definition, otherwise RubyText
     # falls back to "No definition in this word list yet."

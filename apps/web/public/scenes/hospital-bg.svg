@@ -1,9 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a hospital reception area">
-  <style>.ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; } .thin { stroke: #2b2320; stroke-width: 1.3; }</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a hospital reception area with a waiting room, a doctor and a nurse, a medicine shelf, and a reception desk">
+  <style>
+    .ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; }
+    .thin { stroke: #2b2320; stroke-width: 1.3; }
+  </style>
   <rect width="960" height="540" fill="#fff8ee"/>
   <rect y="0" width="960" height="180" fill="#e6e0d5"/>
   <rect y="440" width="960" height="100" fill="#d8d2c8"/>
   <rect x="0" y="160" width="960" height="12" fill="#c08a5e" class="thin"/>
+
+  <!-- ceiling light panels and vents -->
+  <g fill="#fff8ee" class="thin">
+    <rect x="60" y="30" width="180" height="10"/><rect x="380" y="30" width="180" height="10"/><rect x="700" y="30" width="180" height="10"/>
+  </g>
+  <g fill="#d8d2c8" class="thin"><rect x="520" y="60" width="60" height="18"/></g>
+
+  <!-- wall posters (abstract blocks, no text) -->
+  <g class="thin">
+    <rect x="860" y="200" width="60" height="80" fill="#cfe3ef"/>
+    <rect x="872" y="212" width="36" height="22" fill="#4f8a5b"/>
+    <rect x="872" y="244" width="36" height="22" fill="#efc04a"/>
+  </g>
 
   <g id="stretcher" data-bbox="300,0,400,110">
     <g fill="#fff8ee" class="thin"><rect x="315" y="20" width="100" height="26"/><rect x="440" y="20" width="100" height="26"/><rect x="565" y="20" width="100" height="26"/></g>
@@ -24,6 +40,45 @@
   <g id="waiting-room" data-bbox="650,390,250,110">
     <rect x="650" y="390" width="250" height="110" fill="#e3dbcd" class="thin"/>
     <g class="thin" fill="#4f46e5"><rect x="680" y="410" width="70" height="60" rx="8"/><rect x="770" y="410" width="70" height="60" rx="8"/></g>
+  </g>
+
+  <!-- medicine shelf (薬) -->
+  <g id="medicine" data-bbox="40,70,120,90">
+    <rect x="40" y="70" width="120" height="90" fill="#cfe3ef" class="ink"/>
+    <g class="thin">
+      <rect x="52" y="82" width="22" height="30" rx="4" fill="#d1495b"/>
+      <rect x="82" y="82" width="22" height="30" rx="4" fill="#efc04a"/>
+      <rect x="112" y="82" width="22" height="30" rx="4" fill="#4f46e5"/>
+      <rect x="52" y="122" width="40" height="28" fill="#fff8ee"/>
+      <rect x="100" y="122" width="34" height="28" fill="#4f8a5b"/>
+    </g>
+  </g>
+
+  <!-- doctor (医師), white coat -->
+  <g id="doctor" data-bbox="60,330,80,140">
+    <path d="M70 470 V410 Q100 380 130 410 V470 Z" fill="#fff8ee" class="ink"/>
+    <circle cx="100" cy="360" r="20" fill="#efc04a" class="ink"/>
+    <path d="M95 392 L100 402 L105 392" fill="none" class="thin"/>
+  </g>
+
+  <!-- nurse (看護師) -->
+  <g id="nurse" data-bbox="800,240,80,120">
+    <path d="M810 360 Q840 330 870 360 V360 Z" fill="#fff8ee" class="ink"/>
+    <path d="M812 360 V420 Q840 440 868 420 V360 Z" fill="#d1495b" class="ink"/>
+    <circle cx="840" cy="318" r="20" fill="#efc04a" class="ink"/>
+    <path d="M832 296 L840 288 L848 296 Z" fill="#fff8ee" class="thin"/>
+  </g>
+
+  <!-- prescription slip (処方箋) on the counter -->
+  <g id="prescription" data-bbox="330,302,60,26">
+    <rect x="330" y="302" width="60" height="26" rx="2" fill="#fff8ee" class="thin"/>
+    <path d="M340 312 H380 M340 320 H372" class="thin" fill="none"/>
+  </g>
+
+  <!-- insurance card (保険証) on the counter -->
+  <g id="insurance" data-bbox="560,302,60,36">
+    <rect x="560" y="302" width="60" height="36" rx="4" fill="#4f46e5" class="ink"/>
+    <rect x="570" y="312" width="26" height="16" fill="#efc04a" class="thin"/>
   </g>
 
   <rect x="40" y="220" width="80" height="8" fill="#fff8ee" class="thin"/>

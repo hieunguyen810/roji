@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { speakJapanese, stopSpeech } from "@/lib/speech";
 
 interface ListenButtonProps {
   text: string;
@@ -11,23 +12,14 @@ export default function ListenButton({ text, ariaLabel = "Listen" }: ListenButto
   const [isPlaying, setIsPlaying] = useState(false);
 
   const handleListen = () => {
-    if ("speechSynthesis" in window) {
-      if (isPlaying) {
-        window.speechSynthesis.cancel();
-        setIsPlaying(false);
-        return;
-      }
-
-      const utterance = new SpeechSynthesisUtterance(text);
-      utterance.lang = "ja-JP";
-      utterance.rate = 0.9;
-
-      utterance.onstart = () => setIsPlaying(true);
-      utterance.onend = () => setIsPlaying(false);
-      utterance.onerror = () => setIsPlaying(false);
-
-      window.speechSynthesis.speak(utterance);
+    if (isPlaying) {
+      stopSpeech();
+      setIsPlaying(false);
+      return;
     }
+
+    setIsPlaying(true);
+    speakJapanese(text, { onEnd: () => setIsPlaying(false) });
   };
 
   return (

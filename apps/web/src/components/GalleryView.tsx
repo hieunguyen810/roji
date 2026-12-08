@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import JapanMap from "@/components/JapanMap";
 import type { Prefecture } from "@/lib/geo";
+import { speakJapanese } from "@/lib/speech";
 
 const API = process.env.NEXT_PUBLIC_API_BASE_URL || "http://localhost:8000";
 
@@ -77,15 +78,6 @@ export default function GalleryView() {
       cancelled = true;
     };
   }, [category, query]);
-
-  function speak(text: string) {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = "ja-JP";
-    u.rate = 0.9;
-    window.speechSynthesis.cancel();
-    window.speechSynthesis.speak(u);
-  }
 
   const selectedPrefId = showMap && mapPrefecture ? mapPrefecture.id : null;
   const displayed =
@@ -273,7 +265,7 @@ export default function GalleryView() {
                     )}
                     <button
                       type="button"
-                      onClick={() => speak(g.description_ja)}
+                      onClick={() => speakJapanese(g.description_ja)}
                       className="btn btn-ghost btn-sm rounded-full"
                     >
                       🔊 Read aloud

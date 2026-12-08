@@ -24,4 +24,39 @@
     </g>
     <path d="M0 320 H960" stroke="#8f5f3d" stroke-width="10"/>
   </g>
+  <!-- wall clock (時計) on the right wall -->
+  <g id="tokei" data-bbox="700,100,60,50">
+    <rect x="700" y="100" width="60" height="50" rx="4" fill="#fff8ee" class="ink"/>
+    <circle cx="730" cy="125" r="16" fill="none" class="thin"/>
+    <path d="M730 125 V114 M730 125 L738 129" class="thin" fill="none"/>
+  </g>
+
+  <!-- shoes at the genkan step (靴) -->
+  <g id="kutsu" data-bbox="310,326,120,30">
+    <path d="M316 328 Q340 322 360 334 V354 H316 Z" fill="#3f4d4a" class="ink"/>
+    <path d="M380 328 Q404 322 424 334 V354 H380 Z" fill="#3f4d4a" class="ink"/>
+  </g>
+
+  <!-- low table (低いテーブル) -->
+  <g id="lowtable" data-bbox="520,380,200,56">
+    <rect x="520" y="380" width="200" height="14" rx="3" fill="#c08a5e" class="ink"/>
+    <path d="M540 394 V436 M700 394 V436" class="thin" fill="none"/>
+  </g>
+
+  <!-- tea cup (お茶) -->
+  <g id="ocha" data-bbox="600,356,34,24">
+    <path d="M604 362 H628 V376 Q616 382 604 376 Z" fill="#4f8a5b" class="ink"/>
+  </g>
+
+  <!-- dinner tray (夕食) -->
+  <g id="yushoku" data-bbox="640,340,80,40">
+    <rect x="640" y="356" width="80" height="24" rx="4" fill="#fff8ee" class="ink"/>
+    <circle cx="660" cy="368" r="7" fill="#efc04a" class="thin"/><circle cx="700" cy="368" r="7" fill="#d1495b" class="thin"/>
+  </g>
+
+  <!-- zabuton cushion (座布団) -->
+  <g id="zabuton" data-bbox="560,444,110,36">
+    <rect x="560" y="444" width="110" height="36" rx="8" fill="#d1495b" class="ink"/>
+    <rect x="576" y="456" width="78" height="12" rx="4" fill="#fff8ee" class="thin"/>
+  </g>
 </svg>

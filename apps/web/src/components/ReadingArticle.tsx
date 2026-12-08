@@ -5,16 +5,8 @@ import { useMemo, useState } from "react";
 import ListenButton from "@/components/ListenButton";
 import RubyText, { type LookupDictionary } from "@/components/RubyText";
 import type { Reading, ReadingParagraph } from "@/lib/reading";
+import { speakJapanese } from "@/lib/speech";
 import { useSavedWords } from "@/lib/useSavedWords";
-
-function speak(text: string) {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-  const utterance = new SpeechSynthesisUtterance(text);
-  utterance.lang = "ja-JP";
-  utterance.rate = 0.9;
-  window.speechSynthesis.cancel();
-  window.speechSynthesis.speak(utterance);
-}
 
 export default function ReadingArticle({ reading }: { reading: Reading }) {
   const [showFurigana, setShowFurigana] = useState(true);
@@ -180,7 +172,7 @@ export default function ReadingArticle({ reading }: { reading: Reading }) {
               </span>
               <button
                 type="button"
-                onClick={() => speak(paragraph.ja)}
+                onClick={() => speakJapanese(paragraph.ja)}
                 aria-label={`Listen to paragraph ${i + 1}`}
                 className="text-xs text-subtle transition hover:text-[rgb(var(--color-brand))]"
               >
@@ -193,7 +185,7 @@ export default function ReadingArticle({ reading }: { reading: Reading }) {
                 segments={paragraph.furigana}
                 dictionary={dictionary}
                 showFurigana={showFurigana}
-                onSpeak={speak}
+                onSpeak={speakJapanese}
                 onSave={(entry) => toggle({ ...entry, source: reading.id })}
                 isSaved={isSaved}
               />

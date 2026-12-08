@@ -1,0 +1,1512 @@
+{
+  "metadata": {
+    "name": "Roji Places vocabulary index",
+    "count": 188
+  },
+  "items": [
+    {
+      "word": "窓口",
+      "reading": "まどぐち",
+      "meaning": "service counter / teller window",
+      "jlpt": "N3",
+      "placeId": "bank",
+      "objectId": "counter"
+    },
+    {
+      "word": "ATM",
+      "reading": "エーティーエム",
+      "meaning": "ATM",
+      "jlpt": "N4",
+      "placeId": "bank",
+      "objectId": "atm"
+    },
+    {
+      "word": "金庫",
+      "reading": "きんこ",
+      "meaning": "safe / vault",
+      "jlpt": "N2",
+      "placeId": "bank",
+      "objectId": "vault"
+    },
+    {
+      "word": "扉",
+      "reading": "とびら",
+      "meaning": "door",
+      "jlpt": "N4",
+      "placeId": "bank",
+      "objectId": "exchange"
+    },
+    {
+      "word": "預金",
+      "reading": "よきん",
+      "meaning": "deposit / savings",
+      "jlpt": "N2",
+      "placeId": "bank",
+      "objectId": "deposit"
+    },
+    {
+      "word": "引き出し",
+      "reading": "ひきだし",
+      "meaning": "withdrawal",
+      "jlpt": "N3",
+      "placeId": "bank",
+      "objectId": "withdraw"
+    },
+    {
+      "word": "振込",
+      "reading": "ふりこみ",
+      "meaning": "bank transfer",
+      "jlpt": "N3",
+      "placeId": "bank",
+      "objectId": "transfer"
+    },
+    {
+      "word": "通帳",
+      "reading": "つうちょう",
+      "meaning": "bankbook / passbook",
+      "jlpt": "N3",
+      "placeId": "bank",
+      "objectId": "bankbook"
+    },
+    {
+      "word": "口座",
+      "reading": "こうざ",
+      "meaning": "account",
+      "jlpt": "N3",
+      "placeId": "bank",
+      "objectId": "account"
+    },
+    {
+      "word": "キャッシュカード",
+      "reading": "きゃっしゅかーど",
+      "meaning": "cash card",
+      "jlpt": "N4",
+      "placeId": "bank",
+      "objectId": "cashcard"
+    },
+    {
+      "word": "金利",
+      "reading": "きんり",
+      "meaning": "interest rate",
+      "jlpt": "N2",
+      "placeId": "bank",
+      "objectId": "interest"
+    },
+    {
+      "word": "ローン",
+      "reading": "ろーん",
+      "meaning": "loan",
+      "jlpt": "N2",
+      "placeId": "bank",
+      "objectId": "loan"
+    },
+    {
+      "word": "残高",
+      "reading": "ざんだか",
+      "meaning": "balance",
+      "jlpt": "N3",
+      "placeId": "bank",
+      "objectId": "balance"
+    },
+    {
+      "word": "おにぎり",
+      "reading": "おにぎり",
+      "meaning": "rice ball",
+      "jlpt": "N5",
+      "placeId": "conbini",
+      "objectId": "onigiri"
+    },
+    {
+      "word": "弁当",
+      "reading": "べんとう",
+      "meaning": "boxed lunch / bento",
+      "jlpt": "N5",
+      "placeId": "conbini",
+      "objectId": "bento"
+    },
+    {
+      "word": "飲み物",
+      "reading": "のみもの",
+      "meaning": "drink / beverage",
+      "jlpt": "N5",
+      "placeId": "conbini",
+      "objectId": "drink"
+    },
+    {
+      "word": "雑誌",
+      "reading": "ざっし",
+      "meaning": "magazine",
+      "jlpt": "N4",
+      "placeId": "conbini",
+      "objectId": "magazine"
+    },
+    {
+      "word": "ATM",
+      "reading": "エーティーエム",
+      "meaning": "ATM / cash machine",
+      "jlpt": "N4",
+      "placeId": "conbini",
+      "objectId": "atm"
+    },
+    {
+      "word": "レジ",
+      "reading": "れじ",
+      "meaning": "cash register / checkout",
+      "jlpt": "N5",
+      "placeId": "conbini",
+      "objectId": "cashier"
+    },
+    {
+      "word": "レジ袋",
+      "reading": "れじぶくろ",
+      "meaning": "plastic shopping bag",
+      "jlpt": "N4",
+      "placeId": "conbini",
+      "objectId": "plastic-bag"
+    },
+    {
+      "word": "アイス",
+      "reading": "あいす",
+      "meaning": "ice cream",
+      "jlpt": "N5",
+      "placeId": "conbini",
+      "objectId": "ice-cream"
+    },
+    {
+      "word": "レジ",
+      "reading": "れじ",
+      "meaning": "cash register",
+      "jlpt": "N5",
+      "placeId": "conbini",
+      "objectId": "register"
+    },
+    {
+      "word": "レシート",
+      "reading": "れしーと",
+      "meaning": "receipt",
+      "jlpt": "N4",
+      "placeId": "conbini",
+      "objectId": "receipt"
+    },
+    {
+      "word": "ペットボトル",
+      "reading": "ぺっとぼとる",
+      "meaning": "plastic bottle",
+      "jlpt": "N4",
+      "placeId": "conbini",
+      "objectId": "bottle"
+    },
+    {
+      "word": "雑誌",
+      "reading": "ざっし",
+      "meaning": "magazine",
+      "jlpt": "N4",
+      "placeId": "conbini",
+      "objectId": "magazine2"
+    },
+    {
+      "word": "お菓子",
+      "reading": "おかし",
+      "meaning": "sweets/snacks",
+      "jlpt": "N5",
+      "placeId": "conbini",
+      "objectId": "snack"
+    },
+    {
+      "word": "押入れ",
+      "reading": "おしいれ",
+      "meaning": "closet",
+      "jlpt": "N2",
+      "placeId": "home",
+      "objectId": "genkan"
+    },
+    {
+      "word": "靴",
+      "reading": "くつ",
+      "meaning": "shoes",
+      "jlpt": "N5",
+      "placeId": "home",
+      "objectId": "kutsu"
+    },
+    {
+      "word": "畳",
+      "reading": "たたみ",
+      "meaning": "tatami mat",
+      "jlpt": "N2",
+      "placeId": "home",
+      "objectId": "tatami"
+    },
+    {
+      "word": "低いテーブル",
+      "reading": "ひくいテーブル",
+      "meaning": "low table",
+      "jlpt": "N4",
+      "placeId": "home",
+      "objectId": "lowtable"
+    },
+    {
+      "word": "お茶",
+      "reading": "おちゃ",
+      "meaning": "tea",
+      "jlpt": "N5",
+      "placeId": "home",
+      "objectId": "ocha"
+    },
+    {
+      "word": "障子",
+      "reading": "しょうじ",
+      "meaning": "paper sliding screen",
+      "jlpt": "N2",
+      "placeId": "home",
+      "objectId": "shoji"
+    },
+    {
+      "word": "庭",
+      "reading": "にわ",
+      "meaning": "garden",
+      "jlpt": "N5",
+      "placeId": "home",
+      "objectId": "niwa"
+    },
+    {
+      "word": "座布団",
+      "reading": "ざぶとん",
+      "meaning": "cushion",
+      "jlpt": "N3",
+      "placeId": "home",
+      "objectId": "zabuton"
+    },
+    {
+      "word": "台所",
+      "reading": "だいどころ",
+      "meaning": "kitchen",
+      "jlpt": "N3",
+      "placeId": "home",
+      "objectId": "daidokoro"
+    },
+    {
+      "word": "夕食",
+      "reading": "ゆうしょく",
+      "meaning": "dinner",
+      "jlpt": "N4",
+      "placeId": "home",
+      "objectId": "yushoku"
+    },
+    {
+      "word": "箸",
+      "reading": "はし",
+      "meaning": "chopsticks",
+      "jlpt": "N5",
+      "placeId": "home",
+      "objectId": "hashi"
+    },
+    {
+      "word": "お風呂",
+      "reading": "おふろ",
+      "meaning": "bath",
+      "jlpt": "N4",
+      "placeId": "home",
+      "objectId": "ofuro"
+    },
+    {
+      "word": "時計",
+      "reading": "とけい",
+      "meaning": "clock",
+      "jlpt": "N5",
+      "placeId": "home",
+      "objectId": "tokei"
+    },
+    {
+      "word": "家族",
+      "reading": "かぞく",
+      "meaning": "family",
+      "jlpt": "N5",
+      "placeId": "home",
+      "objectId": "kazoku"
+    },
+    {
+      "word": "受付",
+      "reading": "うけつけ",
+      "meaning": "reception desk",
+      "jlpt": "N4",
+      "placeId": "hospital",
+      "objectId": "reception"
+    },
+    {
+      "word": "待合室",
+      "reading": "まちあいしつ",
+      "meaning": "waiting room",
+      "jlpt": "N3",
+      "placeId": "hospital",
+      "objectId": "waiting-room"
+    },
+    {
+      "word": "診察室",
+      "reading": "しんさつしつ",
+      "meaning": "examination room",
+      "jlpt": "N3",
+      "placeId": "hospital",
+      "objectId": "exam-room"
+    },
+    {
+      "word": "扉",
+      "reading": "とびら",
+      "meaning": "door",
+      "jlpt": "N4",
+      "placeId": "hospital",
+      "objectId": "pharmacy"
+    },
+    {
+      "word": "天井",
+      "reading": "てんじょう",
+      "meaning": "ceiling",
+      "jlpt": "N3",
+      "placeId": "hospital",
+      "objectId": "stretcher"
+    },
+    {
+      "word": "医師",
+      "reading": "いし",
+      "meaning": "physician / doctor",
+      "jlpt": "N3",
+      "placeId": "hospital",
+      "objectId": "doctor"
+    },
+    {
+      "word": "看護師",
+      "reading": "かんごし",
+      "meaning": "nurse",
+      "jlpt": "N3",
+      "placeId": "hospital",
+      "objectId": "nurse"
+    },
+    {
+      "word": "薬",
+      "reading": "くすり",
+      "meaning": "medicine",
+      "jlpt": "N5",
+      "placeId": "hospital",
+      "objectId": "medicine"
+    },
+    {
+      "word": "症状",
+      "reading": "しょうじょう",
+      "meaning": "symptom",
+      "jlpt": "N3",
+      "placeId": "hospital",
+      "objectId": "symptom"
+    },
+    {
+      "word": "処方箋",
+      "reading": "しょほうせん",
+      "meaning": "prescription",
+      "jlpt": "N2",
+      "placeId": "hospital",
+      "objectId": "prescription"
+    },
+    {
+      "word": "保険証",
+      "reading": "ほけんしょう",
+      "meaning": "insurance card",
+      "jlpt": "N3",
+      "placeId": "hospital",
+      "objectId": "insurance"
+    },
+    {
+      "word": "熱",
+      "reading": "ねつ",
+      "meaning": "fever",
+      "jlpt": "N5",
+      "placeId": "hospital",
+      "objectId": "fever"
+    },
+    {
+      "word": "痛み",
+      "reading": "いたみ",
+      "meaning": "pain",
+      "jlpt": "N4",
+      "placeId": "hospital",
+      "objectId": "pain"
+    },
+    {
+      "word": "本棚",
+      "reading": "ほんだな",
+      "meaning": "bookshelf",
+      "jlpt": "N4",
+      "placeId": "library",
+      "objectId": "honana"
+    },
+    {
+      "word": "本",
+      "reading": "ほん",
+      "meaning": "book",
+      "jlpt": "N5",
+      "placeId": "library",
+      "objectId": "hon"
+    },
+    {
+      "word": "辞書",
+      "reading": "じしょ",
+      "meaning": "dictionary",
+      "jlpt": "N3",
+      "placeId": "library",
+      "objectId": "jisho"
+    },
+    {
+      "word": "読書机",
+      "reading": "どくしょづくえ",
+      "meaning": "reading desk",
+      "jlpt": "N2",
+      "placeId": "library",
+      "objectId": "dokushozukue"
+    },
+    {
+      "word": "司書",
+      "reading": "ししょ",
+      "meaning": "librarian",
+      "jlpt": "N2",
+      "placeId": "library",
+      "objectId": "shisho"
+    },
+    {
+      "word": "カウンター",
+      "reading": "カウンター",
+      "meaning": "counter",
+      "jlpt": "N4",
+      "placeId": "library",
+      "objectId": "counter"
+    },
+    {
+      "word": "図書館カード",
+      "reading": "としょかんカード",
+      "meaning": "library card",
+      "jlpt": "N3",
+      "placeId": "library",
+      "objectId": "card"
+    },
+    {
+      "word": "新聞",
+      "reading": "しんぶん",
+      "meaning": "newspaper",
+      "jlpt": "N4",
+      "placeId": "library",
+      "objectId": "shimbun"
+    },
+    {
+      "word": "雑誌",
+      "reading": "ざっし",
+      "meaning": "magazine",
+      "jlpt": "N3",
+      "placeId": "library",
+      "objectId": "zasshi"
+    },
+    {
+      "word": "読書灯",
+      "reading": "どくしょとう",
+      "meaning": "reading lamp",
+      "jlpt": "N2",
+      "placeId": "library",
+      "objectId": "dokushoto"
+    },
+    {
+      "word": "窓",
+      "reading": "まど",
+      "meaning": "window",
+      "jlpt": "N5",
+      "placeId": "library",
+      "objectId": "mado"
+    },
+    {
+      "word": "返却ボックス",
+      "reading": "へんきゃくボックス",
+      "meaning": "return box",
+      "jlpt": "N3",
+      "placeId": "library",
+      "objectId": "henkyakubox"
+    },
+    {
+      "word": "椅子",
+      "reading": "いす",
+      "meaning": "chair",
+      "jlpt": "N4",
+      "placeId": "library",
+      "objectId": "isu"
+    },
+    {
+      "word": "案内表示",
+      "reading": "あんないひょうじ",
+      "meaning": "signage",
+      "jlpt": "N3",
+      "placeId": "library",
+      "objectId": "annaihyoji"
+    },
+    {
+      "word": "机",
+      "reading": "つくえ",
+      "meaning": "desk",
+      "jlpt": "N5",
+      "placeId": "office",
+      "objectId": "desk"
+    },
+    {
+      "word": "パソコン",
+      "reading": "パソコン",
+      "meaning": "computer",
+      "jlpt": "N4",
+      "placeId": "office",
+      "objectId": "pc"
+    },
+    {
+      "word": "会議室",
+      "reading": "かいぎしつ",
+      "meaning": "meeting room",
+      "jlpt": "N3",
+      "placeId": "office",
+      "objectId": "kaigishitsu"
+    },
+    {
+      "word": "書類",
+      "reading": "しょるい",
+      "meaning": "documents",
+      "jlpt": "N3",
+      "placeId": "office",
+      "objectId": "shorui"
+    },
+    {
+      "word": "上司",
+      "reading": "じょうし",
+      "meaning": "boss, supervisor",
+      "jlpt": "N2",
+      "placeId": "office",
+      "objectId": "joshi"
+    },
+    {
+      "word": "同僚",
+      "reading": "どうりょう",
+      "meaning": "colleague",
+      "jlpt": "N2",
+      "placeId": "office",
+      "objectId": "doryo"
+    },
+    {
+      "word": "電話",
+      "reading": "でんわ",
+      "meaning": "telephone",
+      "jlpt": "N5",
+      "placeId": "office",
+      "objectId": "denwa"
+    },
+    {
+      "word": "予定表",
+      "reading": "よていひょう",
+      "meaning": "schedule",
+      "jlpt": "N3",
+      "placeId": "office",
+      "objectId": "yoteihyo"
+    },
+    {
+      "word": "椅子",
+      "reading": "いす",
+      "meaning": "chair",
+      "jlpt": "N4",
+      "placeId": "office",
+      "objectId": "isu"
+    },
+    {
+      "word": "コピー機",
+      "reading": "こぴーき",
+      "meaning": "photocopier",
+      "jlpt": "N3",
+      "placeId": "office",
+      "objectId": "copier"
+    },
+    {
+      "word": "窓",
+      "reading": "まど",
+      "meaning": "window",
+      "jlpt": "N5",
+      "placeId": "office",
+      "objectId": "mado"
+    },
+    {
+      "word": "コーヒー",
+      "reading": "コーヒー",
+      "meaning": "coffee",
+      "jlpt": "N4",
+      "placeId": "office",
+      "objectId": "coffee"
+    },
+    {
+      "word": "名札",
+      "reading": "なふだ",
+      "meaning": "name tag",
+      "jlpt": "N2",
+      "placeId": "office",
+      "objectId": "nafuda"
+    },
+    {
+      "word": "蛍光灯",
+      "reading": "けいこうとう",
+      "meaning": "fluorescent light",
+      "jlpt": "N1",
+      "placeId": "office",
+      "objectId": "keikoto"
+    },
+    {
+      "word": "露天風呂",
+      "reading": "ろてんぶろ",
+      "meaning": "outdoor hot spring bath",
+      "jlpt": "N2",
+      "placeId": "onsen",
+      "objectId": "rotenburo"
+    },
+    {
+      "word": "湯船",
+      "reading": "ゆぶね",
+      "meaning": "bathtub",
+      "jlpt": "N3",
+      "placeId": "onsen",
+      "objectId": "yubune"
+    },
+    {
+      "word": "湯気",
+      "reading": "ゆげ",
+      "meaning": "steam",
+      "jlpt": "N2",
+      "placeId": "onsen",
+      "objectId": "yuge"
+    },
+    {
+      "word": "脱衣所",
+      "reading": "だついじょ",
+      "meaning": "changing room",
+      "jlpt": "N2",
+      "placeId": "onsen",
+      "objectId": "datsuijo"
+    },
+    {
+      "word": "生け垣",
+      "reading": "いけがき",
+      "meaning": "hedge",
+      "jlpt": "N2",
+      "placeId": "onsen",
+      "objectId": "taoru"
+    },
+    {
+      "word": "岩",
+      "reading": "いわ",
+      "meaning": "rock",
+      "jlpt": "N3",
+      "placeId": "onsen",
+      "objectId": "iwa"
+    },
+    {
+      "word": "窓",
+      "reading": "まど",
+      "meaning": "window",
+      "jlpt": "N5",
+      "placeId": "onsen",
+      "objectId": "take"
+    },
+    {
+      "word": "手すり",
+      "reading": "てすり",
+      "meaning": "handrail",
+      "jlpt": "N3",
+      "placeId": "onsen",
+      "objectId": "andon"
+    },
+    {
+      "word": "木の縁",
+      "reading": "きのふち",
+      "meaning": "wooden edge",
+      "jlpt": "N3",
+      "placeId": "onsen",
+      "objectId": "kirouka"
+    },
+    {
+      "word": "砂利",
+      "reading": "じゃり",
+      "meaning": "gravel",
+      "jlpt": "N2",
+      "placeId": "onsen",
+      "objectId": "kawa"
+    },
+    {
+      "word": "石けん",
+      "reading": "せっけん",
+      "meaning": "soap",
+      "jlpt": "N4",
+      "placeId": "onsen",
+      "objectId": "sekken"
+    },
+    {
+      "word": "温度",
+      "reading": "おんど",
+      "meaning": "temperature",
+      "jlpt": "N3",
+      "placeId": "onsen",
+      "objectId": "ondo"
+    },
+    {
+      "word": "浴衣",
+      "reading": "ゆかた",
+      "meaning": "yukata",
+      "jlpt": "N3",
+      "placeId": "onsen",
+      "objectId": "yukata"
+    },
+    {
+      "word": "入浴の注意",
+      "reading": "にゅうよくのちゅうい",
+      "meaning": "bathing precautions",
+      "jlpt": "N2",
+      "placeId": "onsen",
+      "objectId": "nyuuyokuchuui"
+    },
+    {
+      "word": "木",
+      "reading": "き",
+      "meaning": "tree",
+      "jlpt": "N5",
+      "placeId": "park",
+      "objectId": "tree"
+    },
+    {
+      "word": "岩",
+      "reading": "いわ",
+      "meaning": "rock",
+      "jlpt": "N3",
+      "placeId": "park",
+      "objectId": "bench"
+    },
+    {
+      "word": "噴水",
+      "reading": "ふんすい",
+      "meaning": "fountain",
+      "jlpt": "N3",
+      "placeId": "park",
+      "objectId": "fountain"
+    },
+    {
+      "word": "屋根",
+      "reading": "やね",
+      "meaning": "roof",
+      "jlpt": "N3",
+      "placeId": "park",
+      "objectId": "slide"
+    },
+    {
+      "word": "花",
+      "reading": "はな",
+      "meaning": "flower",
+      "jlpt": "N5",
+      "placeId": "park",
+      "objectId": "flower"
+    },
+    {
+      "word": "犬",
+      "reading": "いぬ",
+      "meaning": "dog",
+      "jlpt": "N5",
+      "placeId": "park",
+      "objectId": "dog"
+    },
+    {
+      "word": "散歩",
+      "reading": "さんぽ",
+      "meaning": "walk / stroll",
+      "jlpt": "N5",
+      "placeId": "park",
+      "objectId": "walk"
+    },
+    {
+      "word": "季節",
+      "reading": "きせつ",
+      "meaning": "season",
+      "jlpt": "N4",
+      "placeId": "park",
+      "objectId": "season"
+    },
+    {
+      "word": "芝生",
+      "reading": "しばふ",
+      "meaning": "lawn",
+      "jlpt": "N4",
+      "placeId": "park",
+      "objectId": "grass"
+    },
+    {
+      "word": "池",
+      "reading": "いけ",
+      "meaning": "pond",
+      "jlpt": "N5",
+      "placeId": "park",
+      "objectId": "pond"
+    },
+    {
+      "word": "ジョギング",
+      "reading": "じょぎんぐ",
+      "meaning": "jogging",
+      "jlpt": "N4",
+      "placeId": "park",
+      "objectId": "jogging"
+    },
+    {
+      "word": "ピクニック",
+      "reading": "ぴくにっく",
+      "meaning": "picnic",
+      "jlpt": "N4",
+      "placeId": "park",
+      "objectId": "picnic"
+    },
+    {
+      "word": "夕日",
+      "reading": "ゆうひ",
+      "meaning": "sunset",
+      "jlpt": "N3",
+      "placeId": "park",
+      "objectId": "sunset"
+    },
+    {
+      "word": "看板",
+      "reading": "かんばん",
+      "meaning": "signboard",
+      "jlpt": "N3",
+      "placeId": "postoffice",
+      "objectId": "kanban"
+    },
+    {
+      "word": "窓口",
+      "reading": "まどぐち",
+      "meaning": "service counter",
+      "jlpt": "N3",
+      "placeId": "postoffice",
+      "objectId": "madoguchi"
+    },
+    {
+      "word": "郵便受け",
+      "reading": "ゆうびんうけ",
+      "meaning": "mailbox",
+      "jlpt": "N3",
+      "placeId": "postoffice",
+      "objectId": "yuubinuke"
+    },
+    {
+      "word": "ATM",
+      "reading": "えーてぃーえむ",
+      "meaning": "ATM",
+      "jlpt": "N5",
+      "placeId": "postoffice",
+      "objectId": "kitte"
+    },
+    {
+      "word": "扉",
+      "reading": "とびら",
+      "meaning": "door",
+      "jlpt": "N4",
+      "placeId": "postoffice",
+      "objectId": "tegami"
+    },
+    {
+      "word": "はがき",
+      "reading": "はがき",
+      "meaning": "postcard",
+      "jlpt": "N4",
+      "placeId": "postoffice",
+      "objectId": "hagaki"
+    },
+    {
+      "word": "封筒",
+      "reading": "ふうとう",
+      "meaning": "envelope",
+      "jlpt": "N3",
+      "placeId": "postoffice",
+      "objectId": "fuuto"
+    },
+    {
+      "word": "荷物",
+      "reading": "にもつ",
+      "meaning": "parcel",
+      "jlpt": "N3",
+      "placeId": "postoffice",
+      "objectId": "nimotsu"
+    },
+    {
+      "word": "はかり",
+      "reading": "はかり",
+      "meaning": "scale",
+      "jlpt": "N3",
+      "placeId": "postoffice",
+      "objectId": "hakari"
+    },
+    {
+      "word": "伝票",
+      "reading": "でんぴょう",
+      "meaning": "form slip",
+      "jlpt": "N2",
+      "placeId": "postoffice",
+      "objectId": "denpyo"
+    },
+    {
+      "word": "郵便番号",
+      "reading": "ゆうびんばんごう",
+      "meaning": "postal code",
+      "jlpt": "N2",
+      "placeId": "postoffice",
+      "objectId": "yuubinbangou"
+    },
+    {
+      "word": "局員",
+      "reading": "きょくいん",
+      "meaning": "post office clerk",
+      "jlpt": "N2",
+      "placeId": "postoffice",
+      "objectId": "kyokuin"
+    },
+    {
+      "word": "配達",
+      "reading": "はいたつ",
+      "meaning": "delivery",
+      "jlpt": "N3",
+      "placeId": "postoffice",
+      "objectId": "haitatsu"
+    },
+    {
+      "word": "時計",
+      "reading": "とけい",
+      "meaning": "clock",
+      "jlpt": "N5",
+      "placeId": "postoffice",
+      "objectId": "tokei"
+    },
+    {
+      "word": "障子",
+      "reading": "しょうじ",
+      "meaning": "paper sliding door",
+      "jlpt": "N2",
+      "placeId": "restaurant",
+      "objectId": "menu"
+    },
+    {
+      "word": "テーブル",
+      "reading": "てーぶる",
+      "meaning": "table",
+      "jlpt": "N5",
+      "placeId": "restaurant",
+      "objectId": "table"
+    },
+    {
+      "word": "椅子",
+      "reading": "いす",
+      "meaning": "chair",
+      "jlpt": "N3",
+      "placeId": "restaurant",
+      "objectId": "order"
+    },
+    {
+      "word": "明かり",
+      "reading": "あかり",
+      "meaning": "light",
+      "jlpt": "N3",
+      "placeId": "restaurant",
+      "objectId": "bill"
+    },
+    {
+      "word": "ウェイター",
+      "reading": "うぇいたー",
+      "meaning": "waiter",
+      "jlpt": "N5",
+      "placeId": "restaurant",
+      "objectId": "waiter"
+    },
+    {
+      "word": "シェフ",
+      "reading": "しぇふ",
+      "meaning": "chef",
+      "jlpt": "N5",
+      "placeId": "restaurant",
+      "objectId": "chef"
+    },
+    {
+      "word": "厨房",
+      "reading": "ちゅうぼう",
+      "meaning": "kitchen (restaurant)",
+      "jlpt": "N2",
+      "placeId": "restaurant",
+      "objectId": "kitchen"
+    },
+    {
+      "word": "ラーメン",
+      "reading": "らーめん",
+      "meaning": "ramen",
+      "jlpt": "N5",
+      "placeId": "restaurant",
+      "objectId": "ramen"
+    },
+    {
+      "word": "箸",
+      "reading": "はし",
+      "meaning": "chopsticks",
+      "jlpt": "N5",
+      "placeId": "restaurant",
+      "objectId": "chopsticks"
+    },
+    {
+      "word": "丼",
+      "reading": "どんぶり",
+      "meaning": "bowl",
+      "jlpt": "N4",
+      "placeId": "restaurant",
+      "objectId": "bowl"
+    },
+    {
+      "word": "勘定",
+      "reading": "かんじょう",
+      "meaning": "bill",
+      "jlpt": "N3",
+      "placeId": "restaurant",
+      "objectId": "bill2"
+    },
+    {
+      "word": "チップ",
+      "reading": "ちっぷ",
+      "meaning": "tip",
+      "jlpt": "N3",
+      "placeId": "restaurant",
+      "objectId": "tip"
+    },
+    {
+      "word": "予約",
+      "reading": "よやく",
+      "meaning": "reservation",
+      "jlpt": "N4",
+      "placeId": "restaurant",
+      "objectId": "reservation"
+    },
+    {
+      "word": "黒板",
+      "reading": "こくばん",
+      "meaning": "blackboard",
+      "jlpt": "N5",
+      "placeId": "school",
+      "objectId": "blackboard"
+    },
+    {
+      "word": "窓",
+      "reading": "まど",
+      "meaning": "window",
+      "jlpt": "N5",
+      "placeId": "school",
+      "objectId": "window"
+    },
+    {
+      "word": "時計",
+      "reading": "とけい",
+      "meaning": "clock / watch",
+      "jlpt": "N5",
+      "placeId": "school",
+      "objectId": "clock"
+    },
+    {
+      "word": "教卓",
+      "reading": "きょうたく",
+      "meaning": "teacher's desk",
+      "jlpt": "N3",
+      "placeId": "school",
+      "objectId": "teachers-desk"
+    },
+    {
+      "word": "チョーク",
+      "reading": "ちょーく",
+      "meaning": "chalk",
+      "jlpt": "N4",
+      "placeId": "school",
+      "objectId": "chalk"
+    },
+    {
+      "word": "消しゴム",
+      "reading": "けしゴム",
+      "meaning": "eraser",
+      "jlpt": "N5",
+      "placeId": "school",
+      "objectId": "eraser"
+    },
+    {
+      "word": "机",
+      "reading": "つくえ",
+      "meaning": "desk / table",
+      "jlpt": "N5",
+      "placeId": "school",
+      "objectId": "desk"
+    },
+    {
+      "word": "教科書",
+      "reading": "きょうかしょ",
+      "meaning": "textbook",
+      "jlpt": "N4",
+      "placeId": "school",
+      "objectId": "textbook"
+    },
+    {
+      "word": "ノート",
+      "reading": "のーと",
+      "meaning": "notebook",
+      "jlpt": "N5",
+      "placeId": "school",
+      "objectId": "notebook"
+    },
+    {
+      "word": "鉛筆",
+      "reading": "えんぴつ",
+      "meaning": "pencil",
+      "jlpt": "N5",
+      "placeId": "school",
+      "objectId": "pencil"
+    },
+    {
+      "word": "消しゴム",
+      "reading": "けしゴム",
+      "meaning": "eraser",
+      "jlpt": "N5",
+      "placeId": "school",
+      "objectId": "eraser2"
+    },
+    {
+      "word": "定規",
+      "reading": "じょうぎ",
+      "meaning": "ruler",
+      "jlpt": "N4",
+      "placeId": "school",
+      "objectId": "ruler"
+    },
+    {
+      "word": "鞄",
+      "reading": "かばん",
+      "meaning": "bag",
+      "jlpt": "N5",
+      "placeId": "school",
+      "objectId": "bag"
+    },
+    {
+      "word": "鳥居",
+      "reading": "とりい",
+      "meaning": "torii gate",
+      "jlpt": "N4",
+      "placeId": "shrine",
+      "objectId": "torii"
+    },
+    {
+      "word": "参道",
+      "reading": "さんどう",
+      "meaning": "shrine approach path",
+      "jlpt": "N3",
+      "placeId": "shrine",
+      "objectId": "sando"
+    },
+    {
+      "word": "石灯籠",
+      "reading": "いしどうろう",
+      "meaning": "stone lantern",
+      "jlpt": "N2",
+      "placeId": "shrine",
+      "objectId": "ishidoro"
+    },
+    {
+      "word": "手水舎",
+      "reading": "てみずや",
+      "meaning": "water basin for purification",
+      "jlpt": "N2",
+      "placeId": "shrine",
+      "objectId": "temizuya"
+    },
+    {
+      "word": "本殿",
+      "reading": "ほんだん",
+      "meaning": "main shrine hall",
+      "jlpt": "N2",
+      "placeId": "shrine",
+      "objectId": "honden"
+    },
+    {
+      "word": "拝殿",
+      "reading": "はいでん",
+      "meaning": "worship hall",
+      "jlpt": "N2",
+      "placeId": "shrine",
+      "objectId": "haiden"
+    },
+    {
+      "word": "絵馬",
+      "reading": "えま",
+      "meaning": "votive tablet",
+      "jlpt": "N3",
+      "placeId": "shrine",
+      "objectId": "ema"
+    },
+    {
+      "word": "御守り",
+      "reading": "おまもり",
+      "meaning": "good-luck charm",
+      "jlpt": "N2",
+      "placeId": "shrine",
+      "objectId": "omamori"
+    },
+    {
+      "word": "おみくじ",
+      "reading": "おみくじ",
+      "meaning": "fortune slip",
+      "jlpt": "N3",
+      "placeId": "shrine",
+      "objectId": "omikuji"
+    },
+    {
+      "word": "賽銭箱",
+      "reading": "さいせんばこ",
+      "meaning": "offering box",
+      "jlpt": "N2",
+      "placeId": "shrine",
+      "objectId": "saisenbako"
+    },
+    {
+      "word": "鈴",
+      "reading": "すず",
+      "meaning": "bell",
+      "jlpt": "N4",
+      "placeId": "shrine",
+      "objectId": "suzu"
+    },
+    {
+      "word": "注連縄",
+      "reading": "しめなわ",
+      "meaning": "sacred rope",
+      "jlpt": "N1",
+      "placeId": "shrine",
+      "objectId": "shimenawa"
+    },
+    {
+      "word": "狛犬",
+      "reading": "こまいぬ",
+      "meaning": "guardian lion-dog",
+      "jlpt": "N1",
+      "placeId": "shrine",
+      "objectId": "komainu"
+    },
+    {
+      "word": "杉並木",
+      "reading": "すぎなみき",
+      "meaning": "cedar grove",
+      "jlpt": "N2",
+      "placeId": "shrine",
+      "objectId": "suginamiki"
+    },
+    {
+      "word": "柱",
+      "reading": "はしら",
+      "meaning": "pillar",
+      "jlpt": "N3",
+      "placeId": "station",
+      "objectId": "ticket-gate"
+    },
+    {
+      "word": "発車案内",
+      "reading": "はっしゃあんない",
+      "meaning": "departure board",
+      "jlpt": "N2",
+      "placeId": "station",
+      "objectId": "departure-board"
+    },
+    {
+      "word": "天井",
+      "reading": "てんじょう",
+      "meaning": "ceiling",
+      "jlpt": "N3",
+      "placeId": "station",
+      "objectId": "ticket-machine"
+    },
+    {
+      "word": "ホーム",
+      "reading": "ほーむ",
+      "meaning": "platform (train)",
+      "jlpt": "N5",
+      "placeId": "station",
+      "objectId": "platform"
+    },
+    {
+      "word": "電車",
+      "reading": "でんしゃ",
+      "meaning": "train",
+      "jlpt": "N5",
+      "placeId": "station",
+      "objectId": "train"
+    },
+    {
+      "word": "ベンチ",
+      "reading": "べんち",
+      "meaning": "bench",
+      "jlpt": "N5",
+      "placeId": "station",
+      "objectId": "bench"
+    },
+    {
+      "word": "自動販売機",
+      "reading": "じどうはんばいき",
+      "meaning": "vending machine",
+      "jlpt": "N3",
+      "placeId": "station",
+      "objectId": "vending"
+    },
+    {
+      "word": "ICカード",
+      "reading": "あいしーかーど",
+      "meaning": "IC card (Suica/Pasmo)",
+      "jlpt": "N4",
+      "placeId": "station",
+      "objectId": "suica"
+    },
+    {
+      "word": "ホーム",
+      "reading": "ほーむ",
+      "meaning": "platform",
+      "jlpt": "N5",
+      "placeId": "station",
+      "objectId": "platform2"
+    },
+    {
+      "word": "運賃",
+      "reading": "うんちん",
+      "meaning": "fare",
+      "jlpt": "N3",
+      "placeId": "station",
+      "objectId": "fare"
+    },
+    {
+      "word": "乗り換え",
+      "reading": "のりかえ",
+      "meaning": "transfer",
+      "jlpt": "N4",
+      "placeId": "station",
+      "objectId": "transfer"
+    },
+    {
+      "word": "出口",
+      "reading": "でぐち",
+      "meaning": "exit",
+      "jlpt": "N5",
+      "placeId": "station",
+      "objectId": "exit"
+    },
+    {
+      "word": "入口",
+      "reading": "いりぐち",
+      "meaning": "entrance",
+      "jlpt": "N5",
+      "placeId": "station",
+      "objectId": "entrance"
+    },
+    {
+      "word": "屋台",
+      "reading": "やたい",
+      "meaning": "food stall",
+      "jlpt": "N2",
+      "placeId": "street",
+      "objectId": "street-lamp"
+    },
+    {
+      "word": "自動販売機",
+      "reading": "じどうはんばいき",
+      "meaning": "vending machine",
+      "jlpt": "N3",
+      "placeId": "street",
+      "objectId": "vending-machine"
+    },
+    {
+      "word": "自転車",
+      "reading": "じてんしゃ",
+      "meaning": "bicycle",
+      "jlpt": "N5",
+      "placeId": "street",
+      "objectId": "bicycle"
+    },
+    {
+      "word": "信号機",
+      "reading": "しんごうき",
+      "meaning": "traffic light",
+      "jlpt": "N4",
+      "placeId": "street",
+      "objectId": "traffic-signal"
+    },
+    {
+      "word": "ゴミ箱",
+      "reading": "ごみばこ",
+      "meaning": "trash can / garbage bin",
+      "jlpt": "N5",
+      "placeId": "street",
+      "objectId": "trash-can"
+    },
+    {
+      "word": "コンビニ",
+      "reading": "こんびに",
+      "meaning": "convenience store",
+      "jlpt": "N5",
+      "placeId": "street",
+      "objectId": "convenience-store"
+    },
+    {
+      "word": "暖簾",
+      "reading": "のれん",
+      "meaning": "shop curtain (noren)",
+      "jlpt": "N3",
+      "placeId": "street",
+      "objectId": "ramen-noren"
+    },
+    {
+      "word": "ベンチ",
+      "reading": "べんち",
+      "meaning": "bench",
+      "jlpt": "N5",
+      "placeId": "street",
+      "objectId": "bench"
+    },
+    {
+      "word": "横断歩道",
+      "reading": "おうだんほどう",
+      "meaning": "crosswalk",
+      "jlpt": "N4",
+      "placeId": "street",
+      "objectId": "crosswalk"
+    },
+    {
+      "word": "看板",
+      "reading": "かんばん",
+      "meaning": "signboard",
+      "jlpt": "N3",
+      "placeId": "street",
+      "objectId": "sign"
+    },
+    {
+      "word": "歩道",
+      "reading": "ほどう",
+      "meaning": "sidewalk",
+      "jlpt": "N3",
+      "placeId": "street",
+      "objectId": "sidewalk"
+    },
+    {
+      "word": "交差点",
+      "reading": "こうさてん",
+      "meaning": "intersection",
+      "jlpt": "N4",
+      "placeId": "street",
+      "objectId": "intersection"
+    },
+    {
+      "word": "人混み",
+      "reading": "ひとごみ",
+      "meaning": "crowd",
+      "jlpt": "N3",
+      "placeId": "street",
+      "objectId": "crowd"
+    }
+  ]
+}

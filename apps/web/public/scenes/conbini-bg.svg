@@ -1,11 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a convenience store aisle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a convenience store interior with food shelves, a checkout counter, an ATM, and drink fridges">
   <style>.ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; } .thin { stroke: #2b2320; stroke-width: 1.3; }</style>
   <rect width="960" height="540" fill="#fff8ee"/>
   <rect y="0" width="960" height="72" fill="#d8d2c8"/>
   <g fill="#fff8ee" class="thin"><rect x="180" y="14" width="160" height="30"/><rect x="620" y="14" width="160" height="30"/></g>
+  <g class="thin" fill="#efc04a"><rect x="400" y="20" width="60" height="22" rx="3"/></g>
   <rect y="470" width="960" height="70" fill="#b9b2a6"/>
+
+  <!-- ceiling light strips and security camera -->
+  <g fill="#fff8ee" class="thin"><rect x="300" y="78" width="360" height="8"/><rect x="290" y="100" width="380" height="6"/></g>
+  <g class="thin" fill="#2b2320"><rect x="446" y="72" width="28" height="10"/></g>
+
+  <!-- back-wall shelves with product blocks -->
   <rect x="270" y="140" width="400" height="330" fill="#f0e6d6" class="ink"/>
   <g class="thin" fill="none"><path d="M270 210 H670 M270 285 H670 M270 360 H670"/></g>
+  <g class="thin">
+    <rect x="282" y="150" width="30" height="50" fill="#d1495b"/><rect x="318" y="158" width="26" height="42" fill="#efc04a"/><rect x="350" y="150" width="30" height="50" fill="#4f8a5b"/>
+    <rect x="390" y="156" width="28" height="44" fill="#4f46e5"/><rect x="424" y="150" width="34" height="50" fill="#6fa8c7"/><rect x="464" y="158" width="26" height="42" fill="#d1495b"/>
+    <rect x="496" y="150" width="30" height="50" fill="#efc04a"/><rect x="532" y="156" width="28" height="44" fill="#4f8a5b"/><rect x="566" y="150" width="34" height="50" fill="#4f46e5"/>
+    <rect x="282" y="225" width="36" height="50" fill="#fff8ee"/><rect x="324" y="225" width="30" height="50" fill="#d1495b"/><rect x="360" y="230" width="34" height="45" fill="#6fa8c7"/>
+    <rect x="600" y="225" width="30" height="50" fill="#efc04a"/><rect x="636" y="225" width="28" height="50" fill="#4f8a5b"/>
+    <rect x="282" y="300" width="40" height="45" fill="#4f46e5"/><rect x="328" y="300" width="28" height="45" fill="#fff8ee"/><rect x="362" y="300" width="36" height="45" fill="#d1495b"/>
+    <rect x="552" y="300" width="36" height="45" fill="#efc04a"/><rect x="594" y="300" width="30" height="45" fill="#6fa8c7"/>
+  </g>
+
+  <!-- entrance glass door and floor mat -->
+  <rect x="270" y="470" width="400" height="8" fill="#8f8a80" class="thin"/>
+  <rect x="380" y="478" width="180" height="20" fill="#d8d2c8" class="thin"/>
+
   <rect x="0" y="110" width="245" height="360" fill="#c08a5e" class="ink"/>
   <g class="thin" fill="none"><path d="M0 190 H245 M0 260 H245 M0 330 H245 M0 400 H245"/></g>
   <rect x="700" y="110" width="260" height="360" fill="#c08a5e" class="ink"/>
@@ -43,5 +64,24 @@
     <g class="thin" fill="#efc04a">
       <rect x="735" y="305" width="42" height="50" rx="4"/><rect x="790" y="305" width="42" height="50" rx="4"/><rect x="845" y="305" width="42" height="50" rx="4"/><rect x="900" y="305" width="26" height="50" rx="4"/>
     </g>
+  </g>
+
+  <!-- ATM corner (ATM) -->
+  <g id="atm" data-bbox="560,150,100,130">
+    <rect x="560" y="150" width="100" height="130" rx="6" fill="#cfe3ef" class="ink"/>
+    <rect x="574" y="166" width="72" height="44" fill="#6fa8c7" class="thin"/>
+    <rect x="574" y="222" width="72" height="12" fill="#3f4d4a" class="thin"/>
+    <rect x="590" y="244" width="40" height="22" fill="#efc04a" class="thin"/>
+  </g>
+
+  <!-- checkout counter with register and receipt roll (レジ, レシート) -->
+  <g id="register" data-bbox="330,385,120,55">
+    <rect x="330" y="385" width="120" height="55" rx="4" fill="#c08a5e" class="ink"/>
+    <rect x="344" y="392" width="60" height="22" fill="#3f4d4a" class="thin"/>
+    <rect x="410" y="402" width="28" height="18" fill="#fff8ee" class="thin"/>
+  </g>
+  <g id="receipt" data-bbox="470,395,40,30">
+    <rect x="470" y="395" width="40" height="30" rx="3" fill="#fff8ee" class="thin"/>
+    <path d="M478 405 H502 M478 414 H502" class="thin" fill="none"/>
   </g>
 </svg>

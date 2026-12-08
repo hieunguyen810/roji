@@ -6,7 +6,7 @@ export const metadata = {
 
 export default function ExplorePage() {
   return (
-    <main className="page-wide">
+    <main className="page-explore">
       <ExploreTabs />
     </main>
   );

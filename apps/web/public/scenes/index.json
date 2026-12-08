@@ -47,7 +47,7 @@
     "nameJa": "駅",
     "src": "/scenes/station.json",
     "background": "/scenes/station-bg.svg"
-  },
+},
   {
     "id": "park",
     "name": "Park",

@@ -109,6 +109,12 @@ apps/api/.venv/bin/python scripts/generate_scene_furigana.py
 python scripts/validate_scenes.py
 ```
 
+It also writes `map.json` (minimap nodes and connections plus contextual
+districts, parks, river, bridges, transit lines, 22 non-explorable landmarks and
+deterministically generated minor streets/building blocks — curated layout in
+`data/explore/scene-map.json`) and `vocab-index.json` (every object word, used by
+the /explore command palette).
+
 The generator also writes `index.json` (the registry used by the chooser, the
 "Nearby" chips, the geo cross-links and the API's place-name lookup). The
 validator checks ids, required fields, connection targets, SVG groups and

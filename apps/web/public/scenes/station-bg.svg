@@ -1,6 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a train platform">
-  <style>.ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; } .thin { stroke: #2b2320; stroke-width: 1.3; }</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a train platform with a ticket gate, a train, a departure board, a bench, a vending machine, and overhead wires">
+  <style>
+    .ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; }
+    .thin { stroke: #2b2320; stroke-width: 1.3; }
+  </style>
   <rect width="960" height="540" fill="#d8d2c8"/>
+
+  <!-- overhead wires and light fixtures -->
+  <g class="thin" fill="none"><path d="M0 60 H960 M0 80 H960"/></g>
+  <g fill="#fff8ee" class="thin"><rect x="180" y="62" width="60" height="8"/><rect x="520" y="62" width="60" height="8"/><rect x="820" y="62" width="60" height="8"/></g>
+
+  <!-- back wall with roof strip -->
+  <rect y="0" width="960" height="30" fill="#8f8a80" class="thin"/>
+
   <g id="ticket-machine" data-bbox="280,0,400,100">
     <rect x="280" y="0" width="400" height="100" fill="#8f8a80"/>
     <g fill="#fff8ee" class="thin"><rect x="310" y="25" width="150" height="26"/><rect x="500" y="25" width="150" height="26"/></g>
@@ -26,9 +37,48 @@
     <rect x="790" y="230" width="80" height="70" fill="#fff8ee" class="thin"/>
   </g>
 
+  <!-- station signs as colour blocks (no text) -->
+  <g class="thin">
+    <rect x="20" y="20" width="110" height="22" fill="#efc04a"/>
+    <rect x="400" y="130" width="60" height="14" fill="#4f46e5"/>
+  </g>
+
   <g id="platform" data-bbox="0,450,960,90">
     <rect x="0" y="450" width="960" height="90" fill="#b9b2a6" class="thin"/>
     <rect x="0" y="455" width="960" height="12" fill="#efc04a" class="thin"/>
     <path d="M40 470 V540 M200 470 V540 M360 470 V540 M520 470 V540 M680 470 V540 M840 470 V540" class="thin" fill="none" opacity="0.5"/>
+  </g>
+
+  <!-- platform bench (ベンチ) -->
+  <g id="bench" data-bbox="60,380,120,70">
+    <rect x="60" y="410" width="120" height="14" rx="3" fill="#c08a5e" class="ink"/>
+    <path d="M70 424 V450 M170 424 V450" class="thin" fill="none"/>
+    <rect x="76" y="394" width="88" height="14" rx="3" fill="#c08a5e" class="thin"/>
+  </g>
+
+  <!-- vending machine (自動販売機) -->
+  <g id="vending" data-bbox="560,392,66,58">
+    <rect x="560" y="392" width="66" height="58" rx="4" fill="#4f46e5" class="ink"/>
+    <g class="thin" fill="#cfe3ef"><rect x="570" y="402" width="20" height="18"/><rect x="598" y="402" width="20" height="18"/><rect x="570" y="426" width="20" height="18"/><rect x="598" y="426" width="20" height="18"/></g>
+  </g>
+
+  <!-- IC card reader (ICカード) on the gate -->
+  <g id="suica" data-bbox="800,350,60,46">
+    <rect x="800" y="350" width="60" height="46" rx="4" fill="#3f4d4a" class="ink"/>
+    <circle cx="830" cy="373" r="10" fill="#efc04a" class="thin"/>
+  </g>
+
+  <!-- fare board (運賃) on the gate pillar -->
+  <g id="fare" data-bbox="300,130,140,30">
+    <rect x="300" y="130" width="140" height="30" rx="3" fill="#fff8ee" class="ink"/>
+    <g fill="#d1495b" class="thin"><rect x="314" y="140" width="28" height="10"/><rect x="350" y="140" width="28" height="10"/><rect x="386" y="140" width="28" height="10"/></g>
+  </g>
+
+  <!-- commuter figures (decorative) -->
+  <g class="thin">
+    <circle cx="260" cy="430" r="10" fill="#efc04a"/>
+    <path d="M248 442 H272 L276 470 H244 Z" fill="#4f46e5"/>
+    <circle cx="700" cy="430" r="10" fill="#d1495b"/>
+    <path d="M688 442 H712 L716 470 H684 Z" fill="#6fa8c7"/>
   </g>
 </svg>

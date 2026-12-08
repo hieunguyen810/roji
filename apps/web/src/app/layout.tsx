@@ -39,7 +39,7 @@ export default function RootLayout({
         suppressHydrationWarning
       >
         <header className="sticky top-0 z-40 border-b border-[rgb(var(--color-border))] bg-[rgb(var(--color-bg)/0.85)] backdrop-blur">
-          <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+          <div className="mx-auto flex max-w-[1600px] items-center justify-between px-4 py-3 sm:px-6 lg:px-8 2xl:px-10">
             <Link href="/" className="flex items-center gap-2 font-bold">
               <span className="text-xl">路</span>
               <span className="text-[rgb(var(--color-brand))]">Roji</span>

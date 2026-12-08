@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { pick, type Lang } from "@/lib/geo";
+import { speakJapanese } from "@/lib/speech";
 
 const API = process.env.NEXT_PUBLIC_API_BASE_URL || "http://localhost:8000";
 
@@ -67,15 +68,6 @@ const STRINGS = {
 
 function s(key: keyof typeof STRINGS, lang: Lang): string {
   return STRINGS[key][lang];
-}
-
-function speak(text: string) {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = "ja-JP";
-  u.rate = 0.9;
-  window.speechSynthesis.cancel();
-  window.speechSynthesis.speak(u);
 }
 
 const LANGS: Lang[] = ["ja", "en", "vi"];
@@ -289,7 +281,7 @@ export default function HistoryTimeline({ onSelectTopic }: Props) {
                       </div>
                       <button
                         type="button"
-                        onClick={() => topic.japanese && speak(topic.japanese)}
+                        onClick={() => topic.japanese && speakJapanese(topic.japanese)}
                         className="shrink-0 rounded-full p-1.5 text-[rgb(var(--color-fg-muted))] hover:text-[rgb(var(--color-brand))]"
                         aria-label={s("play", lang)}
                       >

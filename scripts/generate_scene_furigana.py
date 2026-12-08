@@ -15,6 +15,7 @@ The frontend only needs to fetch the JSON files; it never calls MeCab at runtime
 from __future__ import annotations
 
 import json
+import random
 import re
 from pathlib import Path
 
@@ -25,6 +26,8 @@ SCENES = ROOT / "apps/web/public/scenes"
 DATA = ROOT / "data"
 RAW_WORDS = DATA / "raw/japanese-language-data/core/words.json"
 GLOSS_DATA = DATA / "explore/scene-glosses.json"
+MAP_DATA = DATA / "explore/scene-map.json"
+NON_SCENE_FILES = {"dictionary.json", "index.json", "map.json", "vocab-index.json"}
 
 KANJI = re.compile(r"[\u4e00-\u9fff]")
 MAX_MERGE = 6  # longest dictionary word (in tokens) we will merge across
@@ -158,7 +161,7 @@ def build_dictionary() -> dict[str, dict[str, str]]:
 
     # Scene vocabulary is the most relevant source for these pages -> override.
     for path in sorted(SCENES.glob("*.json")):
-        if path.name in ("dictionary.json", "index.json"):
+        if path.name in NON_SCENE_FILES:
             continue
         scene = load_json(path)
         for obj in scene.get("objects", []):
@@ -229,6 +232,141 @@ def segment_text(text: str, dictionary: dict, tagger) -> list[dict[str, str]]:
     return segments
 
 
+def generate_map_detail(parks: list[dict]) -> tuple[list[list[list[float]]], list[dict]]:
+    """Deterministic minor streets and building blocks for a paper-map look."""
+    rng = random.Random(42)
+    minor_roads: list[list[list[float]]] = []
+    for base in range(5, 96, 7):
+        jitter = [rng.uniform(-0.8, 0.8) for _ in range(3)]
+        minor_roads.append([
+            [base + jitter[0], 3],
+            [base + jitter[1], 50],
+            [base + jitter[2], 97],
+        ])
+        jitter = [rng.uniform(-0.8, 0.8) for _ in range(3)]
+        minor_roads.append([
+            [3, base + jitter[0]],
+            [50, base + jitter[1]],
+            [97, base + jitter[2]],
+        ])
+
+    def in_park(x: float, y: float) -> bool:
+        return any(
+            p["x"] - 1 <= x <= p["x"] + p["w"] + 1
+            and p["y"] - 1 <= y <= p["y"] + p["h"] + 1
+            for p in parks
+        )
+
+    blocks: list[dict] = []
+    for x in range(4, 95, 7):
+        for y in range(4, 95, 7):
+            if x > 76 or in_park(x + 3, y + 3):
+                continue
+            for _ in range(rng.choice((1, 2))):
+                w = rng.uniform(1.6, 3.4)
+                h = rng.uniform(1.6, 3.4)
+                bx = x + rng.uniform(1.2, 3.6) - w / 2
+                by = y + rng.uniform(1.2, 3.6) - h / 2
+                if in_park(bx + w / 2, by + h / 2):
+                    continue
+                blocks.append({
+                    "x": round(bx, 1),
+                    "y": round(by, 1),
+                    "w": round(w, 1),
+                    "h": round(h, 1),
+                })
+    return minor_roads, blocks
+
+
+def write_map_data(manifest: list[dict], scene_paths: list[Path]) -> None:
+    """Write the small browser-side datasets for the minimap and command palette."""
+    source = load_json(MAP_DATA)
+    positions = source.get("positions", {})
+    minor_roads, blocks = generate_map_detail(source.get("parks", []))
+    missing = [m["id"] for m in manifest if m["id"] not in positions]
+    if missing:
+        raise SystemExit(f"scene-map.json has no position for: {', '.join(missing)}")
+
+    scene_data = [load_json(path) for path in scene_paths]
+    # Only objects placed on the scene can actually be discovered by tapping.
+    object_counts = {
+        s["id"]: sum(
+            1
+            for obj in s.get("objects", [])
+            if obj.get("bbox") and not all(v == 0 for v in obj["bbox"][:4])
+        )
+        for s in scene_data
+    }
+    nodes = [
+        {
+            "id": m["id"],
+            "name": m.get("name", ""),
+            "nameJa": m.get("nameJa", ""),
+            "x": positions[m["id"]]["x"],
+            "y": positions[m["id"]]["y"],
+            "objectCount": object_counts.get(m["id"], 0),
+        }
+        for m in manifest
+    ]
+
+    edge_pairs: set[tuple[str, str]] = set()
+    vocab: list[dict] = []
+    for scene in scene_data:
+        for conn in scene.get("connections", []):
+            target = conn.get("to")
+            if target:
+                edge_pairs.add(tuple(sorted((scene["id"], target))))
+        for obj in scene.get("objects", []):
+            v = obj.get("vocab") or {}
+            if not v.get("word"):
+                continue
+            vocab.append({
+                "word": v["word"],
+                "reading": v.get("reading", ""),
+                "meaning": v.get("meaning", ""),
+                "jlpt": v.get("jlpt", ""),
+                "placeId": scene["id"],
+                "objectId": obj.get("id", ""),
+            })
+    edges = [{"from": a, "to": b} for a, b in sorted(edge_pairs)]
+
+    for name, payload in (
+        ("map.json", {
+            "metadata": {
+                "name": "Roji Places minimap",
+                "nodeCount": len(nodes),
+                "edgeCount": len(edges),
+                "landmarkCount": len(source.get("landmarks", [])),
+                "blockCount": len(blocks),
+            },
+            "nodes": nodes,
+            "edges": edges,
+            "districts": source.get("districts", []),
+            "parks": source.get("parks", []),
+            "bridges": source.get("bridges", []),
+            "transit": source.get("transit", []),
+            "landmarks": source.get("landmarks", []),
+            "river": source.get("river", []),
+            "rail": source.get("rail", []),
+            "roads": source.get("roads", []),
+            "minorRoads": minor_roads,
+            "blocks": blocks,
+        }),
+        ("vocab-index.json", {
+            "metadata": {"name": "Roji Places vocabulary index", "count": len(vocab)},
+            "items": vocab,
+        }),
+    ):
+        (SCENES / name).write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+    print(
+        f"map.json: {len(nodes)} places, {len(edges)} connections, "
+        f"{len(source.get('landmarks', []))} landmarks, {len(blocks)} blocks"
+    )
+    print(f"vocab-index.json: {len(vocab)} words")
+
+
 def main() -> None:
     dictionary = build_dictionary()
     tagger = fugashi.Tagger()
@@ -239,7 +377,7 @@ def main() -> None:
     all_texts = []
     scene_vocab = set()
     for path in sorted(SCENES.glob("*.json")):
-        if path.name in ("dictionary.json", "index.json"):
+        if path.name in NON_SCENE_FILES:
             continue
         scene = load_json(path)
         story = scene.get("story") or []
@@ -272,7 +410,7 @@ def main() -> None:
 
     scene_paths = [
         p for p in sorted(SCENES.glob("*.json"))
-        if p.name not in ("dictionary.json", "index.json")
+        if p.name not in NON_SCENE_FILES
     ]
     segments_by_scene: dict[Path, dict] = {}
     for path in scene_paths:
@@ -359,6 +497,7 @@ def main() -> None:
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     print(f"index.json: {len(manifest)} places")
+    write_map_data(manifest, scene_paths)
 
     print(f"dictionary.json: {len(dictionary)} entries")
 

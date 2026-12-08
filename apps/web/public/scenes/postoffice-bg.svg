@@ -32,4 +32,40 @@
       <rect x="520" y="345" width="60" height="40"/><rect x="590" y="345" width="60" height="40"/><rect x="660" y="345" width="60" height="40"/><rect x="730" y="345" width="60" height="40"/><rect x="800" y="345" width="60" height="40"/><rect x="870" y="345" width="60" height="40"/>
     </g>
   </g>
+  <!-- postcard display (はがき) -->
+  <g id="hagaki" data-bbox="430,80,110,60">
+    <rect x="430" y="80" width="110" height="60" rx="3" fill="#fff8ee" class="ink"/>
+    <g class="thin"><rect x="442" y="92" width="34" height="36" fill="#4f8a5b"/><rect x="484" y="92" width="34" height="36" fill="#d1495b"/></g>
+  </g>
+
+  <!-- wall clock (時計) -->
+  <g id="tokei" data-bbox="600,70,60,50">
+    <rect x="600" y="70" width="60" height="50" rx="4" fill="#fff8ee" class="ink"/>
+    <circle cx="630" cy="95" r="16" fill="none" class="thin"/>
+    <path d="M630 95 V84 M630 95 L638 99" class="thin" fill="none"/>
+  </g>
+
+  <!-- parcel (荷物) -->
+  <g id="nimotsu" data-bbox="480,480,80,50">
+    <rect x="480" y="480" width="80" height="50" rx="2" fill="#c08a5e" class="ink"/>
+    <path d="M520 480 V530 M480 505 H560" class="thin" fill="none"/>
+  </g>
+
+  <!-- postal-code keypad (郵便番号) -->
+  <g id="yuubinbangou" data-bbox="416,280,40,56">
+    <rect x="416" y="280" width="40" height="56" rx="4" fill="#3f4d4a" class="ink"/>
+    <g fill="#cfe3ef" class="thin"><rect x="422" y="288" width="10" height="8"/><rect x="436" y="288" width="10" height="8"/><rect x="422" y="302" width="10" height="8"/><rect x="436" y="302" width="10" height="8"/><rect x="422" y="316" width="10" height="8"/><rect x="436" y="316" width="10" height="8"/></g>
+  </g>
+
+  <!-- postal clerk (局員) -->
+  <g id="kyokuin" data-bbox="290,300,50,70">
+    <path d="M296 370 V335 Q315 315 334 335 V370 Z" fill="#4f46e5" class="ink"/>
+    <circle cx="315" cy="322" r="12" fill="#efc04a" class="ink"/>
+  </g>
+
+  <!-- scale (はかり) on the counter -->
+  <g id="hakari" data-bbox="262,268,64,30">
+    <rect x="262" y="268" width="64" height="30" rx="4" fill="#8f8a80" class="ink"/>
+    <rect x="276" y="276" width="36" height="12" fill="#cfe3ef" class="thin"/>
+  </g>
 </svg>
