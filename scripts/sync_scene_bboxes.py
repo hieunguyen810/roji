@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SCENES = ROOT / "apps" / "web" / "public" / "scenes"
-SKIP = {"dictionary.json", "index.json"}
+SKIP = {"dictionary.json", "index.json", "map.json", "vocab-index.json"}
 
 
 def _local(tag: str) -> str:

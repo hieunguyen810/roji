@@ -68,6 +68,47 @@ def _svg_groups(path: Path) -> dict[str, list[int]] | None:
     return groups
 
 
+FORBIDDEN_SVG_TAGS = {
+    "text", "tspan", "image", "foreignObject", "script",
+    "linearGradient", "radialGradient", "filter", "feGaussianBlur",
+    "pattern", "mask", "clipPath", "animate", "animateTransform", "set",
+}
+
+
+def _local_tag(tag: str) -> str:
+    return tag.rsplit("}", 1)[-1]
+
+
+def _svg_art_errors(path: Path, sid: str) -> list[str]:
+    """Flag artwork that breaks the flat-vector style in docs/scene-art-style.md."""
+    errors: list[str] = []
+    root = ET.parse(path).getroot()
+    if _local_tag(root.tag) != "svg":
+        return [f"{sid}: {path.name} root element is not <svg>"]
+    if root.get("viewBox") != "0 0 960 540":
+        errors.append(f"{sid}: {path.name} viewBox is not 0 0 960 540")
+    if root.get("width") != "960" or root.get("height") != "540":
+        errors.append(f"{sid}: {path.name} width/height is not 960/540")
+
+    for element in root.iter():
+        tag = _local_tag(element.tag)
+        if tag in FORBIDDEN_SVG_TAGS:
+            errors.append(f"{sid}: {path.name} uses forbidden <{tag}>")
+        for key, value in element.attrib.items():
+            if _local_tag(key) == "href" and value and not value.startswith("#"):
+                errors.append(f"{sid}: {path.name} has external reference {value!r}")
+            if "url(" in value:
+                errors.append(f"{sid}: {path.name} uses url() in {key}={value!r}")
+        if tag != "g" and (element.get("id") or element.get("data-bbox")):
+            errors.append(f"{sid}: {path.name} has id/data-bbox on non-group <{tag}>")
+
+    for element in root.iter():
+        if _local_tag(element.tag) == "g":
+            if bool(element.get("id")) != bool(element.get("data-bbox")):
+                errors.append(f"{sid}: {path.name} group needs both id and data-bbox")
+    return errors
+
+
 def validate() -> tuple[list[str], list[str]]:
     errors: list[str] = []
     warnings: list[str] = []
@@ -148,6 +189,7 @@ def validate() -> tuple[list[str], list[str]]:
                 if groups is None:
                     errors.append(f"{sid}: cannot parse {svg_path.name}")
                 else:
+                    errors.extend(_svg_art_errors(svg_path, sid))
                     for oid in groups:
                         if oid not in object_ids:
                             errors.append(f"{sid}: SVG group {oid!r} has no matching object")

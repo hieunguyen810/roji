@@ -7,14 +7,9 @@ import { useDiscoveredWords } from "@/lib/useDiscoveredWords";
 import CommandPalette, { type PaletteWord } from "./CommandPalette";
 import RubyText from "./RubyText";
 import SceneMinimap, {
-  type MapDistrict,
   type MapEdge,
   type MapLandmark,
   type MapNode,
-  type MapPark,
-  type MapPoint,
-  type MapRect,
-  type MapTransit,
 } from "./SceneMinimap";
 import type { Errand, LookupDictionary, Scene, SceneMeta } from "@roji/shared-types";
 
@@ -54,16 +49,7 @@ export default function ExploreView() {
   const { discovered, markDiscovered, countFor } = useDiscoveredWords();
   const [mapNodes, setMapNodes] = useState<MapNode[]>([]);
   const [mapEdges, setMapEdges] = useState<MapEdge[]>([]);
-  const [mapDistricts, setMapDistricts] = useState<MapDistrict[]>([]);
-  const [mapParks, setMapParks] = useState<MapPark[]>([]);
-  const [mapBlocks, setMapBlocks] = useState<MapRect[]>([]);
   const [mapLandmarks, setMapLandmarks] = useState<MapLandmark[]>([]);
-  const [mapMinorRoads, setMapMinorRoads] = useState<MapPoint[][]>([]);
-  const [mapBridges, setMapBridges] = useState<MapPoint[]>([]);
-  const [mapTransit, setMapTransit] = useState<MapTransit[]>([]);
-  const [mapRoads, setMapRoads] = useState<MapPoint[][]>([]);
-  const [mapRiver, setMapRiver] = useState<MapPoint[]>([]);
-  const [mapRail, setMapRail] = useState<MapPoint[]>([]);
   const [vocabIndex, setVocabIndex] = useState<PaletteWord[]>([]);
   const [paletteOpen, setPaletteOpen] = useState(false);
   const closePalette = useCallback(() => setPaletteOpen(false), []);
@@ -177,16 +163,7 @@ export default function ExploreView() {
         if (cancelled) return;
         setMapNodes(map.nodes ?? []);
         setMapEdges(map.edges ?? []);
-        setMapDistricts(map.districts ?? []);
-        setMapParks(map.parks ?? []);
-        setMapBlocks(map.blocks ?? []);
         setMapLandmarks(map.landmarks ?? []);
-        setMapMinorRoads(map.minorRoads ?? []);
-        setMapBridges(map.bridges ?? []);
-        setMapTransit(map.transit ?? []);
-        setMapRoads(map.roads ?? []);
-        setMapRiver(map.river ?? []);
-        setMapRail(map.rail ?? []);
         setVocabIndex(vocab.items ?? []);
       })
       .catch(() => {
@@ -429,16 +406,7 @@ export default function ExploreView() {
                   <SceneMinimap
                     nodes={mapNodes}
                     edges={mapEdges}
-                    districts={mapDistricts}
-                    parks={mapParks}
-                    blocks={mapBlocks}
                     landmarks={mapLandmarks}
-                    minorRoads={mapMinorRoads}
-                    bridges={mapBridges}
-                    transit={mapTransit}
-                    roads={mapRoads}
-                    river={mapRiver}
-                    rail={mapRail}
                     discovered={discovered}
                     currentId={sceneId}
                     onTravel={goTo}

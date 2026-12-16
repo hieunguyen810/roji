@@ -42,10 +42,10 @@
       "id": "rotenburo",
       "label": "露天風呂",
       "bbox": [
+        278,
         300,
-        280,
-        420,
-        240
+        444,
+        212
       ],
       "vocab": {
         "word": "露天風呂",
@@ -92,10 +92,10 @@
       "id": "yubune",
       "label": "湯船",
       "bbox": [
-        330,
-        340,
-        280,
-        160
+        376,
+        348,
+        276,
+        136
       ],
       "vocab": {
         "word": "湯船",
@@ -130,10 +130,10 @@
       "id": "yuge",
       "label": "湯気",
       "bbox": [
-        350,
-        190,
-        250,
-        90
+        398,
+        268,
+        244,
+        76
       ],
       "vocab": {
         "word": "湯気",
@@ -168,10 +168,10 @@
       "id": "datsuijo",
       "label": "脱衣所",
       "bbox": [
-        490,
-        120,
-        240,
-        180
+        546,
+        56,
+        256,
+        196
       ],
       "vocab": {
         "word": "脱衣所",
@@ -240,34 +240,42 @@
     },
     {
       "id": "taoru",
-      "label": "生け垣",
+      "label": "タオル",
       "bbox": [
-        55,
-        230,
-        190,
-        160
+        248,
+        192,
+        64,
+        100
       ],
       "vocab": {
-        "word": "生け垣",
-        "reading": "いけがき",
-        "meaning": "hedge",
-        "jlpt": "N2",
-        "example": "生け垣が続く。",
+        "word": "タオル",
+        "reading": "タオル",
+        "meaning": "towel",
+        "jlpt": "N3",
+        "example": "タオルで体を拭く。",
         "notes": "Do not let your towel touch the bath water.",
         "exampleFurigana": [
           {
-            "ruby": "生け垣",
-            "key": "生け垣",
-            "rt": "いけがき"
+            "ruby": "タオル",
+            "key": "タオル"
           },
           {
-            "ruby": "が",
-            "key": "が"
+            "ruby": "で",
+            "key": "で"
           },
           {
-            "ruby": "続く",
-            "key": "続く",
-            "rt": "つづく"
+            "ruby": "体",
+            "key": "体",
+            "rt": "からだ"
+          },
+          {
+            "ruby": "を",
+            "key": "を"
+          },
+          {
+            "ruby": "拭く",
+            "key": "拭く",
+            "rt": "ふく"
           },
           {
             "ruby": "。",
@@ -281,10 +289,10 @@
       "id": "iwa",
       "label": "岩",
       "bbox": [
-        500,
-        250,
-        160,
-        130
+        296,
+        336,
+        84,
+        86
       ],
       "vocab": {
         "word": "岩",
@@ -340,33 +348,51 @@
     },
     {
       "id": "take",
-      "label": "窓",
+      "label": "竹",
       "bbox": [
-        760,
-        60,
-        180,
-        380
+        802,
+        68,
+        150,
+        352
       ],
       "vocab": {
-        "word": "窓",
-        "reading": "まど",
-        "meaning": "window",
-        "jlpt": "N5",
-        "example": "窓を開ける。",
+        "word": "竹",
+        "reading": "たけ",
+        "meaning": "bamboo",
+        "jlpt": "N2",
+        "example": "竹の葉が風に揺れる。",
         "exampleFurigana": [
           {
-            "ruby": "窓",
-            "key": "窓",
-            "rt": "まど"
+            "ruby": "竹",
+            "key": "竹",
+            "rt": "たけ"
           },
           {
-            "ruby": "を",
-            "key": "を"
+            "ruby": "の",
+            "key": "の"
           },
           {
-            "ruby": "開ける",
-            "key": "開ける",
-            "rt": "あける"
+            "ruby": "葉",
+            "key": "葉",
+            "rt": "は"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "風",
+            "key": "風",
+            "rt": "かぜ"
+          },
+          {
+            "ruby": "に",
+            "key": "に"
+          },
+          {
+            "ruby": "揺れる",
+            "key": "揺れる",
+            "rt": "ゆれる"
           },
           {
             "ruby": "。",
@@ -378,34 +404,33 @@
     },
     {
       "id": "andon",
-      "label": "手すり",
+      "label": "行灯",
       "bbox": [
-        45,
-        125,
-        160,
-        90
+        56,
+        130,
+        110,
+        150
       ],
       "vocab": {
-        "word": "手すり",
-        "reading": "てすり",
-        "meaning": "handrail",
-        "jlpt": "N3",
-        "example": "手すりにつかまる。",
+        "word": "行灯",
+        "reading": "あんどん",
+        "meaning": "paper lantern",
+        "jlpt": "N2",
+        "example": "行灯を灯す。",
         "exampleFurigana": [
           {
-            "ruby": "手すり",
-            "key": "手すり",
-            "base": "手摺",
-            "rt": "てすり"
+            "ruby": "行灯",
+            "key": "行灯",
+            "rt": "あんどん"
           },
           {
-            "ruby": "に",
-            "key": "に"
+            "ruby": "を",
+            "key": "を"
           },
           {
-            "ruby": "つかまる",
-            "key": "つかまる",
-            "base": "捕まる"
+            "ruby": "灯す",
+            "key": "灯す",
+            "rt": "ともす"
           },
           {
             "ruby": "。",
@@ -417,33 +442,33 @@
     },
     {
       "id": "kirouka",
-      "label": "木の縁",
+      "label": "木の廊下",
       "bbox": [
         0,
-        420,
-        300,
-        120
+        394,
+        236,
+        146
       ],
       "vocab": {
-        "word": "木の縁",
-        "reading": "きのふち",
-        "meaning": "wooden edge",
+        "word": "木の廊下",
+        "reading": "きのろうか",
+        "meaning": "wooden corridor",
         "jlpt": "N3",
-        "example": "木の縁に座る。",
+        "example": "木の廊下を歩く。",
         "exampleFurigana": [
           {
-            "ruby": "木の縁",
-            "key": "木の縁",
-            "rt": "きのえん"
+            "ruby": "木の廊下",
+            "key": "木の廊下",
+            "rt": "きのろうか"
           },
           {
-            "ruby": "に",
-            "key": "に"
+            "ruby": "を",
+            "key": "を"
           },
           {
-            "ruby": "座る",
-            "key": "座る",
-            "rt": "すわる"
+            "ruby": "歩く",
+            "key": "歩く",
+            "rt": "あるく"
           },
           {
             "ruby": "。",
@@ -455,33 +480,42 @@
     },
     {
       "id": "kawa",
-      "label": "砂利",
+      "label": "川",
       "bbox": [
-        660,
-        400,
-        300,
-        140
+        720,
+        388,
+        240,
+        152
       ],
       "vocab": {
-        "word": "砂利",
-        "reading": "じゃり",
-        "meaning": "gravel",
-        "jlpt": "N2",
-        "example": "砂利を敷く。",
+        "word": "川",
+        "reading": "かわ",
+        "meaning": "river / stream",
+        "jlpt": "N5",
+        "example": "川の音が聞こえる。",
         "exampleFurigana": [
           {
-            "ruby": "砂利",
-            "key": "砂利",
-            "rt": "じゃり"
+            "ruby": "川",
+            "key": "川",
+            "rt": "かわ"
           },
           {
-            "ruby": "を",
-            "key": "を"
+            "ruby": "の",
+            "key": "の"
           },
           {
-            "ruby": "敷く",
-            "key": "敷く",
-            "rt": "しく"
+            "ruby": "音",
+            "key": "音",
+            "rt": "おと"
+          },
+          {
+            "ruby": "が",
+            "key": "が"
+          },
+          {
+            "ruby": "聞こえる",
+            "key": "聞こえる",
+            "rt": "きこえる"
           },
           {
             "ruby": "。",
@@ -495,10 +529,10 @@
       "id": "sekken",
       "label": "石けん",
       "bbox": [
-        130,
-        470,
-        60,
-        36
+        140,
+        438,
+        76,
+        50
       ],
       "vocab": {
         "word": "石けん",
@@ -543,10 +577,10 @@
       "id": "ondo",
       "label": "温度",
       "bbox": [
-        300,
-        200,
-        40,
-        70
+        332,
+        246,
+        44,
+        80
       ],
       "vocab": {
         "word": "温度",
@@ -612,10 +646,10 @@
       "id": "yukata",
       "label": "浴衣",
       "bbox": [
-        440,
-        300,
-        50,
-        70
+        460,
+        156,
+        66,
+        108
       ],
       "vocab": {
         "word": "浴衣",
@@ -650,10 +684,10 @@
       "id": "nyuuyokuchuui",
       "label": "入浴の注意",
       "bbox": [
-        60,
-        62,
-        140,
-        50
+        168,
+        68,
+        144,
+        64
       ],
       "vocab": {
         "word": "入浴の注意",
@@ -868,18 +902,9 @@
         "key": "。"
       },
       {
-        "ruby": "木",
-        "key": "木",
-        "rt": "き"
-      },
-      {
-        "ruby": "の",
-        "key": "の"
-      },
-      {
-        "ruby": "廊下",
-        "key": "廊下",
-        "rt": "ろうか"
+        "ruby": "木の廊下",
+        "key": "木の廊下",
+        "rt": "きのろうか"
       },
       {
         "ruby": "を",

@@ -19,10 +19,6 @@ export type MapNode = {
   objectCount: number;
 };
 export type MapEdge = { from: string; to: string };
-export type MapDistrict = { nameJa: string; name: string; x: number; y: number; w: number; h: number };
-export type MapRect = { x: number; y: number; w: number; h: number };
-export type MapPark = MapRect & { nameJa: string; landmark?: string };
-export type MapTransit = { name: string; color: string; points: MapPoint[] };
 export type MapLandmark = {
   id: string;
   nameJa: string;
@@ -32,21 +28,10 @@ export type MapLandmark = {
   kind: "station" | "park" | "shrine" | "landmark";
   note?: string;
 };
-export type MapPoint = [number, number];
-
 type Props = {
   nodes: MapNode[];
   edges: MapEdge[];
-  districts?: MapDistrict[];
-  parks?: MapPark[];
-  blocks?: MapRect[];
   landmarks?: MapLandmark[];
-  roads?: MapPoint[][];
-  minorRoads?: MapPoint[][];
-  bridges?: MapPoint[];
-  transit?: MapTransit[];
-  river?: MapPoint[];
-  rail?: MapPoint[];
   discovered?: Record<string, string[]>;
   currentId: string;
   onTravel: (id: string) => void;
@@ -55,7 +40,9 @@ type Props = {
 
 const MAX_WIDTH = 520;
 const INFO_WIDTH = 240;
-const points = (coords: MapPoint[]) => coords.map(([x, y]) => `${x},${y}`).join(" ");
+/** Placement of the real-OSM basemap inside the -5..105 SVG viewBox.
+ *  Keep in sync with scripts/tokyo_geo.py (MAP_W / MAP_H / MAP_Y). */
+const BASEMAP = { x: 0, y: 8.9713, width: 100, height: 82.0574 };
 const KEY_LANDMARKS = new Set([
   "shinjuku-station",
   "tokyo-station",
@@ -87,18 +74,15 @@ const LABEL = {
   eps: 0.2, // max tolerated overlap between two label boxes
   min: -4.5, // viewBox is "-5 -5 110 110"; keep labels inside it
   max: 104.5,
-  nodeSize: 3.1,
-  nodeDy: 6.6,
-  nodeR: 3.2,
-  lmSize: 2.5,
-  lmDy: 5.4,
-  lmR: 1.85,
-  parkSize: 2.1,
-  parkDy: 1,
-  wardSize: 2.8,
+  nodeSize: 2.2,
+  nodeDy: 4.2,
+  nodeR: 2.0,
+  lmSize: 1.8,
+  lmDy: 3.4,
+  lmR: 1.1,
 } as const;
-/** White halo so labels stay readable over roads, blocks and pins. */
-const HALO = { stroke: "#fffdf8", strokeWidth: 0.55, paintOrder: "stroke" } as const;
+/** White halo so labels stay readable over roads, parks and pins. */
+const HALO = { stroke: "#fffdf8", strokeWidth: 0.35, paintOrder: "stroke" } as const;
 
 type LabelAnchor = "start" | "middle" | "end";
 type LabelBox = readonly [number, number, number, number]; // x0, x1, y0, y1 (glyph bounds)
@@ -155,16 +139,7 @@ function circleRectArea(cx: number, cy: number, r: number, box: LabelBox): numbe
 export default function SceneMinimap({
   nodes,
   edges,
-  districts = [],
-  parks = [],
-  blocks = [],
   landmarks = [],
-  roads = [],
-  minorRoads = [],
-  bridges = [],
-  transit = [],
-  river = [],
-  rail = [],
   discovered = {},
   currentId,
   onTravel,
@@ -425,9 +400,8 @@ export default function SceneMinimap({
       });
     const neighbourSet = new Set(neighbourNodes.map((n) => n.id));
     const otherNodes = nodes.filter((n) => n.id !== currentId && !neighbourSet.has(n.id));
-    const parkLandmarks = new Set(parks.map((p) => p.landmark).filter(Boolean));
-    const keyLandmarks = landmarks.filter((l) => KEY_LANDMARKS.has(l.id) || parkLandmarks.has(l.id));
-    const otherLandmarks = landmarks.filter((l) => !KEY_LANDMARKS.has(l.id) && !parkLandmarks.has(l.id));
+    const keyLandmarks = landmarks.filter((l) => KEY_LANDMARKS.has(l.id));
+    const otherLandmarks = landmarks.filter((l) => !KEY_LANDMARKS.has(l.id));
     const detailed = zoom >= LABEL_ZOOM;
 
     const nodeCand = (n: MapNode): LabelCand => ({
@@ -450,33 +424,6 @@ export default function SceneMinimap({
       anchor: "middle",
       r: LABEL.lmR,
     });
-    const parkCand = (p: MapPark): LabelCand => ({
-      key: `park:${p.nameJa}`,
-      x: p.x + p.w / 2,
-      y: p.y + p.h / 2,
-      text: p.nameJa,
-      size: LABEL.parkSize,
-      dy: LABEL.parkDy,
-      anchor: "middle",
-      r: 0,
-    });
-    const wardCand = (d: MapDistrict): LabelCand => ({
-      key: `ward:${d.nameJa}`,
-      x: d.x,
-      y: d.y,
-      text: d.nameJa,
-      size: LABEL.wardSize,
-      dy: 0,
-      anchor: "start",
-      r: 0,
-      corners: [
-        [d.x + 1.5, d.y + 4.5, "start"],
-        [d.x + d.w - 1.5, d.y + 4.5, "end"],
-        [d.x + 1.5, d.y + d.h - 1, "start"],
-        [d.x + d.w - 1.5, d.y + d.h - 1, "end"],
-      ],
-    });
-
     const hiddenNodes = otherNodes.map(nodeCand);
     const hiddenLandmarks = otherLandmarks.map(lmCand);
     place(
@@ -485,15 +432,13 @@ export default function SceneMinimap({
         ...(current ? [nodeCand(current)] : []),
         ...neighbourNodes.map(nodeCand),
         ...(detailed ? [...hiddenNodes, ...hiddenLandmarks] : []),
-        ...parks.filter((p) => !p.landmark).map(parkCand),
-        ...districts.map(wardCand),
       ],
       true
     );
     if (!detailed) place([...hiddenNodes, ...hiddenLandmarks], false);
 
     return positions;
-  }, [nodes, edges, landmarks, parks, districts, currentId, zoom]);
+  }, [nodes, edges, landmarks, currentId, zoom]);
 
   return (
     <>
@@ -606,216 +551,16 @@ export default function SceneMinimap({
               onPointerCancel={onPointerUp}
             >
               <g transform={`translate(${pan.x} ${pan.y}) scale(${zoom})`}>
-                {/* Wards */}
-                {districts.map((d) => {
-                  const label = labelLayout.get(`ward:${d.nameJa}`);
-                  return (
-                    <g key={d.nameJa} className="group">
-                      <rect
-                        x={d.x}
-                        y={d.y}
-                        width={d.w}
-                        height={d.h}
-                        rx={2}
-                        fill="#f1ece1"
-                        stroke="#d8d0c2"
-                        strokeWidth={0.25}
-                        opacity={0.75}
-                      />
-                      {label && (
-                        <text
-                          x={label.x}
-                          y={label.y}
-                          textAnchor={label.anchor}
-                          fontSize={2.8}
-                          className={`font-serif transition-opacity ${
-                            label.shown
-                              ? "opacity-90"
-                              : "opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100"
-                          }`}
-                          fill="#8b8172"
-                          {...HALO}
-                        >
-                          {d.nameJa}
-                        </text>
-                      )}
-                    </g>
-                  );
-                })}
-
-                {/* Building blocks */}
-                {blocks.map((b, i) => (
-                  <rect
-                    key={i}
-                    x={b.x}
-                    y={b.y}
-                    width={b.w}
-                    height={b.h}
-                    rx={0.3}
-                    fill="#ded6c7"
-                    opacity={0.8}
-                  />
-                ))}
-
-                {/* Minor streets */}
-                {minorRoads.map((road, i) => (
-                  <polyline
-                    key={i}
-                    points={points(road)}
-                    fill="none"
-                    stroke="#fffdf8"
-                    strokeWidth={0.8}
-                    opacity={0.9}
-                  />
-                ))}
-
-                {/* Parks and green space (a park is named by its landmark label, if any) */}
-                {parks
-                  .filter((p) => !p.landmark)
-                  .map((p) => {
-                    const label = labelLayout.get(`park:${p.nameJa}`);
-                    return (
-                      <g key={p.nameJa} className="group">
-                        <rect
-                          x={p.x}
-                          y={p.y}
-                          width={p.w}
-                          height={p.h}
-                          rx={1.5}
-                          fill="#c9e6bf"
-                          opacity={0.9}
-                        />
-                        {label && (
-                          <text
-                            x={label.x}
-                            y={label.y}
-                            textAnchor={label.anchor}
-                            fontSize={2.1}
-                            className={`font-serif transition-opacity ${
-                              label.shown
-                                ? "opacity-95"
-                                : "opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100"
-                            }`}
-                            fill="#4b7f52"
-                            {...HALO}
-                          >
-                            {p.nameJa}
-                          </text>
-                        )}
-                      </g>
-                    );
-                  })}
-
-                {/* River, bridges, transit and railway */}
-                {river.length > 1 && (
-                  <>
-                    <polyline
-                      points={points(river)}
-                      fill="none"
-                      stroke="#60a5fa"
-                      strokeWidth={3.2}
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      opacity={0.9}
-                    />
-                    <polyline
-                      points={points(river)}
-                      fill="none"
-                      stroke="#bfdbfe"
-                      strokeWidth={2.1}
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                    <text
-                      x={88}
-                      y={44}
-                      transform="rotate(75 88 44)"
-                      fontSize={2.4}
-                      className="font-serif"
-                      fill="#3b82f6"
-                      opacity={0.85}
-                      {...HALO}
-                    >
-                      隅田川
-                    </text>
-                  </>
-                )}
-                {bridges.map(([x, y], i) => (
-                  <rect
-                    key={i}
-                    x={x - 2.4}
-                    y={y - 0.8}
-                    width={4.8}
-                    height={1.6}
-                    rx={0.3}
-                    fill="#f7f3ea"
-                    stroke="#94a3b8"
-                    strokeWidth={0.3}
-                  />
-                ))}
-
-                {/* Roads: dark casing + light centre */}
-                {roads.map((road, i) =>
-                  road.length < 2 ? null : (
-                    <g key={i}>
-                      <polyline
-                        points={points(road)}
-                        fill="none"
-                        stroke="#d8d0c2"
-                        strokeWidth={2}
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        opacity={0.85}
-                      />
-                      <polyline
-                        points={points(road)}
-                        fill="none"
-                        stroke="#fffdf8"
-                        strokeWidth={1.2}
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        opacity={0.9}
-                      />
-                    </g>
-                  )
-                )}
-
-                {rail.length > 1 && (
-                  <polyline
-                    points={points(rail)}
-                    fill="none"
-                    stroke="#57534e"
-                    strokeWidth={0.6}
-                    strokeDasharray="2 1.4"
-                    opacity={0.6}
-                  />
-                )}
-
-                {transit.map((line, i) => (
-                  <g key={i}>
-                    <polyline
-                      points={points(line.points)}
-                      fill="none"
-                      stroke={line.color}
-                      strokeWidth={0.7}
-                      strokeDasharray="3 1.2"
-                      opacity={0.85}
-                    />
-                    {line.points
-                      .filter((_, j) => j % 2 === 0)
-                      .map(([x, y], j) => (
-                        <circle
-                          key={j}
-                          cx={x}
-                          cy={y}
-                          r={0.7}
-                          fill="#fffdf8"
-                          stroke={line.color}
-                          strokeWidth={0.4}
-                        />
-                      ))}
-                  </g>
-                ))}
+                {/* Real OSM basemap: streets, rail, river, parks, labels.
+                    Kept inside the pan/zoom group so it tracks the pin layer. */}
+                <image
+                  href="/maps/tokyo-base.svg"
+                  x={BASEMAP.x}
+                  y={BASEMAP.y}
+                  width={BASEMAP.width}
+                  height={BASEMAP.height}
+                  preserveAspectRatio="none"
+                />
 
                 {/* Walkable connections */}
                 {edges.map((edge, i) => {
@@ -887,24 +632,24 @@ export default function SceneMinimap({
                       <title>{`${lm.nameJa} — ${lm.name}`}</title>
                       {lm.kind === "station" ? (
                         <rect
-                          x={lm.x - 1.3}
-                          y={lm.y - 1.3}
-                          width={2.6}
-                          height={2.6}
-                          rx={0.5}
+                          x={lm.x - 0.9}
+                          y={lm.y - 0.9}
+                          width={1.8}
+                          height={1.8}
+                          rx={0.35}
                           fill="#fffdf8"
                           stroke={fill}
-                          strokeWidth={0.6}
+                          strokeWidth={0.45}
                         />
                       ) : (
-                        <circle cx={lm.x} cy={lm.y} r={1.6} fill={fill} />
+                        <circle cx={lm.x} cy={lm.y} r={1.0} fill={fill} />
                       )}
                       {label && (
                         <text
                           x={label.x}
                           y={label.y}
                           textAnchor={label.anchor}
-                          fontSize={2.5}
+                          fontSize={1.8}
                           className={`font-serif transition-opacity ${
                             label.shown
                               ? ""
@@ -963,21 +708,21 @@ export default function SceneMinimap({
                       <circle
                         cx={node.x}
                         cy={node.y}
-                        r={isCurrent ? 4 : isNeighbour ? 3.4 : 2.8}
+                        r={isCurrent ? 2.6 : isNeighbour ? 2.2 : 1.8}
                         fill={fill}
                         stroke={stroke}
                         strokeWidth={isCurrent || allFound || partlyFound ? 0.7 : 0.5}
                         opacity={isCurrent || isNeighbour || found > 0 ? 1 : 0.8}
                       />
                       {isCurrent && (
-                        <circle cx={node.x} cy={node.y} r={1.2} fill="rgb(var(--color-surface))" />
+                        <circle cx={node.x} cy={node.y} r={0.8} fill="rgb(var(--color-surface))" />
                       )}
                       {label && (
                         <text
                           x={label.x}
                           y={label.y}
                           textAnchor={label.anchor}
-                          fontSize={3.1}
+                          fontSize={2.2}
                           className={`font-serif transition-opacity ${
                             label.shown
                               ? ""
@@ -1083,6 +828,9 @@ export default function SceneMinimap({
                 <span className="h-2 w-2 rounded-full bg-[rgb(var(--color-fg-subtle))] opacity-60" /> Landmark
               </span>
             </div>
+            <p className="mt-2 text-[10px] text-[rgb(var(--color-fg-subtle))]">
+              Basemap © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer" className="underline hover:text-[rgb(var(--color-brand))]">OpenStreetMap contributors</a> (ODbL)
+            </p>
           </div>,
           document.body
         )}

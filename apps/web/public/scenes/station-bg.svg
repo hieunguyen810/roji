@@ -1,84 +1,172 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a train platform with a ticket gate, a train, a departure board, a bench, a vending machine, and overhead wires">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a train station with a train behind the platform edge, two ticket gates, a ticket vending machine, a departure board, a bench, a vending machine, an IC card and a fare table">
   <style>
-    .ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; }
-    .thin { stroke: #2b2320; stroke-width: 1.3; }
+    .ink { stroke:#2b2320; stroke-width:2; stroke-linejoin:round; stroke-linecap:round; }
+    .thin { stroke:#2b2320; stroke-width:1.3; stroke-linejoin:round; stroke-linecap:round; }
+    .hair { stroke:#2b2320; stroke-width:0.9; stroke-linejoin:round; stroke-linecap:round; }
   </style>
+
+  <!-- Backdrop: roof, wall, wires, track window, platform-level track bed -->
   <rect width="960" height="540" fill="#d8d2c8"/>
-
-  <!-- overhead wires and light fixtures -->
-  <g class="thin" fill="none"><path d="M0 60 H960 M0 80 H960"/></g>
-  <g fill="#fff8ee" class="thin"><rect x="180" y="62" width="60" height="8"/><rect x="520" y="62" width="60" height="8"/><rect x="820" y="62" width="60" height="8"/></g>
-
-  <!-- back wall with roof strip -->
-  <rect y="0" width="960" height="30" fill="#8f8a80" class="thin"/>
-
-  <g id="ticket-machine" data-bbox="280,0,400,100">
-    <rect x="280" y="0" width="400" height="100" fill="#8f8a80"/>
-    <g fill="#fff8ee" class="thin"><rect x="310" y="25" width="150" height="26"/><rect x="500" y="25" width="150" height="26"/></g>
+  <rect y="0" width="960" height="30" fill="#6e6a62"/>
+  <rect y="30" width="960" height="6" fill="#8f8a80"/>
+  <rect x="336" y="120" width="580" height="276" fill="#cfe3ef" class="thin"/>
+  <rect x="336" y="380" width="580" height="20" fill="#8f8a80" class="hair"/>
+  <path d="M336 388 H916 M0 96 H960 M0 110 H960" fill="none" class="hair"/>
+  <g fill="#fff8ee" class="thin">
+    <rect x="180" y="6" width="72" height="12"/>
+    <rect x="620" y="6" width="72" height="12"/>
+  </g>
+  <!-- station sign and overhead posts -->
+  <g class="thin">
+    <rect x="200" y="44" width="120" height="26" fill="#efc04a"/>
+    <rect x="210" y="52" width="38" height="10" fill="#4f46e5" class="hair"/>
+    <rect x="258" y="52" width="52" height="10" fill="#fff8ee" class="hair"/>
+    <rect x="360" y="110" width="8" height="10" fill="#6e6a62"/>
+    <rect x="720" y="110" width="8" height="10" fill="#6e6a62"/>
   </g>
 
-  <g id="train" data-bbox="110,215,650,230">
-    <rect x="110" y="215" width="650" height="230" rx="16" fill="#cfe3ef" class="ink"/>
-    <rect x="110" y="215" width="650" height="44" fill="#6fa8c7" class="thin"/>
-    <g class="thin" fill="#fff8ee">
-      <rect x="135" y="280" width="180" height="140"/><rect x="335" y="280" width="180" height="140"/><rect x="535" y="280" width="180" height="140"/>
+  <!-- Train behind the platform edge -->
+  <g id="train" data-bbox="350,160,550,230">
+    <rect x="350" y="160" width="550" height="220" rx="14" fill="#cfe3ef" class="ink"/>
+    <rect x="350" y="160" width="550" height="38" fill="#6fa8c7" class="thin"/>
+    <rect x="350" y="246" width="550" height="10" fill="#d1495b" class="hair"/>
+    <rect x="368" y="276" width="150" height="84" rx="4" fill="#fff8ee" class="thin"/>
+    <rect x="376" y="284" width="134" height="68" fill="#4d87a6" class="hair"/>
+    <rect x="550" y="276" width="150" height="84" rx="4" fill="#fff8ee" class="thin"/>
+    <rect x="558" y="284" width="134" height="68" fill="#4d87a6" class="hair"/>
+    <rect x="732" y="276" width="150" height="84" rx="4" fill="#fff8ee" class="thin"/>
+    <rect x="740" y="284" width="134" height="68" fill="#4d87a6" class="hair"/>
+    <rect x="522" y="270" width="22" height="94" fill="#fff8ee" class="thin"/>
+    <rect x="526" y="278" width="14" height="34" fill="#4d87a6" class="hair"/>
+    <rect x="704" y="270" width="22" height="94" fill="#fff8ee" class="thin"/>
+    <rect x="708" y="278" width="14" height="34" fill="#4d87a6" class="hair"/>
+    <circle cx="410" cy="376" r="12" fill="#6e6a62" class="thin"/>
+    <circle cx="840" cy="376" r="12" fill="#6e6a62" class="thin"/>
+  </g>
+
+  <!-- Departure board with abstract rows and dots -->
+  <g id="departure-board" data-bbox="380,60,240,92">
+    <path d="M420 36 V60 M580 36 V60" fill="none" class="thin"/>
+    <rect x="380" y="60" width="240" height="92" rx="4" fill="#6e6a62" class="ink"/>
+    <rect x="390" y="70" width="220" height="72" fill="#2b2320" class="thin"/>
+    <rect x="400" y="82" width="60" height="8" fill="#fff8ee" class="hair"/>
+    <rect x="470" y="82" width="30" height="8" fill="#efc04a" class="hair"/>
+    <circle cx="592" cy="86" r="5" fill="#efc04a" class="hair"/>
+    <rect x="400" y="106" width="52" height="8" fill="#fff8ee" class="hair"/>
+    <rect x="470" y="106" width="34" height="8" fill="#cfe3ef" class="hair"/>
+    <circle cx="592" cy="110" r="5" fill="#efc04a" class="hair"/>
+    <rect x="400" y="130" width="64" height="8" fill="#fff8ee" class="hair"/>
+    <rect x="470" y="130" width="26" height="8" fill="#d1495b" class="hair"/>
+    <circle cx="592" cy="134" r="5" fill="#efc04a" class="hair"/>
+  </g>
+
+  <!-- Fare table on the wall -->
+  <g id="fare" data-bbox="740,100,160,56">
+    <rect x="740" y="100" width="160" height="56" rx="3" fill="#fff8ee" class="ink"/>
+    <rect x="740" y="100" width="160" height="12" fill="#6e6a62" class="hair"/>
+    <rect x="752" y="118" width="34" height="6" fill="#6e6a62" class="hair"/>
+    <rect x="796" y="118" width="20" height="6" fill="#d1495b" class="hair"/>
+    <rect x="752" y="132" width="30" height="6" fill="#6e6a62" class="hair"/>
+    <rect x="796" y="132" width="26" height="6" fill="#d1495b" class="hair"/>
+    <rect x="752" y="146" width="38" height="6" fill="#6e6a62" class="hair"/>
+    <rect x="796" y="146" width="22" height="6" fill="#d1495b" class="hair"/>
+  </g>
+
+  <!-- Ticket vending machine -->
+  <g id="ticket-machine" data-bbox="60,140,120,140">
+    <rect x="60" y="140" width="120" height="140" rx="6" fill="#8f8a80" class="ink"/>
+    <rect x="60" y="140" width="120" height="22" fill="#4f46e5" class="thin"/>
+    <rect x="72" y="170" width="96" height="50" rx="3" fill="#cfe3ef" class="ink"/>
+    <rect x="80" y="180" width="56" height="6" fill="#4f46e5" class="hair"/>
+    <rect x="80" y="194" width="72" height="6" fill="#6fa8c7" class="hair"/>
+    <rect x="80" y="208" width="40" height="6" fill="#8f8a80" class="hair"/>
+    <rect x="72" y="230" width="50" height="32" fill="#6e6a62" class="thin"/>
+    <g fill="#fff8ee">
+      <circle cx="82" cy="238" r="2.5"/><circle cx="96" cy="238" r="2.5"/><circle cx="110" cy="238" r="2.5"/>
+      <circle cx="82" cy="250" r="2.5"/><circle cx="96" cy="250" r="2.5"/><circle cx="110" cy="250" r="2.5"/>
     </g>
-    <g fill="#6fa8c7"><rect x="150" y="295" width="150" height="40"/><rect x="350" y="295" width="150" height="40"/><rect x="550" y="295" width="150" height="40"/></g>
+    <circle cx="144" cy="238" r="6" fill="#efc04a" class="thin"/>
+    <circle cx="144" cy="254" r="6" fill="#efc04a" class="thin"/>
+    <rect x="134" y="270" width="34" height="8" fill="#2b2320" class="hair"/>
+    <rect x="140" y="262" width="22" height="8" fill="#fff8ee" class="hair"/>
   </g>
 
-  <g id="departure-board" data-bbox="175,195,180,25">
-    <rect x="175" y="195" width="180" height="25" fill="#4f46e5" class="thin"/>
-    <g fill="#fff8ee"><rect x="190" y="202" width="34" height="10"/><rect x="240" y="202" width="50" height="10"/><rect x="310" y="202" width="30" height="10"/></g>
+  <!-- Two ticket gates with card panels -->
+  <g id="ticket-gate" data-bbox="48,286,282,112">
+    <rect x="48" y="388" width="282" height="10" fill="#8f8a80"/>
+    <rect x="52" y="288" width="104" height="100" rx="6" fill="#8f8a80" class="ink"/>
+    <rect x="222" y="288" width="104" height="100" rx="6" fill="#8f8a80" class="ink"/>
+    <rect x="156" y="372" width="66" height="14" fill="#6fa8c7" class="thin"/>
+    <rect x="62" y="298" width="84" height="28" rx="4" fill="#4f46e5" class="thin"/>
+    <circle cx="84" cy="312" r="8" fill="#efc04a" class="thin"/>
+    <rect x="100" y="308" width="38" height="5" fill="#fff8ee" class="hair"/>
+    <rect x="100" y="316" width="26" height="4" fill="#fff8ee" class="hair"/>
+    <rect x="232" y="298" width="84" height="28" rx="4" fill="#4f46e5" class="thin"/>
+    <circle cx="254" cy="312" r="8" fill="#efc04a" class="thin"/>
+    <rect x="270" y="308" width="38" height="5" fill="#fff8ee" class="hair"/>
+    <rect x="270" y="316" width="26" height="4" fill="#fff8ee" class="hair"/>
+    <rect x="140" y="334" width="16" height="52" fill="#cfe3ef" class="thin"/>
+    <rect x="222" y="334" width="16" height="52" fill="#cfe3ef" class="thin"/>
+    <path d="M170 344 L184 352 L170 360" fill="none" class="hair"/>
+    <rect x="48" y="384" width="116" height="10" fill="#6e6a62" class="thin"/>
+    <rect x="214" y="384" width="116" height="10" fill="#6e6a62" class="thin"/>
   </g>
 
-  <g id="ticket-gate" data-bbox="770,90,120,400">
-    <rect x="770" y="90" width="120" height="400" fill="#8f8a80" class="ink"/>
-    <rect x="790" y="120" width="80" height="70" fill="#d1495b" class="thin"/>
-    <rect x="790" y="230" width="80" height="70" fill="#fff8ee" class="thin"/>
+  <!-- Platform floor with tactile edge -->
+  <g id="platform" data-bbox="0,400,960,140">
+    <rect x="0" y="400" width="960" height="140" fill="#b9b2a6"/>
+    <rect x="0" y="404" width="960" height="12" fill="#efc04a" class="thin"/>
+    <rect x="0" y="416" width="960" height="4" fill="#6e6a62" class="hair"/>
+    <path d="M60 420 V540 M220 420 V540 M460 420 V540 M620 420 V540 M940 420 V540" fill="none" class="hair"/>
   </g>
 
-  <!-- station signs as colour blocks (no text) -->
+  <!-- Platform bench -->
+  <g id="bench" data-bbox="64,414,146,70">
+    <rect x="68" y="478" width="138" height="6" fill="#8f8a80"/>
+    <rect x="64" y="414" width="146" height="12" fill="#c08a5e" class="ink"/>
+    <rect x="64" y="430" width="146" height="10" fill="#c08a5e" class="thin"/>
+    <rect x="68" y="446" width="138" height="14" rx="2" fill="#dcaa7f" class="ink"/>
+    <rect x="76" y="460" width="10" height="20" fill="#6e6a62" class="thin"/>
+    <rect x="188" y="460" width="10" height="20" fill="#6e6a62" class="thin"/>
+  </g>
+
+  <!-- Vending machine -->
+  <g id="vending" data-bbox="780,400,110,130">
+    <rect x="780" y="400" width="110" height="130" rx="5" fill="#4f46e5" class="ink"/>
+    <rect x="780" y="400" width="110" height="18" fill="#d1495b" class="thin"/>
+    <rect x="790" y="424" width="68" height="76" fill="#cfe3ef" class="ink"/>
+    <path d="M790 448 H858 M790 476 H858" fill="none" class="thin"/>
+    <g class="hair">
+      <rect x="794" y="428" width="14" height="18" fill="#d1495b"/>
+      <rect x="816" y="428" width="14" height="18" fill="#efc04a"/>
+      <rect x="838" y="428" width="14" height="18" fill="#6fa8c7"/>
+      <rect x="794" y="454" width="14" height="18" fill="#4f8a5b"/>
+      <rect x="816" y="454" width="14" height="18" fill="#d1495b"/>
+      <rect x="838" y="454" width="14" height="18" fill="#efc04a"/>
+      <rect x="794" y="480" width="14" height="18" fill="#6fa8c7"/>
+      <rect x="816" y="480" width="14" height="18" fill="#4f8a5b"/>
+      <rect x="838" y="480" width="14" height="18" fill="#d1495b"/>
+    </g>
+    <rect x="864" y="424" width="18" height="30" fill="#6e6a62" class="thin"/>
+    <rect x="867" y="430" width="12" height="5" fill="#2b2320" class="hair"/>
+    <circle cx="873" cy="464" r="5" fill="#efc04a" class="thin"/>
+    <rect x="862" y="486" width="22" height="16" fill="#6e6a62" class="thin"/>
+  </g>
+
+  <!-- IC card with contactless waves -->
+  <g id="suica" data-bbox="700,408,70,64">
+    <rect x="700" y="408" width="70" height="44" rx="5" fill="#4f46e5" class="ink"/>
+    <rect x="710" y="418" width="20" height="16" rx="2" fill="#efc04a" class="thin"/>
+    <rect x="736" y="418" width="26" height="5" fill="#fff8ee" class="hair"/>
+    <rect x="736" y="428" width="18" height="5" fill="#fff8ee" class="hair"/>
+    <path d="M736 462 Q744 454 736 448 M742 466 Q754 456 742 444" fill="none" class="thin"/>
+  </g>
+
+  <!-- Foreground commuter and floor accents -->
   <g class="thin">
-    <rect x="20" y="20" width="110" height="22" fill="#efc04a"/>
-    <rect x="400" y="130" width="60" height="14" fill="#4f46e5"/>
+    <circle cx="378" cy="430" r="10" fill="#efc04a"/>
+    <path d="M366 442 H390 L394 476 H362 Z" fill="#4f46e5"/>
+    <path d="M366 450 L356 466 M390 450 L400 466" fill="none" class="thin"/>
   </g>
-
-  <g id="platform" data-bbox="0,450,960,90">
-    <rect x="0" y="450" width="960" height="90" fill="#b9b2a6" class="thin"/>
-    <rect x="0" y="455" width="960" height="12" fill="#efc04a" class="thin"/>
-    <path d="M40 470 V540 M200 470 V540 M360 470 V540 M520 470 V540 M680 470 V540 M840 470 V540" class="thin" fill="none" opacity="0.5"/>
-  </g>
-
-  <!-- platform bench (ベンチ) -->
-  <g id="bench" data-bbox="60,380,120,70">
-    <rect x="60" y="410" width="120" height="14" rx="3" fill="#c08a5e" class="ink"/>
-    <path d="M70 424 V450 M170 424 V450" class="thin" fill="none"/>
-    <rect x="76" y="394" width="88" height="14" rx="3" fill="#c08a5e" class="thin"/>
-  </g>
-
-  <!-- vending machine (自動販売機) -->
-  <g id="vending" data-bbox="560,392,66,58">
-    <rect x="560" y="392" width="66" height="58" rx="4" fill="#4f46e5" class="ink"/>
-    <g class="thin" fill="#cfe3ef"><rect x="570" y="402" width="20" height="18"/><rect x="598" y="402" width="20" height="18"/><rect x="570" y="426" width="20" height="18"/><rect x="598" y="426" width="20" height="18"/></g>
-  </g>
-
-  <!-- IC card reader (ICカード) on the gate -->
-  <g id="suica" data-bbox="800,350,60,46">
-    <rect x="800" y="350" width="60" height="46" rx="4" fill="#3f4d4a" class="ink"/>
-    <circle cx="830" cy="373" r="10" fill="#efc04a" class="thin"/>
-  </g>
-
-  <!-- fare board (運賃) on the gate pillar -->
-  <g id="fare" data-bbox="300,130,140,30">
-    <rect x="300" y="130" width="140" height="30" rx="3" fill="#fff8ee" class="ink"/>
-    <g fill="#d1495b" class="thin"><rect x="314" y="140" width="28" height="10"/><rect x="350" y="140" width="28" height="10"/><rect x="386" y="140" width="28" height="10"/></g>
-  </g>
-
-  <!-- commuter figures (decorative) -->
-  <g class="thin">
-    <circle cx="260" cy="430" r="10" fill="#efc04a"/>
-    <path d="M248 442 H272 L276 470 H244 Z" fill="#4f46e5"/>
-    <circle cx="700" cy="430" r="10" fill="#d1495b"/>
-    <path d="M688 442 H712 L716 470 H684 Z" fill="#6fa8c7"/>
-  </g>
+  <path d="M500 516 L514 516 M504 512 L518 512" fill="none" class="hair"/>
 </svg>

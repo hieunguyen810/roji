@@ -1,94 +1,189 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a Shinto shrine with a torii gate, a main hall, a bell, a shimenawa rope, guardian lion-dogs, a charm stall, and cedar trees">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a Shinto shrine with a cedar grove, a red torii gate, two shrine halls, a stone approach path, a lantern, a purification basin and votive stalls">
   <style>
-    .ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; }
-    .thin { stroke: #2b2320; stroke-width: 1.3; }
+    .ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+    .thin { stroke: #2b2320; stroke-width: 1.3; stroke-linejoin: round; stroke-linecap: round; }
+    .hair { stroke: #2b2320; stroke-width: 0.9; stroke-linejoin: round; stroke-linecap: round; }
   </style>
+
+  <!-- backdrop: sky, distant treeline and gravel courtyard -->
   <rect width="960" height="540" fill="#cfe3ef"/>
-  <rect y="350" width="960" height="190" fill="#4f8a5b"/>
-
-  <!-- cloud -->
-  <g fill="#fff8ee" class="thin"><ellipse cx="520" cy="60" rx="50" ry="18"/><ellipse cx="555" cy="52" rx="34" ry="16"/></g>
-
-  <g id="suginamiki" data-bbox="0,0,180,540">
-    <rect x="60" y="0" width="44" height="540" fill="#8f5f3d" class="ink"/>
-    <g fill="#4f8a5b" class="thin"><circle cx="82" cy="60" r="70"/><circle cx="40" cy="160" r="55"/><circle cx="130" cy="150" r="55"/><circle cx="70" cy="250" r="50"/></g>
+  <g fill="#fff8ee" class="hair"><ellipse cx="226" cy="62" rx="38" ry="13"/><ellipse cx="256" cy="56" rx="26" ry="11"/></g>
+  <g fill="#77a482" class="thin">
+    <ellipse cx="360" cy="316" rx="84" ry="34"/><ellipse cx="540" cy="312" rx="92" ry="36"/>
+    <ellipse cx="720" cy="316" rx="88" ry="34"/><ellipse cx="900" cy="320" rx="80" ry="32"/>
   </g>
-
-  <!-- stone path lanterns and gravel texture -->
-  <g fill="#b9b2a6" class="thin"><ellipse cx="420" cy="500" rx="60" ry="10"/><ellipse cx="620" cy="520" rx="70" ry="10"/></g>
-
-  <g id="honden" data-bbox="200,100,270,180">
-    <path d="M180 160 L335 100 L490 160 Z" fill="#3f5a52" class="ink"/>
-    <rect x="200" y="160" width="270" height="120" fill="#c08a5e" class="ink"/>
-    <g class="thin" fill="none"><path d="M250 160 V280 M310 160 V280 M370 160 V280 M430 160 V280"/></g>
+  <rect y="330" width="960" height="210" fill="#b9b2a6"/>
+  <rect y="502" width="960" height="38" fill="#8f8a80"/>
+  <g fill="#d8d2c8" class="hair">
+    <ellipse cx="470" cy="360" rx="46" ry="7"/><ellipse cx="640" cy="392" rx="54" ry="8"/><ellipse cx="830" cy="486" rx="60" ry="9"/>
   </g>
-  <g id="haiden" data-bbox="300,140,200,140">
-    <rect x="300" y="170" width="200" height="110" fill="#f3e9d8" class="ink"/>
-    <path d="M290 170 L400 130 L510 170 Z" fill="#8f5f3d" class="thin"/>
-    <rect x="370" y="210" width="60" height="70" fill="#8f5f3d" class="thin"/>
-  </g>
+  <g fill="#4f8a5b" class="thin"><ellipse cx="540" cy="402" rx="26" ry="16"/><ellipse cx="620" cy="412" rx="22" ry="14"/></g>
+  <g fill="#3d6e48" class="hair"><ellipse cx="544" cy="410" rx="22" ry="8"/><ellipse cx="624" cy="418" rx="18" ry="7"/></g>
 
-  <!-- shimenawa rope across the haiden entrance (注連縄) -->
-  <g id="shimenawa" data-bbox="300,176,200,22">
-    <path d="M300 186 Q400 200 500 186" stroke="#efc04a" stroke-width="10" fill="none" stroke-linecap="round"/>
-    <g fill="#fff8ee" class="thin"><rect x="360" y="190" width="8" height="14"/><rect x="420" y="194" width="8" height="14"/></g>
-  </g>
-
-  <!-- bell with rope (鈴) hanging at the haiden -->
-  <g id="suzu" data-bbox="395,222,30,40">
-    <path d="M400 218 V232" class="thin" fill="none"/>
-    <path d="M388 232 Q400 222 412 232 V248 H388 Z" fill="#efc04a" class="ink"/>
-    <path d="M400 248 V260" class="thin" fill="none"/>
+  <!-- cedar grove (杉並木): tiered evergreen trees -->
+  <g id="suginamiki" data-bbox="10,58,152,286">
+    <rect x="48" y="210" width="12" height="122" fill="#9c6a42" class="thin"/>
+    <path d="M54 60 L20 180 H88 Z" fill="#3d6e48" class="thin"/>
+    <path d="M54 110 L12 222 H96 Z" fill="#4f8a5b" class="thin"/>
+    <path d="M54 160 L16 250 H92 Z" fill="#3d6e48" class="thin"/>
+    <path d="M54 72 L34 150 L46 150 Z" fill="#77a482" class="hair"/>
+    <rect x="106" y="230" width="10" height="104" fill="#9c6a42" class="thin"/>
+    <path d="M111 120 L82 210 H140 Z" fill="#3d6e48" class="thin"/>
+    <path d="M111 168 L74 252 H148 Z" fill="#4f8a5b" class="thin"/>
+    <path d="M111 132 L94 200 L104 200 Z" fill="#77a482" class="hair"/>
+    <rect x="142" y="280" width="8" height="54" fill="#9c6a42" class="hair"/>
+    <path d="M146 208 L128 262 H160 Z" fill="#4f8a5b" class="hair"/>
+    <ellipse cx="78" cy="336" rx="56" ry="6" fill="#6e6a62" class="hair"/>
   </g>
 
-  <g id="ishidoro" data-bbox="170,230,90,150">
-    <rect x="188" y="300" width="54" height="80" fill="#8f8a80" class="ink"/>
-    <rect x="172" y="270" width="86" height="30" fill="#b9b2a6" class="thin"/>
-    <path d="M170 270 L215 235 L260 270 Z" fill="#8f8a80" class="thin"/>
-    <rect x="200" y="315" width="30" height="30" fill="#f3e9d8" class="thin"/>
+  <!-- main hall (本殿): deep eaves, timber columns and a doorway -->
+  <g id="honden" data-bbox="168,36,234,190">
+    <path d="M170 116 L285 54 L400 116 Z" fill="#6e6a62" class="ink"/>
+    <path d="M196 108 L285 66 L298 70 L224 112 Z" fill="#8f8a80" class="hair"/>
+    <rect x="277" y="52" width="16" height="12" fill="#8f8a80" class="thin"/>
+    <g class="thin" fill="none"><path d="M277 60 L266 40 M293 60 L304 40"/></g>
+    <rect x="188" y="116" width="200" height="100" fill="#dcaa7f" class="ink"/>
+    <rect x="368" y="116" width="20" height="100" fill="#c08a5e" class="hair"/>
+    <g fill="#9c6a42" class="thin"><rect x="196" y="116" width="10" height="100"/><rect x="252" y="116" width="10" height="100"/><rect x="316" y="116" width="10" height="100"/><rect x="368" y="116" width="10" height="100"/></g>
+    <rect x="270" y="138" width="38" height="78" fill="#8f8a80" class="thin"/>
+    <path d="M289 138 V216" class="hair" fill="none"/>
+    <rect x="258" y="216" width="62" height="8" fill="#b9b2a6" class="thin"/>
   </g>
 
-  <!-- guardian lion-dog (狛犬), left of the honden -->
-  <g id="komainu" data-bbox="100,320,60,60">
-    <rect x="100" y="340" width="60" height="40" rx="6" fill="#d8d2c8" class="ink"/>
-    <circle cx="130" cy="330" r="16" fill="#d8d2c8" class="ink"/>
-    <path d="M118 316 L124 304 L130 316 M136 316 L140 304 L146 318" class="thin" fill="none"/>
-    <rect x="104" y="376" width="52" height="14" fill="#b9b2a6" class="thin"/>
+  <!-- sacred rope (注連縄) with shide zigzags, strung in front of the hall -->
+  <g id="shimenawa" data-bbox="220,226,204,28">
+    <rect x="224" y="228" width="8" height="24" fill="#9c6a42" class="thin"/>
+    <rect x="408" y="228" width="8" height="24" fill="#9c6a42" class="thin"/>
+    <path d="M228 234 Q320 248 412 234" fill="none" stroke="#efc04a" stroke-width="9" stroke-linecap="round"/>
+    <path d="M228 240 Q320 254 412 240" fill="none" stroke="#9c6a42" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#fff8ee" class="hair">
+      <path d="M260 240 H270 L266 246 H274 L268 252 H258 L264 246 H256 Z"/>
+      <path d="M320 242 H330 L326 248 H334 L328 254 H318 L324 248 H316 Z"/>
+      <path d="M380 240 H390 L386 246 H394 L388 252 H378 L384 246 H376 Z"/>
+    </g>
   </g>
 
-  <g id="saisenbako" data-bbox="250,350,220,70">
-    <rect x="250" y="350" width="220" height="70" fill="#8f5f3d" class="ink"/>
-    <g class="thin" fill="none"><path d="M270 350 V420 M450 350 V420"/></g>
+  <!-- worship hall (拝殿) in front of the main hall -->
+  <g id="haiden" data-bbox="260,254,212,120">
+    <path d="M262 288 L366 256 L470 288 Z" fill="#6e6a62" class="ink"/>
+    <path d="M286 280 L366 262 L378 264 L306 284 Z" fill="#8f8a80" class="hair"/>
+    <rect x="268" y="288" width="196" height="76" fill="#fff8ee" class="ink"/>
+    <rect x="444" y="288" width="20" height="76" fill="#d8d2c8" class="hair"/>
+    <rect x="274" y="288" width="10" height="76" fill="#c08a5e" class="thin"/>
+    <rect x="450" y="288" width="10" height="76" fill="#c08a5e" class="thin"/>
+    <rect x="344" y="306" width="44" height="58" fill="#9c6a42" class="thin"/>
+    <path d="M366 306 V364" class="hair" fill="none"/>
+    <rect x="330" y="364" width="72" height="8" fill="#b9b2a6" class="thin"/>
   </g>
 
-  <g id="temizuya" data-bbox="590,230,120,140">
-    <rect x="590" y="270" width="120" height="50" fill="#8f8a80" class="ink"/>
-    <rect x="605" y="255" width="90" height="20" fill="#6fa8c7" class="thin"/>
-    <g fill="#8f8a80" class="thin"><rect x="600" y="320" width="18" height="50"/><rect x="682" y="320" width="18" height="50"/></g>
-  </g>
-  <g id="torii" data-bbox="635,120,320,220">
-    <rect x="650" y="140" width="26" height="200" fill="#d1495b" class="ink"/>
-    <rect x="914" y="140" width="26" height="200" fill="#d1495b" class="ink"/>
-    <rect x="625" y="120" width="340" height="22" rx="4" fill="#d1495b" class="ink"/>
-    <rect x="640" y="175" width="310" height="16" fill="#d1495b" class="thin"/>
+  <!-- bell (鈴) hanging at the worship hall -->
+  <g id="suzu" data-bbox="348,374,32,36">
+    <path d="M364 374 V384" class="thin" fill="none"/>
+    <path d="M352 384 Q364 376 376 384 L374 398 H354 Z" fill="#efc04a" class="ink"/>
+    <path d="M358 386 L362 384 L360 396 Z" fill="#fff8ee" class="hair"/>
+    <circle cx="364" cy="402" r="4" fill="#9c6a42" class="thin"/>
   </g>
 
-  <!-- omamori (御守り) and omikuji (おみくじ) charm stall, left of the honden -->
-  <g id="omamori" data-bbox="30,260,70,60">
-    <rect x="30" y="260" width="70" height="60" rx="4" fill="#c08a5e" class="ink"/>
-    <g class="thin" fill="#d1495b"><rect x="40" y="272" width="16" height="22" rx="3"/><rect x="62" y="272" width="16" height="22" rx="3"/><rect x="84" y="272" width="10" height="22" rx="3" fill="#efc04a"/></g>
-  </g>
-  <g id="omikuji" data-bbox="30,340,60,70">
-    <rect x="30" y="340" width="60" height="70" rx="4" fill="#8f5f3d" class="ink"/>
-    <g class="thin" fill="#fff8ee"><rect x="40" y="350" width="12" height="40"/><rect x="58" y="350" width="12" height="40"/><rect x="76" y="350" width="8" height="40"/></g>
+  <!-- offering box (賽銭箱) -->
+  <g id="saisenbako" data-bbox="278,410,134,84">
+    <rect x="280" y="412" width="130" height="78" rx="3" fill="#9c6a42" class="ink"/>
+    <g fill="#c08a5e" class="thin"><rect x="288" y="424" width="114" height="12"/><rect x="288" y="444" width="114" height="12"/><rect x="288" y="464" width="114" height="12"/></g>
+    <rect x="312" y="412" width="66" height="10" fill="#6e6a62" class="thin"/>
+    <rect x="280" y="482" width="130" height="8" fill="#6e6a62" class="hair"/>
   </g>
 
-  <g id="ema" data-bbox="730,240,90,80">
-    <rect x="730" y="240" width="90" height="80" fill="#c08a5e" class="ink"/>
-    <g fill="#fff8ee" class="thin"><rect x="740" y="252" width="28" height="22"/><rect x="777" y="252" width="28" height="22"/><rect x="740" y="283" width="28" height="22"/><rect x="777" y="283" width="28" height="22"/></g>
+  <!-- approach path (参道) leading toward the gate -->
+  <g id="sando" data-bbox="422,428,296,112">
+    <path d="M424 540 L492 430 H648 L716 540 Z" fill="#b9b2a6" class="ink"/>
+    <g fill="#d8d2c8" class="hair"><rect x="470" y="448" width="184" height="8"/><rect x="450" y="488" width="220" height="8"/></g>
+    <g class="hair" fill="none"><path d="M492 430 L424 540 M560 430 V540 M648 430 L716 540"/></g>
+    <g fill="#8f8a80" class="hair"><ellipse cx="520" cy="468" rx="6" ry="3"/><ellipse cx="620" cy="510" rx="7" ry="3"/></g>
   </g>
-  <g id="sando" data-bbox="500,355,460,185">
-    <path d="M500 540 L620 355 H960 V540 Z" fill="#b9b2a6" class="ink"/>
-    <g class="thin" fill="none"><path d="M560 540 L660 355 M650 540 L730 355 M750 540 L800 355 M850 540 L870 355"/></g>
+
+  <!-- torii gate (鳥居) with beam, plaque and stone footings -->
+  <g id="torii" data-bbox="710,104,244,254">
+    <rect x="736" y="140" width="24" height="212" fill="#d1495b" class="ink"/>
+    <rect x="904" y="140" width="24" height="212" fill="#d1495b" class="ink"/>
+    <rect x="740" y="142" width="7" height="206" fill="#efc04a" class="hair"/>
+    <rect x="908" y="142" width="7" height="206" fill="#efc04a" class="hair"/>
+    <rect x="724" y="166" width="216" height="16" fill="#d1495b" class="thin"/>
+    <rect x="712" y="108" width="240" height="26" rx="3" fill="#d1495b" class="ink"/>
+    <rect x="716" y="110" width="232" height="6" fill="#efc04a" class="hair"/>
+    <rect x="830" y="134" width="26" height="30" fill="#efc04a" class="thin"/>
+    <rect x="836" y="140" width="14" height="18" fill="#d1495b" class="hair"/>
+    <rect x="730" y="346" width="36" height="10" fill="#8f8a80" class="thin"/>
+    <rect x="898" y="346" width="36" height="10" fill="#8f8a80" class="thin"/>
   </g>
+
+  <!-- purification basin (手水舎) with roof, water and ladle -->
+  <g id="temizuya" data-bbox="736,358,164,100">
+    <rect x="750" y="386" width="12" height="62" fill="#c08a5e" class="thin"/>
+    <rect x="874" y="386" width="12" height="62" fill="#c08a5e" class="thin"/>
+    <rect x="762" y="414" width="114" height="34" rx="4" fill="#8f8a80" class="ink"/>
+    <rect x="768" y="416" width="102" height="10" fill="#6fa8c7" class="thin"/>
+    <path d="M738 386 L818 360 L898 386 Z" fill="#6e6a62" class="ink"/>
+    <path d="M756 382 L818 366 L826 368 L770 384 Z" fill="#8f8a80" class="hair"/>
+    <path d="M788 412 L806 400" fill="none" stroke="#9c6a42" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="808" cy="398" r="6" fill="#fff8ee" class="hair"/>
+    <rect x="762" y="448" width="114" height="6" fill="#6e6a62" class="hair"/>
+  </g>
+
+  <!-- guardian lion-dog (狛犬) on a stone pedestal -->
+  <g id="komainu" data-bbox="16,344,88,102">
+    <rect x="22" y="400" width="76" height="38" fill="#8f8a80" class="ink"/>
+    <rect x="18" y="396" width="84" height="8" fill="#b9b2a6" class="thin"/>
+    <path d="M34 380 Q22 370 30 360" fill="none" stroke="#b9b2a6" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="58" cy="382" rx="26" ry="18" fill="#d8d2c8" class="ink"/>
+    <circle cx="78" cy="366" r="14" fill="#d8d2c8" class="ink"/>
+    <path d="M70 356 L68 346 L80 354 Z" fill="#b9b2a6" class="thin"/>
+    <rect x="88" y="364" width="12" height="10" fill="#d8d2c8" class="thin"/>
+    <circle cx="80" cy="362" r="2" fill="#2b2320"/>
+    <g fill="#b9b2a6" class="hair"><circle cx="54" cy="366" r="6"/><circle cx="60" cy="364" r="6"/><circle cx="66" cy="368" r="6"/></g>
+    <rect x="18" y="438" width="84" height="6" fill="#6e6a62" class="hair"/>
+  </g>
+
+  <!-- votive tablets (絵馬) on a wooden board -->
+  <g id="ema" data-bbox="108,346,70,88">
+    <rect x="108" y="346" width="70" height="88" fill="#c08a5e" class="ink"/>
+    <rect x="108" y="352" width="70" height="6" fill="#9c6a42" class="thin"/>
+    <g fill="#fff8ee" class="thin">
+      <path d="M116 366 L126 360 L136 366 V386 H116 Z"/>
+      <path d="M142 366 L152 360 L162 366 V386 H142 Z"/>
+      <path d="M116 392 L126 386 L136 392 V412 H116 Z"/>
+      <path d="M142 392 L152 386 L162 392 V412 H142 Z"/>
+    </g>
+    <g class="hair"><rect x="120" y="372" width="12" height="6" fill="#efc04a"/><rect x="146" y="372" width="12" height="6" fill="#d1495b"/><rect x="120" y="398" width="12" height="6" fill="#d1495b"/><rect x="146" y="398" width="12" height="6" fill="#efc04a"/></g>
+  </g>
+
+  <!-- stone lantern (石灯籠) -->
+  <g id="ishidoro" data-bbox="184,330,72,116">
+    <rect x="190" y="432" width="60" height="12" fill="#8f8a80" class="thin"/>
+    <rect x="200" y="396" width="40" height="36" fill="#8f8a80" class="ink"/>
+    <rect x="194" y="366" width="52" height="30" fill="#b9b2a6" class="ink"/>
+    <rect x="208" y="372" width="24" height="18" fill="#efc04a" class="thin"/>
+    <path d="M186 366 L220 336 L254 366 Z" fill="#8f8a80" class="ink"/>
+    <circle cx="220" cy="334" r="4" fill="#8f8a80" class="thin"/>
+    <ellipse cx="220" cy="442" rx="36" ry="4" fill="#6e6a62" class="hair"/>
+  </g>
+
+  <!-- charm stall (御守り) with three brocade bags -->
+  <g id="omamori" data-bbox="18,448,84,76">
+    <rect x="18" y="448" width="84" height="76" rx="4" fill="#c08a5e" class="ink"/>
+    <rect x="18" y="458" width="84" height="6" fill="#9c6a42" class="thin"/>
+    <g class="thin"><rect x="26" y="466" width="18" height="26" rx="3" fill="#d1495b"/><rect x="50" y="466" width="18" height="26" rx="3" fill="#4f46e5"/><rect x="74" y="466" width="18" height="26" rx="3" fill="#efc04a"/></g>
+    <g class="hair" fill="none"><path d="M35 492 V504 M59 492 V504 M83 492 V504"/></g>
+    <g class="hair" fill="#fff8ee"><rect x="30" y="472" width="10" height="4"/><rect x="54" y="472" width="10" height="4"/><rect x="78" y="472" width="10" height="4"/></g>
+  </g>
+
+  <!-- fortune slips (おみくじ) in a wooden box -->
+  <g id="omikuji" data-bbox="118,446,84,78">
+    <rect x="118" y="446" width="84" height="78" rx="4" fill="#9c6a42" class="ink"/>
+    <rect x="134" y="446" width="52" height="8" fill="#6e6a62" class="thin"/>
+    <g fill="#fff8ee" class="thin"><rect x="128" y="460" width="12" height="48"/><rect x="146" y="460" width="12" height="48"/><rect x="164" y="460" width="12" height="48"/><rect x="182" y="460" width="12" height="48"/></g>
+    <g class="hair"><rect x="131" y="466" width="6" height="6" fill="#d1495b"/><rect x="149" y="466" width="6" height="6" fill="#efc04a"/><rect x="167" y="466" width="6" height="6" fill="#d1495b"/><rect x="185" y="466" width="6" height="6" fill="#efc04a"/></g>
+  </g>
+
+  <!-- foreground accents: scattered stones and grass -->
+  <g fill="#8f8a80" class="hair"><ellipse cx="552" cy="522" rx="14" ry="5"/><ellipse cx="926" cy="500" rx="12" ry="4"/></g>
+  <g fill="none" stroke="#3d6e48" stroke-width="2" stroke-linecap="round"><path d="M240 528 L234 516 M246 528 L250 516 M690 534 L684 522 M698 534 L702 522"/></g>
 </svg>

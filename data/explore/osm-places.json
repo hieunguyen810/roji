@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "name": "Real-world coordinates for Roji places and landmarks",
+    "note": "Latitude/longitude for the 14 explorable scenes and the map landmarks. scripts/tokyo_geo.py projects these into the basemap's coordinate space; scripts/generate_tokyo_basemap.py uses the same projection for the OSM geometry. Generic scenes (conbini, school, home, onsen, ...) are placed in the neighbourhood they represent."
+  },
+  "districts": {
+    "shinjuku": { "lat": 35.6938, "lon": 139.7034, "nameJa": "新宿" },
+    "shibuya":  { "lat": 35.6580, "lon": 139.7016, "nameJa": "渋谷" },
+    "meguro":   { "lat": 35.6339, "lon": 139.7157, "nameJa": "目黒" },
+    "chiyoda":  { "lat": 35.6958, "lon": 139.7530, "nameJa": "千代田" },
+    "taito":    { "lat": 35.7278, "lon": 139.7820, "nameJa": "台東" },
+    "chuo":     { "lat": 35.6684, "lon": 139.7671, "nameJa": "中央" },
+    "minato":   { "lat": 35.6581, "lon": 139.7514, "nameJa": "港" },
+    "sumida":   { "lat": 35.7100, "lon": 139.8107, "nameJa": "墨田" }
+  },
+  "positions": {
+    "street":     { "lat": 35.6595, "lon": 139.7005 },
+    "conbini":    { "lat": 35.6520, "lon": 139.7120 },
+    "school":     { "lat": 35.6980, "lon": 139.7120 },
+    "hospital":   { "lat": 35.6910, "lon": 139.7220 },
+    "bank":       { "lat": 35.6640, "lon": 139.6850 },
+    "restaurant": { "lat": 35.6610, "lon": 139.7200 },
+    "station":    { "lat": 35.6580, "lon": 139.7016 },
+    "park":       { "lat": 35.6715, "lon": 139.6955 },
+    "shrine":     { "lat": 35.6764, "lon": 139.6993 },
+    "office":     { "lat": 35.6850, "lon": 139.7450 },
+    "home":       { "lat": 35.6440, "lon": 139.6850 },
+    "library":    { "lat": 35.6810, "lon": 139.7670 },
+    "postoffice": { "lat": 35.6620, "lon": 139.6820 },
+    "onsen":      { "lat": 35.6300, "lon": 139.7750 }
+  },
+  "landmarks": {
+    "shinjuku-station":  { "lat": 35.6896, "lon": 139.7006 },
+    "shibuya-crossing":  { "lat": 35.6595, "lon": 139.7004 },
+    "meiji-jingu":       { "lat": 35.6764, "lon": 139.6993 },
+    "yoyogi-park":       { "lat": 35.6715, "lon": 139.6950 },
+    "tokyo-station":     { "lat": 35.6812, "lon": 139.7671 },
+    "imperial-palace":   { "lat": 35.6852, "lon": 139.7528 },
+    "sensoji":           { "lat": 35.7148, "lon": 139.7967 },
+    "ueno-park":         { "lat": 35.7140, "lon": 139.7740 },
+    "akihabara":         { "lat": 35.6984, "lon": 139.7731 },
+    "ginza":             { "lat": 35.6717, "lon": 139.7650 },
+    "tokyo-tower":       { "lat": 35.6586, "lon": 139.7454 },
+    "odaiba":            { "lat": 35.6295, "lon": 139.7756 },
+    "meguro-station":    { "lat": 35.6339, "lon": 139.7157 },
+    "shinagawa-station": { "lat": 35.6284, "lon": 139.7387 },
+    "shinjuku-gyoen":    { "lat": 35.6852, "lon": 139.7100 },
+    "kanda":             { "lat": 35.6918, "lon": 139.7700 },
+    "tsukiji":           { "lat": 35.6655, "lon": 139.7707 },
+    "asakusa":           { "lat": 35.7118, "lon": 139.7960 },
+    "harajuku":          { "lat": 35.6702, "lon": 139.7026 },
+    "shimbashi":         { "lat": 35.6663, "lon": 139.7580 },
+    "ueno-station":      { "lat": 35.7138, "lon": 139.7776 },
+    "futako-tamagawa":   { "lat": 35.6110, "lon": 139.6265 }
+  }
+}

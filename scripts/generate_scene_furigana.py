@@ -15,11 +15,12 @@ The frontend only needs to fetch the JSON files; it never calls MeCab at runtime
 from __future__ import annotations
 
 import json
-import random
 import re
 from pathlib import Path
 
 import fugashi
+
+from tokyo_geo import place_xy
 
 ROOT = Path(__file__).resolve().parents[1]
 SCENES = ROOT / "apps/web/public/scenes"
@@ -232,57 +233,10 @@ def segment_text(text: str, dictionary: dict, tagger) -> list[dict[str, str]]:
     return segments
 
 
-def generate_map_detail(parks: list[dict]) -> tuple[list[list[list[float]]], list[dict]]:
-    """Deterministic minor streets and building blocks for a paper-map look."""
-    rng = random.Random(42)
-    minor_roads: list[list[list[float]]] = []
-    for base in range(5, 96, 7):
-        jitter = [rng.uniform(-0.8, 0.8) for _ in range(3)]
-        minor_roads.append([
-            [base + jitter[0], 3],
-            [base + jitter[1], 50],
-            [base + jitter[2], 97],
-        ])
-        jitter = [rng.uniform(-0.8, 0.8) for _ in range(3)]
-        minor_roads.append([
-            [3, base + jitter[0]],
-            [50, base + jitter[1]],
-            [97, base + jitter[2]],
-        ])
-
-    def in_park(x: float, y: float) -> bool:
-        return any(
-            p["x"] - 1 <= x <= p["x"] + p["w"] + 1
-            and p["y"] - 1 <= y <= p["y"] + p["h"] + 1
-            for p in parks
-        )
-
-    blocks: list[dict] = []
-    for x in range(4, 95, 7):
-        for y in range(4, 95, 7):
-            if x > 76 or in_park(x + 3, y + 3):
-                continue
-            for _ in range(rng.choice((1, 2))):
-                w = rng.uniform(1.6, 3.4)
-                h = rng.uniform(1.6, 3.4)
-                bx = x + rng.uniform(1.2, 3.6) - w / 2
-                by = y + rng.uniform(1.2, 3.6) - h / 2
-                if in_park(bx + w / 2, by + h / 2):
-                    continue
-                blocks.append({
-                    "x": round(bx, 1),
-                    "y": round(by, 1),
-                    "w": round(w, 1),
-                    "h": round(h, 1),
-                })
-    return minor_roads, blocks
-
-
 def write_map_data(manifest: list[dict], scene_paths: list[Path]) -> None:
     """Write the small browser-side datasets for the minimap and command palette."""
     source = load_json(MAP_DATA)
     positions = source.get("positions", {})
-    minor_roads, blocks = generate_map_detail(source.get("parks", []))
     missing = [m["id"] for m in manifest if m["id"] not in positions]
     if missing:
         raise SystemExit(f"scene-map.json has no position for: {', '.join(missing)}")
@@ -297,17 +251,29 @@ def write_map_data(manifest: list[dict], scene_paths: list[Path]) -> None:
         )
         for s in scene_data
     }
-    nodes = [
-        {
+    nodes = []
+    for m in manifest:
+        # Real OSM coordinates projected into the basemap viewBox; keep the
+        # curated position as a fallback for places without a coordinate.
+        xy = place_xy("positions", m["id"]) or (
+            positions[m["id"]]["x"],
+            positions[m["id"]]["y"],
+        )
+        nodes.append({
             "id": m["id"],
             "name": m.get("name", ""),
             "nameJa": m.get("nameJa", ""),
-            "x": positions[m["id"]]["x"],
-            "y": positions[m["id"]]["y"],
+            "x": xy[0],
+            "y": xy[1],
             "objectCount": object_counts.get(m["id"], 0),
-        }
-        for m in manifest
-    ]
+        })
+
+    landmarks = []
+    for lm in source.get("landmarks", []):
+        xy = place_xy("landmarks", lm["id"]) or (lm["x"], lm["y"])
+        item = dict(lm)
+        item["x"], item["y"] = xy
+        landmarks.append(item)
 
     edge_pairs: set[tuple[str, str]] = set()
     vocab: list[dict] = []
@@ -336,21 +302,12 @@ def write_map_data(manifest: list[dict], scene_paths: list[Path]) -> None:
                 "name": "Roji Places minimap",
                 "nodeCount": len(nodes),
                 "edgeCount": len(edges),
-                "landmarkCount": len(source.get("landmarks", [])),
-                "blockCount": len(blocks),
+                "landmarkCount": len(landmarks),
+                "basemap": "/maps/tokyo-base.svg",
             },
             "nodes": nodes,
             "edges": edges,
-            "districts": source.get("districts", []),
-            "parks": source.get("parks", []),
-            "bridges": source.get("bridges", []),
-            "transit": source.get("transit", []),
-            "landmarks": source.get("landmarks", []),
-            "river": source.get("river", []),
-            "rail": source.get("rail", []),
-            "roads": source.get("roads", []),
-            "minorRoads": minor_roads,
-            "blocks": blocks,
+            "landmarks": landmarks,
         }),
         ("vocab-index.json", {
             "metadata": {"name": "Roji Places vocabulary index", "count": len(vocab)},
@@ -362,7 +319,7 @@ def write_map_data(manifest: list[dict], scene_paths: list[Path]) -> None:
         )
     print(
         f"map.json: {len(nodes)} places, {len(edges)} connections, "
-        f"{len(source.get('landmarks', []))} landmarks, {len(blocks)} blocks"
+        f"{len(landmarks)} landmarks (real OSM coordinates)"
     )
     print(f"vocab-index.json: {len(vocab)} words")
 

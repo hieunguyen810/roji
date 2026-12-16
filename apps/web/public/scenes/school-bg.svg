@@ -1,84 +1,147 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a Japanese classroom with rows of desks, a blackboard, a wall clock, and windows onto the schoolyard">
-  <style>.ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; } .thin { stroke: #2b2320; stroke-width: 1.3; }</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Flat illustration of a Japanese classroom with a large window, wall clock, blackboard, teacher's desk, student desks and stationery">
+  <style>
+    .ink { stroke: #2b2320; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+    .thin { stroke: #2b2320; stroke-width: 1.3; stroke-linejoin: round; stroke-linecap: round; }
+    .hair { stroke: #2b2320; stroke-width: 0.9; stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+
+  <!-- backdrop: wall, ceiling, floor -->
   <rect width="960" height="540" fill="#fff8ee"/>
-  <rect y="0" width="960" height="60" fill="#d8d2c8"/>
-  <g fill="#fff8ee" class="thin"><rect x="240" y="10" width="180" height="26"/><rect x="540" y="10" width="180" height="26"/></g>
-  <rect y="310" width="960" height="230" fill="#e3dbcd"/>
-  <g class="thin" fill="none" opacity="0.4"><path d="M0 380 H960 M0 460 H960"/></g>
+  <rect width="960" height="56" fill="#d8d2c8"/>
+  <rect y="310" width="960" height="230" fill="#d8d2c8"/>
+  <rect y="303" width="960" height="8" fill="#9c6a42"/>
+  <g fill="#fff8ee" class="thin">
+    <rect x="90" y="18" width="170" height="10" rx="3"/>
+    <rect x="690" y="18" width="170" height="10" rx="3"/>
+  </g>
+  <rect x="856" y="12" width="52" height="18" rx="3" fill="#8f8a80" class="thin"/>
+  <circle cx="868" cy="21" r="2" fill="#2b2320"/><circle cx="880" cy="21" r="2" fill="#2b2320"/><circle cx="892" cy="21" r="2" fill="#2b2320"/>
+  <path d="M0 374 H960 M0 436 H960 M0 498 H960 M160 310 L110 540 M480 310 V540 M800 310 L850 540" class="hair" fill="none"/>
 
-  <!-- ceiling fluorescent strips and speaker box -->
-  <g fill="#fff8ee" class="thin"><rect x="60" y="66" width="180" height="8"/><rect x="330" y="66" width="180" height="8"/></g>
-  <rect x="860" y="36" width="60" height="20" rx="3" fill="#8f8a80" class="thin"/>
-  <g fill="#2b2320"><circle cx="875" cy="46" r="3"/><circle cx="890" cy="46" r="3"/><circle cx="905" cy="46" r="3"/></g>
-
-  <!-- schoolyard view through the window -->
-  <g id="window" data-bbox="20,50,470,250">
-    <rect x="20" y="50" width="470" height="250" fill="#cfe3ef" class="ink"/>
-    <g fill="#4f8a5b" opacity="0.5"><rect x="20" y="240" width="470" height="60"/></g>
-    <g fill="#4f8a5b" class="thin"><circle cx="90" cy="210" r="34"/><circle cx="400" cy="205" r="30"/></g>
-    <g fill="#8f5f3d" class="thin"><rect x="84" y="235" width="12" height="40"/><rect x="394" y="232" width="12" height="40"/></g>
-    <g class="thin" fill="none"><path d="M176 50 V300 M330 50 V300 M20 175 H490"/></g>
-    <g fill="#4f8a5b" opacity="0.5"><rect x="30" y="240" width="140" height="55"/><rect x="190" y="240" width="130" height="55"/></g>
+  <!-- interactive objects, back to front -->
+  <g id="window" data-bbox="30,76,300,224">
+    <rect x="30" y="76" width="300" height="220" fill="#cfe3ef" class="ink"/>
+    <ellipse cx="250" cy="112" rx="30" ry="12" fill="#fff8ee"/>
+    <g fill="#77a482">
+      <circle cx="92" cy="214" r="36"/><circle cx="252" cy="208" r="32"/>
+    </g>
+    <g fill="#4f8a5b">
+      <circle cx="70" cy="222" r="18"/><circle cx="112" cy="224" r="16"/>
+      <circle cx="232" cy="214" r="16"/><circle cx="272" cy="216" r="14"/>
+    </g>
+    <g class="thin">
+      <rect x="86" y="234" width="12" height="44" fill="#9c6a42"/>
+      <rect x="246" y="230" width="12" height="48" fill="#9c6a42"/>
+    </g>
+    <rect x="30" y="266" width="300" height="30" fill="#77a482"/>
+    <rect x="30" y="282" width="300" height="14" fill="#dcaa7f" class="thin"/>
+    <path d="M130 76 V296 M230 76 V296 M30 184 H330" class="thin" fill="none"/>
+    <rect x="24" y="294" width="312" height="8" fill="#9c6a42" class="thin"/>
   </g>
 
-  <!-- wall clock (時計) -->
-  <g id="clock" data-bbox="600,58,60,36">
-    <rect x="600" y="58" width="60" height="36" rx="4" fill="#fff8ee" class="ink"/>
-    <circle cx="630" cy="76" r="12" fill="none" class="thin"/>
-    <path d="M630 76 V68 M630 76 L637 80" class="thin" fill="none"/>
+  <g id="clock" data-bbox="364,82,56,56">
+    <circle cx="392" cy="110" r="26" fill="#fff8ee" class="ink"/>
+    <circle cx="392" cy="110" r="20" fill="none" class="thin"/>
+    <path d="M392 110 V94 M392 110 L404 116" class="thin" fill="none"/>
+    <circle cx="392" cy="110" r="2.5" fill="#2b2320"/>
+    <g class="hair" fill="none">
+      <path d="M392 92 V96 M410 110 H406 M392 128 V124 M374 110 H378"/>
+    </g>
   </g>
 
-  <!-- blackboard and tray -->
-  <g id="blackboard" data-bbox="500,95,450,205">
-    <rect x="500" y="95" width="450" height="205" rx="4" fill="#3f5a52" class="ink"/>
-    <path d="M530 140 H800 M530 180 H740" stroke="#fff8ee" stroke-width="3" opacity="0.7"/>
-    <rect x="500" y="292" width="450" height="10" fill="#c08a5e" class="thin"/>
+  <g id="blackboard" data-bbox="518,82,414,204">
+    <rect x="520" y="84" width="410" height="200" rx="3" fill="#9c6a42" class="ink"/>
+    <rect x="528" y="92" width="394" height="176" fill="#3d6e48" class="thin"/>
+    <g fill="none" stroke="#fff8ee" stroke-width="3" stroke-linecap="round">
+      <path d="M548 124 H696 M548 150 H658 M548 176 H716"/>
+      <circle cx="812" cy="140" r="22"/>
+      <path d="M790 140 H834 M812 118 V162"/>
+    </g>
+    <rect x="520" y="268" width="410" height="16" fill="#c08a5e" class="thin"/>
+    <rect x="528" y="268" width="394" height="4" fill="#dcaa7f"/>
   </g>
 
-  <g id="teachers-desk" data-bbox="430,285,390,65">
-    <rect x="430" y="285" width="390" height="65" rx="4" fill="#c08a5e" class="ink"/>
-    <path d="M450 350 V385 M800 350 V385" class="thin" fill="none"/>
-  </g>
-  <g id="chalk" data-bbox="400,275,60,10"><rect x="400" y="275" width="60" height="10" rx="3" fill="#fff8ee" class="thin"/></g>
-  <g id="eraser" data-bbox="470,280,25,10"><rect x="470" y="280" width="25" height="10" rx="2" fill="#4f46e5" class="thin"/></g>
-
-  <!-- ruler (定規) on the teacher's desk -->
-  <g id="ruler" data-bbox="600,292,96,18">
-    <rect x="600" y="292" width="96" height="18" fill="#efc04a" class="thin"/>
-    <path d="M610 292 V300 M622 292 V302 M634 292 V300 M646 292 V302 M658 292 V300 M670 292 V302 M682 292 V300" class="thin" fill="none"/>
+  <g id="chalk" data-bbox="546,286,48,14">
+    <rect x="548" y="288" width="44" height="10" rx="3" fill="#fff8ee" class="thin"/>
+    <rect x="588" y="289" width="5" height="8" fill="#dcaa7f" class="hair"/>
   </g>
 
-  <!-- student desks: two rows -->
-  <g id="desk" data-bbox="120,350,180,50">
-    <path d="M120 350 H300 L320 400 H140 Z" fill="#efc04a" class="ink"/>
-    <path d="M140 400 V440 M300 400 V440" class="thin" fill="none"/>
-  </g>
-  <g id="textbook" data-bbox="140,345,60,12"><rect x="140" y="345" width="60" height="12" fill="#d1495b" class="thin"/></g>
-  <g id="notebook" data-bbox="250,350,70,15"><rect x="250" y="350" width="70" height="15" fill="#fff8ee" class="thin"/></g>
-  <g id="pencil" data-bbox="330,350,60,8"><rect x="330" y="350" width="60" height="8" fill="#4f46e5" class="thin"/></g>
-
-  <!-- other student desks (decorative) -->
-  <g class="thin" fill="#efc04a" opacity="0.9">
-    <path d="M420 370 H620 L650 420 H450 Z"/><path d="M680 370 H880 L910 420 H710 Z"/>
-    <path d="M450 420 V460 M650 420 V460 M710 420 V460 M910 420 V460" fill="none"/>
-  </g>
-  <g class="thin" fill="#efc04a" opacity="0.8">
-    <path d="M40 430 H200 L220 480 H60 Z"/><path d="M250 430 H410 L430 480 H270 Z"/>
-    <path d="M70 480 V520 M210 480 V520 M280 480 V520 M420 480 V520" fill="none"/>
-  </g>
-  <g class="thin" fill="#fff8ee"><rect x="90" y="402" width="40" height="8"/><rect x="290" y="402" width="40" height="8"/></g>
-
-  <!-- school bag (鞄) hung by a desk -->
-  <g id="bag" data-bbox="20,400,70,60">
-    <rect x="22" y="410" width="66" height="50" rx="10" fill="#4f46e5" class="ink"/>
-    <path d="M40 410 V400 H70 V410" fill="none" class="ink"/>
-    <rect x="34" y="428" width="42" height="14" rx="3" fill="#6fa8c7" class="thin"/>
+  <g id="eraser" data-bbox="604,286,32,16">
+    <rect x="606" y="288" width="28" height="12" rx="2" fill="#4f46e5" class="thin"/>
+    <rect x="612" y="288" width="8" height="12" fill="#cfe3ef" class="hair"/>
   </g>
 
-  <!-- broom in the corner (decorative) -->
-  <g class="thin" fill="none"><path d="M930 300 V470"/></g>
-  <path d="M918 470 H944 L940 500 H922 Z" fill="#c08a5e" class="thin"/>
+  <g id="ruler" data-bbox="648,286,96,18">
+    <rect x="650" y="288" width="92" height="14" fill="#efc04a" class="thin"/>
+    <path d="M660 288 V294 M672 288 V296 M684 288 V294 M696 288 V296 M708 288 V294 M720 288 V296 M732 288 V294" class="hair" fill="none"/>
+  </g>
 
-  <!-- corridor door (decorative) -->
-  <rect x="880" y="180" width="50" height="130" fill="#c08a5e" class="thin"/>
+  <g id="teachers-desk" data-bbox="554,310,344,64">
+    <rect x="556" y="312" width="340" height="16" rx="2" fill="#c08a5e" class="ink"/>
+    <rect x="564" y="328" width="324" height="28" fill="#9c6a42" class="thin"/>
+    <rect x="572" y="356" width="12" height="16" fill="#6e6a62" class="thin"/>
+    <rect x="868" y="356" width="12" height="16" fill="#6e6a62" class="thin"/>
+    <rect x="580" y="332" width="60" height="18" fill="#dcaa7f" class="thin"/>
+    <rect x="600" y="339" width="20" height="4" fill="#2b2320" class="hair"/>
+  </g>
+
+  <!-- decorative back-row desks with stationery resting on them -->
+  <g class="thin">
+    <path d="M120 360 L290 360 L306 382 L136 382 Z" fill="#c08a5e"/>
+    <path d="M310 360 L480 360 L496 382 L326 382 Z" fill="#c08a5e"/>
+    <rect x="136" y="382" width="156" height="12" fill="#9c6a42"/>
+    <rect x="326" y="382" width="156" height="12" fill="#9c6a42"/>
+    <path d="M146 394 V412 M278 394 V412 M336 394 V412 M468 394 V412" fill="none"/>
+  </g>
+
+  <g id="textbook" data-bbox="132,340,68,20">
+    <rect x="134" y="342" width="66" height="16" fill="#d1495b" class="thin"/>
+    <rect x="134" y="342" width="8" height="16" fill="#9c6a42" class="hair"/>
+    <rect x="144" y="346" width="52" height="8" fill="#fff8ee" class="hair"/>
+  </g>
+
+  <g id="notebook" data-bbox="210,338,72,22">
+    <rect x="212" y="340" width="68" height="18" rx="2" fill="#fff8ee" class="thin"/>
+    <rect x="212" y="340" width="68" height="6" fill="#4f46e5" class="thin"/>
+    <path d="M218 352 H274 M218 356 H266" class="hair" fill="none"/>
+  </g>
+
+  <g id="pencil" data-bbox="330,348,72,12">
+    <path d="M338 350 L392 350 L392 358 L338 358 Z" fill="#efc04a" class="thin"/>
+    <path d="M330 354 L338 350 L338 358 Z" fill="#dcaa7f" class="thin"/>
+    <rect x="392" y="350" width="8" height="8" fill="#d1495b" class="hair"/>
+    <path d="M338 354 H390" class="hair" fill="none"/>
+  </g>
+
+  <g id="bag" data-bbox="28,378,74,74">
+    <path d="M48 394 V382 H82 V394" fill="none" class="ink"/>
+    <rect x="32" y="394" width="66" height="56" rx="12" fill="#4f46e5" class="ink"/>
+    <path d="M32 414 Q65 432 98 414 L98 394 Q65 408 32 394 Z" fill="#4d87a6" class="thin"/>
+    <rect x="48" y="426" width="34" height="16" rx="3" fill="#6fa8c7" class="thin"/>
+    <path d="M40 450 V458 M90 450 V458" class="hair" fill="none"/>
+  </g>
+
+  <!-- decorative front-row desks -->
+  <g class="thin">
+    <path d="M380 424 L560 424 L578 450 L398 450 Z" fill="#c08a5e"/>
+    <path d="M580 424 L760 424 L778 450 L598 450 Z" fill="#c08a5e"/>
+    <path d="M780 424 L940 424 L956 450 L796 450 Z" fill="#c08a5e"/>
+    <rect x="398" y="450" width="166" height="12" fill="#9c6a42"/>
+    <rect x="598" y="450" width="166" height="12" fill="#9c6a42"/>
+    <rect x="796" y="450" width="148" height="12" fill="#9c6a42"/>
+    <path d="M408 462 V472 M548 462 V472 M608 462 V472 M748 462 V472 M806 462 V472 M938 462 V472" fill="none"/>
+  </g>
+
+  <g id="desk" data-bbox="168,422,192,52">
+    <path d="M170 424 L340 424 L358 450 L188 450 Z" fill="#c08a5e" class="ink"/>
+    <rect x="188" y="450" width="162" height="12" fill="#9c6a42" class="thin"/>
+    <rect x="196" y="462" width="10" height="10" fill="#6e6a62" class="thin"/>
+    <rect x="330" y="462" width="10" height="10" fill="#6e6a62" class="thin"/>
+    <rect x="214" y="430" width="52" height="14" rx="2" fill="#fff8ee" class="hair"/>
+  </g>
+
+  <!-- foreground accents -->
+  <g class="thin" fill="none"><path d="M922 296 V460"/></g>
+  <path d="M910 460 H936 L930 486 H916 Z" fill="#c08a5e" class="thin"/>
+  <path d="M126 496 Q134 486 142 496 Z" fill="#efc04a" class="hair"/>
 </svg>
