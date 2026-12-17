@@ -117,7 +117,7 @@ async def scene_npc(body: NpcRequest, db=Depends(get_db)):
         raise HTTPException(
             status_code=429,
             detail={"reason": str(e), "usage": await get_usage()},
-        )
+        ) from e
 
     try:
         raw = await provider.chat(messages, model=body.model, options={"format": "json"})
@@ -127,8 +127,8 @@ async def scene_npc(body: NpcRequest, db=Depends(get_db)):
             raise HTTPException(
                 status_code=400,
                 detail={"error": "model_not_found", "available": e.available},
-            )
-        raise HTTPException(status_code=status, detail=e.kind)
+            ) from e
+        raise HTTPException(status_code=status, detail=e.kind) from e
 
     data = parse_json(raw)
     reply_ja = data.get("reply_ja") or raw
@@ -178,7 +178,9 @@ async def scene_errands(body: ErrandsRequest):
         except Exception:
             pass
 
-    system = errands_system_prompt(scene_name, body.count, body.level, body.discovered_words, body.instruction)
+    system = errands_system_prompt(
+        scene_name, body.count, body.level, body.discovered_words, body.instruction
+    )
     messages = [
         {"role": "system", "content": system},
         {"role": "user", "content": f"Generate {body.count} errands now."},
@@ -191,7 +193,7 @@ async def scene_errands(body: ErrandsRequest):
         raise HTTPException(
             status_code=429,
             detail={"reason": str(e), "usage": await get_usage()},
-        )
+        ) from e
 
     try:
         raw = await provider.chat(messages, model=body.model, options={"format": "json"})
@@ -201,8 +203,8 @@ async def scene_errands(body: ErrandsRequest):
             raise HTTPException(
                 status_code=400,
                 detail={"error": "model_not_found", "available": e.available},
-            )
-        raise HTTPException(status_code=status, detail=e.kind)
+            ) from e
+        raise HTTPException(status_code=status, detail=e.kind) from e
 
     data = parse_json(raw)
     raw_errands = data.get("errands", [])
@@ -210,7 +212,9 @@ async def scene_errands(body: ErrandsRequest):
     for e in raw_errands:
         lines = []
         for d in e.get("dialogue", []) or []:
-            lines.append(ErrandLine(speaker=d.get("speaker", ""), ja=d.get("ja", ""), en=d.get("en")))
+            lines.append(
+                ErrandLine(speaker=d.get("speaker", ""), ja=d.get("ja", ""), en=d.get("en"))
+            )
         errands.append(Errand(text=e.get("text", ""), dialogue=lines))
 
     payload = {"errands": [er.model_dump() for er in errands]}

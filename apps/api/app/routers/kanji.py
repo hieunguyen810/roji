@@ -12,7 +12,14 @@ from app.models import Compound, CompoundKanjiMap, Kanji, KanjiSentence, Sentenc
 router = APIRouter(prefix="/kanji", tags=["kanji"])
 
 
-RAW_KANJI_PATH = Path(__file__).resolve().parents[4] / "data" / "raw" / "japanese-language-data" / "core" / "kanji.json"
+RAW_KANJI_PATH = (
+    Path(__file__).resolve().parents[4]
+    / "data"
+    / "raw"
+    / "japanese-language-data"
+    / "core"
+    / "kanji.json"
+)
 _HAN_VIET_CACHE = None
 
 def _han_viet_map() -> dict:
@@ -150,7 +157,14 @@ async def kanji_words(
     # kanji-to-words cross-ref is keyed by JMdict id; join via Word.external_id
     raw = {}
     try:
-        p = Path(__file__).resolve().parents[4] / "data" / "raw" / "japanese-language-data" / "cross-refs" / "kanji-to-words.json"
+        p = (
+            Path(__file__).resolve().parents[4]
+            / "data"
+            / "raw"
+            / "japanese-language-data"
+            / "cross-refs"
+            / "kanji-to-words.json"
+        )
         with open(p, encoding="utf-8") as f:
             raw = json.load(f).get("mapping", {})
     except Exception:

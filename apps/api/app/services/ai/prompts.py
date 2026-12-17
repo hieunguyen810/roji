@@ -39,7 +39,13 @@ def npc_user_content(user_message: str | None, history: list[dict]) -> list[dict
     return msgs
 
 
-def errands_system_prompt(scene_name: str, count: int, level: str, discovered_words: list[str], instruction: str | None = None) -> str:
+def errands_system_prompt(
+    scene_name: str,
+    count: int,
+    level: str,
+    discovered_words: list[str],
+    instruction: str | None = None,
+) -> str:
     extra = f"\nLearner request: {instruction}\n" if instruction else ""
     return (
         f"Generate {count} short learning errands/quests for a learner exploring "
@@ -49,7 +55,8 @@ def errands_system_prompt(scene_name: str, count: int, level: str, discovered_wo
         "Each errand has a 'text' (English instruction) and a 'dialogue' array of "
         "lines with speaker, ja (Japanese), en (English). "
         "Keep Japanese simple and natural. "
-        'Return JSON only: {"errands": [{"text": "...", "dialogue": [{"speaker":"...","ja":"...","en":"..."}]}]}.'
+        'Return JSON only: {"errands": [{"text": "...", '
+        '"dialogue": [{"speaker":"...","ja":"...","en":"..."}]}]}.'
     )
 
 

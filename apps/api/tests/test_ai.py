@@ -1,20 +1,33 @@
 import pytest
 from httpx import ASGITransport, AsyncClient
 
-from app.main import app
 import app.routers.ai as ai_router
+from app.main import app
 from app.services.ai import provider as provider_mod
 
 
 class FakeProvider:
     async def health(self):
-        return {"available": True, "mode": "local", "base": "http://x", "model": "m", "models": ["m"]}
+        return {
+            "available": True,
+            "mode": "local",
+            "base": "http://x",
+            "model": "m",
+            "models": ["m"],
+        }
 
     async def chat(self, messages, *, stream=False, model=None, options=None):
         # echo a deterministic JSON payload
         if "errands" in messages[0]["content"].lower() or "Generate" in messages[-1]["content"]:
-            return '{"errands": [{"text": "Buy milk", "dialogue": [{"speaker": "Clerk", "ja": "いらっしゃいませ", "en": "Welcome"}]}]}'
-        return '{"reply_ja": "こんにちは。", "reply_en": "Hello.", "correction": null, "suggested_words": ["こんにちは"], "follow_up": "元気ですか？"}'
+            return (
+                '{"errands": [{"text": "Buy milk", "dialogue": '
+                '[{"speaker": "Clerk", "ja": "いらっしゃいませ", "en": "Welcome"}]}]}'
+            )
+        return (
+            '{"reply_ja": "こんにちは。", "reply_en": "Hello.", '
+            '"correction": null, "suggested_words": ["こんにちは"], '
+            '"follow_up": "元気ですか？"}'
+        )
 
 
 @pytest.fixture(autouse=True)

@@ -61,7 +61,14 @@ async def grammar_sentences(
 
     raw = {}
     try:
-        p = Path(__file__).resolve().parents[4] / "data" / "raw" / "japanese-language-data" / "cross-refs" / "grammar-to-sentences.json"
+        p = (
+            Path(__file__).resolve().parents[4]
+            / "data"
+            / "raw"
+            / "japanese-language-data"
+            / "cross-refs"
+            / "grammar-to-sentences.json"
+        )
         raw = _json.load(open(p, encoding="utf-8")).get("mapping", {})
     except Exception:
         raw = {}

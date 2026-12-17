@@ -241,18 +241,45 @@ async def geo_search(q: str = Query(..., min_length=1)):
     results: list[dict] = []
     for reg in _load_regions():
         if ql in reg["nameJa"] or ql in reg["nameKana"] or ql in str(reg.get("name", {})).lower():
-            results.append({"type": "region", "id": reg["id"], "labelJa": reg["nameJa"], "regionId": reg["id"]})
+            results.append(
+                {"type": "region", "id": reg["id"], "labelJa": reg["nameJa"], "regionId": reg["id"]}
+            )
     for pref in _load_prefectures():
         if (ql in pref["nameJa"] or ql in pref.get("nameKana", "")
                 or ql in str(pref.get("name", {})).lower() or str(pref["id"]) == q):
-            results.append({"type": "prefecture", "id": pref["id"], "labelJa": pref["nameJa"], "regionId": pref["regionId"]})
+            results.append(
+                {
+                    "type": "prefecture",
+                    "id": pref["id"],
+                    "labelJa": pref["nameJa"],
+                    "regionId": pref["regionId"],
+                }
+            )
     for pt in _load_points():
-        if ql in pt["labelJa"] or ql in pt.get("labelKana", "") or ql in str(pt.get("label", {})).lower():
-            results.append({"type": "point", "id": pt["id"], "labelJa": pt["labelJa"], "prefectureIds": pt.get("prefectureIds", [])})
+        if (
+            ql in pt["labelJa"]
+            or ql in pt.get("labelKana", "")
+            or ql in str(pt.get("label", {})).lower()
+        ):
+            results.append(
+                {
+                    "type": "point",
+                    "id": pt["id"],
+                    "labelJa": pt["labelJa"],
+                    "prefectureIds": pt.get("prefectureIds", []),
+                }
+            )
     for t in _load():
         geo = t.get("geo") or {}
         if geo and (ql in t.get("title_ja", "").lower() or ql in t.get("title_en", "").lower()):
-            results.append({"type": "topic", "id": t["id"], "labelJa": t["title_ja"], "prefectureIds": geo.get("prefectureIds", [])})
+            results.append(
+                {
+                    "type": "topic",
+                    "id": t["id"],
+                    "labelJa": t["title_ja"],
+                    "prefectureIds": geo.get("prefectureIds", []),
+                }
+            )
     return {"total": len(results), "items": results[:50]}
 
 

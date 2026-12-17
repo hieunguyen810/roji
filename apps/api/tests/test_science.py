@@ -21,7 +21,9 @@ async def test_science_units_filters() -> None:
     async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:
         all_units = (await client.get("/api/v1/explore/science/units")).json()
         g5 = (await client.get("/api/v1/explore/science/units", params={"grade": "小学5年"})).json()
-        physics = (await client.get("/api/v1/explore/science/units", params={"field": "物理"})).json()
+        physics = (
+            await client.get("/api/v1/explore/science/units", params={"field": "物理"})
+        ).json()
     assert all_units["total"] == 12
     assert g5["total"] == 6
     assert all(u["grade"] == "小学5年" for u in g5["items"])

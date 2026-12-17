@@ -5,9 +5,9 @@ Revises:
 Create Date: 2026-11-14 00:00:00.000000
 
 """
-from alembic import op
 import sqlalchemy as sa
 
+from alembic import op
 
 # revision identifiers, used by Alembic.
 revision = '001_add_compound_kanji_map'

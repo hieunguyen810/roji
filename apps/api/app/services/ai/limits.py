@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import json
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 from app.core.cache import redis_client
 from app.core.config import settings
@@ -12,7 +12,7 @@ _MEMORY: dict[str, dict] = {}
 
 
 def _today() -> str:
-    return datetime.now(timezone.utc).date().isoformat()
+    return datetime.now(UTC).date().isoformat()
 
 
 def _empty() -> dict:

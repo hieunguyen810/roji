@@ -20,7 +20,7 @@ async def tokenize(body: TextIn):
     try:
         import fugashi
     except ImportError:
-        raise HTTPException(status_code=501, detail="fugashi not installed")
+        raise HTTPException(status_code=501, detail="fugashi not installed") from None
     tagger = fugashi.Tagger()
     out = []
     for word in tagger(body.text):
@@ -44,7 +44,7 @@ async def furigana(body: TextIn, db: AsyncSession = Depends(get_db)):
     try:
         import fugashi
     except ImportError:
-        raise HTTPException(status_code=501, detail="fugashi not installed")
+        raise HTTPException(status_code=501, detail="fugashi not installed") from None
     tagger = fugashi.Tagger()
     segments = []
     for word in tagger(body.text):

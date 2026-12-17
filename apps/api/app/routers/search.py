@@ -28,12 +28,20 @@ async def global_search(
         select(Word).where(Word.text.contains(q) | Word.reading.contains(q)).limit(limit)
     )
     results["words"] = [
-        {"id": w.id, "text": w.text, "reading": w.reading, "meanings": json.loads(w.meanings or "[]"), "jlpt": w.jlpt}
+        {
+            "id": w.id,
+            "text": w.text,
+            "reading": w.reading,
+            "meanings": json.loads(w.meanings or "[]"),
+            "jlpt": w.jlpt,
+        }
         for w in wres.scalars().all()
     ]
 
     gres = await db.execute(
-        select(Grammar).where(Grammar.pattern.contains(q) | Grammar.meaning_en.contains(q)).limit(limit)
+        select(Grammar)
+        .where(Grammar.pattern.contains(q) | Grammar.meaning_en.contains(q))
+        .limit(limit)
     )
     results["grammar"] = [
         {"id": g.pattern_id, "pattern": g.pattern, "meaning_en": g.meaning_en, "level": g.level}
@@ -41,10 +49,17 @@ async def global_search(
     ]
 
     eres = await db.execute(
-        select(Expression).where(Expression.text.contains(q) | Expression.reading.contains(q)).limit(limit)
+        select(Expression)
+        .where(Expression.text.contains(q) | Expression.reading.contains(q))
+        .limit(limit)
     )
     results["expressions"] = [
-        {"text": e.text, "reading": e.reading, "meanings": json.loads(e.meanings or "[]"), "jlpt": e.jlpt}
+        {
+            "text": e.text,
+            "reading": e.reading,
+            "meanings": json.loads(e.meanings or "[]"),
+            "jlpt": e.jlpt,
+        }
         for e in eres.scalars().all()
     ]
 

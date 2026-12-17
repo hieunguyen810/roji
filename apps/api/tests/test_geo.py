@@ -99,7 +99,9 @@ async def test_history_era_not_found() -> None:
 @pytest.mark.asyncio
 async def test_topics_have_geo_and_grade() -> None:
     async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:
-        res = await client.get("/api/v1/explore/topics", params={"category": "geography", "limit": 50})
+        res = await client.get(
+            "/api/v1/explore/topics", params={"category": "geography", "limit": 50}
+        )
     assert res.status_code == 200
     items = res.json()["items"]
     assert len(items) == 10

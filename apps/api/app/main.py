@@ -11,11 +11,11 @@ from app.core.db import init_db
 from app.routers import (
     ai,
     compounds,
-    expressions,
     explore,
+    expressions,
     grammar,
-    kanji,
     kana,
+    kanji,
     learning,
     nlp,
     radicals,

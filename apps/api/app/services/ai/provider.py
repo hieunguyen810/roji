@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import json
-from typing import AsyncIterator
+from collections.abc import AsyncIterator
 
 import httpx
 
@@ -53,7 +53,7 @@ class OllamaProvider:
         self._timeout = settings.OLLAMA_TIMEOUT_SECONDS
 
     async def health(self) -> dict:
-        for base, key in _candidate_bases():
+        for base, _key in _candidate_bases():
             try:
                 async with httpx.AsyncClient(timeout=5.0) as client:
                     r = await client.get(f"{base}/api/version")
@@ -127,7 +127,12 @@ class OllamaProvider:
                 if stream:
                     return self._stream_chat(base, key, model, messages, opts)
                 return await self._chat_nonstream(base, key, model, messages, opts)
-            except (httpx.ConnectError, httpx.ConnectTimeout, httpx.ReadTimeout, httpx.TimeoutException) as e:
+            except (
+                httpx.ConnectError,
+                httpx.ConnectTimeout,
+                httpx.ReadTimeout,
+                httpx.TimeoutException,
+            ) as e:
                 last_err = e
                 continue
             except AIProviderError:
@@ -152,9 +157,9 @@ class OllamaProvider:
                     headers=self._headers(key),
                 )
         except httpx.TimeoutException as e:
-            raise AIProviderError("timeout", str(e))
+            raise AIProviderError("timeout", str(e)) from e
         except httpx.HTTPError as e:
-            raise AIProviderError("unavailable", str(e))
+            raise AIProviderError("unavailable", str(e)) from e
 
         if r.status_code == 404:
             raise AIProviderError("model_not_found", r.text, await self._safe_models(base))
@@ -163,7 +168,7 @@ class OllamaProvider:
         try:
             data = r.json()
         except Exception as e:
-            raise AIProviderError("unknown", str(e))
+            raise AIProviderError("unknown", str(e)) from e
         msg = data.get("message", {}).get("content")
         if msg is None:
             raise AIProviderError("unknown", "empty response")
@@ -190,10 +195,15 @@ class OllamaProvider:
                         headers=self._headers(key),
                     ) as response:
                         if response.status_code == 404:
-                            raise AIProviderError("model_not_found", await response.aread().decode(errors="ignore"))
+                            raise AIProviderError(
+                                "model_not_found", await response.aread().decode(errors="ignore")
+                            )
                         if response.status_code >= 400:
                             body = await response.aread()
-                            raise AIProviderError("unknown", f"HTTP {response.status_code}: {body.decode(errors='ignore')}")
+                            raise AIProviderError(
+                                "unknown",
+                                f"HTTP {response.status_code}: {body.decode(errors='ignore')}",
+                            )
                         async for line in response.aiter_lines():
                             if not line.strip():
                                 continue
@@ -207,9 +217,9 @@ class OllamaProvider:
                             if obj.get("done"):
                                 break
             except httpx.TimeoutException as e:
-                raise AIProviderError("timeout", str(e))
+                raise AIProviderError("timeout", str(e)) from e
             except httpx.HTTPError as e:
-                raise AIProviderError("unavailable", str(e))
+                raise AIProviderError("unavailable", str(e)) from e
 
         return gen()
 
