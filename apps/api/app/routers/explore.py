@@ -85,10 +85,29 @@ async def topics_meta():
     return payload.get("metadata", {})
 
 
+def _gallery_haystack(g: dict) -> str:
+    parts: list[str] = [
+        g.get("title_ja") or "",
+        g.get("title_yomi") or "",
+        g.get("description_ja") or "",
+        g.get("reading_hiragana") or "",
+        g.get("romaji") or "",
+        g.get("database") or "",
+    ]
+    for field in ("contributor", "location", "temporal"):
+        value = g.get(field)
+        if isinstance(value, list):
+            parts.extend(str(v) for v in value)
+        elif value:
+            parts.append(str(value))
+    return " ".join(parts).lower()
+
+
 @router.get("/gallery")
 async def list_gallery(
     category: str | None = Query(None),
     q: str | None = Query(None),
+    prefecture: int | None = Query(None),
     full: bool = Query(False),
     limit: int = Query(20, ge=1, le=200),
     offset: int = Query(0, ge=0),
@@ -96,15 +115,15 @@ async def list_gallery(
     items = _load_gallery()
     if category:
         items = [g for g in items if (g.get("category") or "").lower() == category.lower()]
-    if q:
-        ql = q.lower()
+    if prefecture is not None:
         items = [
             g
             for g in items
-            if ql in (g.get("title_ja") or "").lower()
-            or ql in (g.get("description_ja") or "").lower()
-            or ql in (str(g.get("contributor") or "")).lower()
+            if prefecture in ((g.get("geo") or {}).get("prefectureIds") or [])
         ]
+    if q:
+        ql = q.lower()
+        items = [g for g in items if ql in _gallery_haystack(g)]
     total = len(items)
     page = items[offset : offset + limit]
     if not full:

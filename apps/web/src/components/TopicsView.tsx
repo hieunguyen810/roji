@@ -50,7 +50,11 @@ const LEVEL_META: Record<string, string> = {
   N1: "bg-rose-100 text-rose-800 dark:bg-rose-900/40 dark:text-rose-200",
 };
 
-export default function TopicsView() {
+type Props = {
+  onSelectGallery?: (id: string) => void;
+};
+
+export default function TopicsView({ onSelectGallery }: Props = {}) {
   const [category, setCategory] = useState("all");
   const [level, setLevel] = useState<string>("");
   const [q, setQ] = useState("");
@@ -268,9 +272,13 @@ export default function TopicsView() {
         </div>
       )}
 
-      {category === "history" && <HistoryTimeline onSelectTopic={selectTopic} />}
+      {category === "history" && (
+        <HistoryTimeline onSelectTopic={selectTopic} onSelectGallery={onSelectGallery} />
+      )}
 
-      {category === "geography" && <JapanMap onSelectTopic={selectTopic} />}
+      {category === "geography" && (
+        <JapanMap onSelectTopic={selectTopic} onSelectGallery={onSelectGallery} />
+      )}
 
       {category === "science" && <ScienceView />}
 

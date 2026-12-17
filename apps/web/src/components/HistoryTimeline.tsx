@@ -59,6 +59,7 @@ const STRINGS = {
   translation: { ja: "訳", en: "Translation", vi: "Bản dịch" },
   terms: { ja: "言葉", en: "Key terms", vi: "Từ khóa" },
   source: { ja: "資料を見る ↗", en: "View source ↗", vi: "Xem nguồn ↗" },
+  openInGallery: { ja: "ギャラリーで開く →", en: "Open in gallery →", vi: "Mở trong thư viện →" },
   jump: { ja: "一覧で見る ↓", en: "Show in list ↓", vi: "Xem trong danh sách ↓" },
   play: { ja: "読み上げ", en: "Read aloud", vi: "Đọc to" },
   loading: { ja: "時代を読み込み中…", en: "Loading eras…", vi: "Đang tải các thời kỳ…" },
@@ -75,9 +76,10 @@ const LANG_LABEL: Record<Lang, string> = { ja: "日", en: "EN", vi: "VI" };
 
 type Props = {
   onSelectTopic?: (id: string) => void;
+  onSelectGallery?: (id: string) => void;
 };
 
-export default function HistoryTimeline({ onSelectTopic }: Props) {
+export default function HistoryTimeline({ onSelectTopic, onSelectGallery }: Props) {
   const [eras, setEras] = useState<Era[]>([]);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [detail, setDetail] = useState<EraDetail | null>(null);
@@ -341,11 +343,23 @@ export default function HistoryTimeline({ onSelectTopic }: Props) {
                         {g.descriptionJa && (
                           <p className="mt-1 line-clamp-3 text-xs text-[rgb(var(--color-fg-muted))]">{g.descriptionJa}</p>
                         )}
-                        {g.linkUrl && (
-                          <a href={g.linkUrl} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-[11px] font-semibold text-[rgb(var(--color-brand))] hover:underline">
-                            {s("source", lang)}
-                          </a>
-                        )}
+                        <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
+                          {onSelectGallery && (
+                            <button
+                              type="button"
+                              onClick={() => onSelectGallery(g.id)}
+                              className="text-[11px] font-semibold text-[rgb(var(--color-brand))] hover:underline"
+                            >
+                              {s("openInGallery", lang)}
+                              <span className="sr-only">: {g.titleJa}</span>
+                            </button>
+                          )}
+                          {g.linkUrl && (
+                            <a href={g.linkUrl} target="_blank" rel="noopener noreferrer" className="text-[11px] font-semibold text-[rgb(var(--color-brand))] hover:underline">
+                              {s("source", lang)}
+                            </a>
+                          )}
+                        </div>
                       </div>
                     </article>
                   ))}
