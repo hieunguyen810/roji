@@ -19,4 +19,8 @@ extend-immutable-calls = ["fastapi.Depends"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+# `pytest` (unlike `python -m pytest`) does not put cwd on sys.path,
+# so `app` would not be importable without this.
+pythonpath = ["."]
 testpaths = ["tests"]
