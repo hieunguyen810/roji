@@ -39,7 +39,7 @@ The geography category of `/explore` is map-first. These files power it:
 |---|---|
 | `japan-regions.json` | 8 regions with Japanese names, English names/descriptions, colors, prefecture ids |
 | `japan-prefectures.json` | 47 prefectures with simplified SVG paths (`viewBox: 0 0 900 960`), English proper names (`Kyoto Prefecture`, `Tokyo Metropolis`) and capitals, English descriptions, area, approximate population, climate zone, and 地形/気候/名産 facts in ja/en/vi |
-| `geo-points.json` | 17 landmarks with WGS84 coordinates, layer tags, and links to topics/gallery items |
+| `geo-points.json` | 21 landmarks with WGS84 coordinates, layer tags, and links to topics/gallery items |
 | `geo-links.json` | Cross-reference index: prefecture/region/layer -> topic, gallery, and place ids |
 | `history-eras.json` | 13 chronological eras (縄文 → 戦後) with proper English names (`Jomon Period`, `Meiji Era`), years, English summaries/descriptions, key events, and linked topic/gallery ids |
 | `science-units.json` | 12 elementary 理科 inquiry units (6 per grade), grouped by 学年 and 分野, each with a 問い, 用語, 観察・実験 steps, a diagram id, and 確認問題 |

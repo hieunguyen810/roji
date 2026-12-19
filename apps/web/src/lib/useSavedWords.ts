@@ -57,5 +57,5 @@ export function useSavedWords() {
 
   const clear = useCallback(() => setSaved([]), []);
 
-  return { saved, isSaved, toggle, remove, clear };
+  return { saved, isSaved, toggle, remove, clear, loaded };
 }

@@ -59,7 +59,7 @@ ERAS = [
      [("仏教の伝来", "Introduction of Buddhism", "Phật giáo du nhập"),
       ("聖徳太子", "Prince Shotoku", "Thái tử Shōtoku"),
       ("律令制", "Ritsuryo system", "Chế độ luật lệnh")],
-     [], []),
+     ["EX-HIST-00011"], []),
 
     ("nara", "奈良時代", "ならじだい", "Nara Period", "Thời Nara",
      "古代", "710年〜794年", "710–794", "#9db6a0",
@@ -69,7 +69,7 @@ ERAS = [
      [("平城京", "Heijo-kyo capital", "Kinh đô Heijō-kyō"),
       ("遣唐使", "Envoys to Tang China", "Sứ giả sang nhà Đường"),
       ("万葉集", "Man'yoshu anthology", "Tập thơ Man'yōshū")],
-     [], []),
+     ["EX-HIST-00012"], []),
 
     ("heian", "平安時代", "へいあんじだい", "Heian Period", "Thời Heian",
      "古代", "794年〜1185年", "794–1185", "#c58fb5",
@@ -79,7 +79,7 @@ ERAS = [
      [("平安京", "Heian-kyo (Kyoto)", "Kinh đô Heian-kyō"),
       ("和歌と物語", "Waka and tales", "Thơ waka và truyện kể"),
       ("貴族文化", "Aristocratic culture", "Văn hóa quý tộc")],
-     ["EX-HIST-00004"], []),
+     ["EX-HIST-00004", "EX-HIST-00016"], []),
 
     ("kamakura", "鎌倉時代", "かまくらじだい", "Kamakura Period", "Thời Kamakura",
      "中世", "1185年〜1333年", "1185–1333", "#d09a7a",
@@ -99,7 +99,7 @@ ERAS = [
      [("禅と枯山水", "Zen and dry gardens", "Thiền và vườn khô"),
       ("戦国時代", "Sengoku (warring states)", "Thời Chiến Quốc"),
       ("商業と都市", "Commerce and cities", "Thương mại và đô thị")],
-     ["EX-HIST-00006"], ["JP-cobas-66131", "JP-cobas-155416",
+     ["EX-HIST-00006", "EX-HIST-00013"], ["JP-cobas-66131", "JP-cobas-155416",
                             "JP-cb1-96a73f8e_9f7c_46ff_aa89_a2236d2f34fc",
                             "JP-cb1-fcbc06fd_46da_4594_a810_35dc8f8bfe5b"]),
 
@@ -132,7 +132,7 @@ ERAS = [
       "Phong trào dân chủ phát triển; đời sống đô thị thay đổi."),
      [("大正デモクラシー", "Taisho Democracy", "Dân chủ Taishō"),
       ("都市文化", "Urban culture", "Văn hóa đô thị")],
-     [], []),
+     ["EX-HIST-00014", "EX-HIST-00015"], []),
 
     ("wwii", "第二次世界大戦", "だいにじせかいたいせん", "World War II", "Chiến tranh thế giới thứ hai",
      "近代", "1931年〜1945年", "1931–1945", "#b58a8a",
@@ -152,7 +152,7 @@ ERAS = [
      [("復興", "Reconstruction", "Tái thiết"),
       ("高度経済成長", "High economic growth", "Tăng trưởng kinh tế cao"),
       ("新幹線", "Shinkansen", "Đường sắt cao tốc")],
-     ["EX-HIST-00010"], []),
+     ["EX-HIST-00010", "EX-HIST-00017", "EX-HIST-00018", "EX-HIST-00019", "EX-HIST-00020"], []),
 ]
 
 

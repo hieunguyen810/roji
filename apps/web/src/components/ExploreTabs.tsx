@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import Link from "next/link";
 import ExploreView from "@/components/ExploreView";
 import TopicsView from "@/components/TopicsView";
 import GalleryView from "@/components/GalleryView";
@@ -44,9 +45,15 @@ export default function ExploreTabs() {
     { id: "gallery", label: "Gallery", icon: "🖼️" },
   ];
 
+  // Places is the immersive stage: no in-flow chrome, the scene HUD
+  // (in ExploreView) carries mode switching via onSwitchTab.
+  if (mode === "places") {
+    return <ExploreView onSwitchTab={(t) => setMode(t)} />;
+  }
+
   return (
-    <div className="space-y-4">
-      <div className="flex flex-wrap gap-2 border-b border-[rgb(var(--color-border))] pb-2">
+    <div className="mx-auto w-full max-w-[1600px] space-y-4 px-4 py-6 sm:px-6 lg:px-8 2xl:px-10">
+      <div className="flex flex-wrap items-center gap-2 border-b border-[rgb(var(--color-border))] pb-2">
         {tabs.map((t) => (
           <button
             key={t.id}
@@ -63,10 +70,11 @@ export default function ExploreTabs() {
             <span aria-hidden="true">{t.icon}</span> {t.label}
           </button>
         ))}
+        <Link href="/" className="btn btn-ghost btn-sm ml-auto">
+          ← Home
+        </Link>
       </div>
-      {mode === "places" ? (
-        <ExploreView />
-      ) : mode === "topics" ? (
+      {mode === "topics" ? (
         <TopicsView onSelectGallery={openGalleryItem} />
       ) : (
         <GalleryView openRequest={galleryOpenRequest} />

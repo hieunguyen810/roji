@@ -14,6 +14,13 @@
     "background": "/scenes/conbini-bg.svg"
   },
   {
+    "id": "supermarket",
+    "name": "Supermarket",
+    "nameJa": "スーパー",
+    "src": "/scenes/supermarket.json",
+    "background": "/scenes/supermarket-bg.svg"
+  },
+  {
     "id": "school",
     "name": "Classroom",
     "nameJa": "教室",
@@ -47,6 +54,13 @@
     "nameJa": "駅",
     "src": "/scenes/station.json",
     "background": "/scenes/station-bg.svg"
+  },
+  {
+    "id": "airport",
+    "name": "Airport",
+    "nameJa": "空港",
+    "src": "/scenes/airport.json",
+    "background": "/scenes/airport-bg.svg"
   },
   {
     "id": "park",

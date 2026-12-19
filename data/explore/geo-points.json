@@ -1,7 +1,7 @@
 {
   "metadata": {
     "name": "Roji Geo Points",
-    "count": 17,
+    "count": 21,
     "layers": [
       "地形",
       "気候",
@@ -131,7 +131,8 @@
         21
       ],
       "topicIds": [
-        "EX-GEO-00009"
+        "EX-GEO-00009",
+        "EX-GEO-00014"
       ],
       "galleryIds": []
     },
@@ -175,7 +176,8 @@
         43
       ],
       "topicIds": [
-        "EX-GEO-00009"
+        "EX-GEO-00009",
+        "EX-GEO-00018"
       ],
       "galleryIds": []
     },
@@ -198,7 +200,8 @@
         46
       ],
       "topicIds": [
-        "EX-GEO-00009"
+        "EX-GEO-00009",
+        "EX-GEO-00018"
       ],
       "galleryIds": []
     },
@@ -404,7 +407,103 @@
       "prefectureIds": [
         29
       ],
-      "topicIds": [],
+      "topicIds": [
+        "EX-GEO-00012"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "sanriku",
+      "labelJa": "三陸海岸",
+      "labelKana": "さんりくかいがん",
+      "label": {
+        "en": "Sanriku Coast",
+        "vi": "Bờ biển Sanriku"
+      },
+      "lat": 39.0,
+      "lon": 141.9,
+      "type": "海岸",
+      "layers": [
+        "地形",
+        "名産"
+      ],
+      "prefectureIds": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "topicIds": [
+        "EX-GEO-00011"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "biwa",
+      "labelJa": "琵琶湖",
+      "labelKana": "びわこ",
+      "label": {
+        "en": "Lake Biwa",
+        "vi": "Hồ Biwa"
+      },
+      "lat": 35.25,
+      "lon": 136.07,
+      "type": "湖",
+      "layers": [
+        "地形"
+      ],
+      "prefectureIds": [
+        25
+      ],
+      "topicIds": [
+        "EX-GEO-00013"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "shirakami",
+      "labelJa": "白神山地",
+      "labelKana": "しらかみさんち",
+      "label": {
+        "en": "Shirakami Mountains",
+        "vi": "Dãy Shirakami"
+      },
+      "lat": 40.48,
+      "lon": 140.13,
+      "type": "山地",
+      "layers": [
+        "地形"
+      ],
+      "prefectureIds": [
+        2,
+        5
+      ],
+      "topicIds": [
+        "EX-GEO-00020"
+      ],
+      "galleryIds": []
+    },
+    {
+      "id": "yakushima",
+      "labelJa": "屋久島",
+      "labelKana": "やくしま",
+      "label": {
+        "en": "Yakushima Island",
+        "vi": "Đảo Yakushima"
+      },
+      "lat": 30.36,
+      "lon": 130.53,
+      "type": "島",
+      "layers": [
+        "地形",
+        "気候"
+      ],
+      "prefectureIds": [
+        46
+      ],
+      "topicIds": [
+        "EX-GEO-00020"
+      ],
       "galleryIds": []
     }
   ]

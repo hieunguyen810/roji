@@ -6,40 +6,30 @@
   </style>
 
   <!-- backdrop: bright interior, ceiling lights, tiled floor -->
+  <g data-layer="back">
   <rect width="960" height="540" fill="#fff8ee"/>
   <rect width="960" height="84" fill="#d8d2c8"/>
   <rect y="430" width="960" height="110" fill="#b9b2a6"/>
   <g fill="#fff8ee" class="thin">
     <rect x="170" y="28" width="180" height="10" rx="3"/>
-    <rect x="400" y="28" width="180" height="10" rx="3"/>
+    <rect x="400" y="28" width="180" height="10" rx="3" class="roji-flicker"/>
     <rect x="630" y="28" width="180" height="10" rx="3"/>
   </g>
   <rect x="878" y="20" width="34" height="14" rx="3" fill="#8f8a80" class="thin"/>
   <circle cx="888" cy="27" r="2" fill="#2b2320"/><circle cx="898" cy="27" r="2" fill="#2b2320"/>
   <path d="M0 476 H960 M0 508 H960 M240 430 L180 540 M480 430 L480 540 M720 430 L780 540" class="hair" fill="none"/>
 
+  </g>
+
   <!-- architecture: shelves, rack backing, counter -->
   <rect x="160" y="120" width="170" height="300" fill="#dcaa7f" class="ink"/>
   <rect x="160" y="120" width="10" height="300" fill="#c08a5e"/>
   <g class="thin" fill="none"><path d="M160 190 H330 M160 262 H330 M160 334 H330 M160 404 H330"/></g>
-  <g class="thin">
-    <rect x="168" y="140" width="22" height="42" fill="#d1495b"/><rect x="196" y="146" width="20" height="36" fill="#efc04a"/>
-    <rect x="222" y="140" width="24" height="42" fill="#4f8a5b"/><rect x="252" y="144" width="22" height="38" fill="#4f46e5"/>
-    <rect x="280" y="140" width="24" height="42" fill="#6fa8c7"/><rect x="308" y="146" width="16" height="36" fill="#d1495b"/>
-    <rect x="168" y="212" width="26" height="42" fill="#4f46e5"/><rect x="200" y="216" width="22" height="38" fill="#fff8ee"/>
-    <rect x="228" y="212" width="24" height="42" fill="#d1495b"/><rect x="258" y="216" width="22" height="38" fill="#efc04a"/>
-    <rect x="286" y="212" width="26" height="42" fill="#4f8a5b"/>
-  </g>
+  <!-- shelf backing left plain: the onigiri/bento/bottle objects are the products -->
   <rect x="740" y="120" width="180" height="300" fill="#dcaa7f" class="ink"/>
   <rect x="740" y="120" width="10" height="300" fill="#c08a5e"/>
   <g class="thin" fill="none"><path d="M740 190 H920 M740 262 H920 M740 334 H920 M740 404 H920"/></g>
-  <g class="thin">
-    <rect x="750" y="140" width="24" height="42" fill="#4f8a5b"/><rect x="780" y="146" width="20" height="36" fill="#d1495b"/>
-    <rect x="806" y="140" width="24" height="42" fill="#efc04a"/><rect x="836" y="144" width="22" height="38" fill="#4f46e5"/>
-    <rect x="864" y="140" width="24" height="42" fill="#6fa8c7"/><rect x="894" y="146" width="20" height="36" fill="#d1495b"/>
-    <rect x="750" y="212" width="26" height="42" fill="#efc04a"/><rect x="782" y="216" width="22" height="38" fill="#4f8a5b"/>
-    <rect x="810" y="212" width="24" height="42" fill="#4f46e5"/><rect x="840" y="216" width="22" height="38" fill="#fff8ee"/>
-  </g>
+  <!-- right shelf backing likewise plain behind the drink showcase -->
   <rect x="410" y="120" width="140" height="270" fill="#d8d2c8" class="ink"/>
   <rect x="410" y="120" width="140" height="10" fill="#b9b2a6"/>
   <rect x="340" y="410" width="420" height="66" fill="#c08a5e" class="ink"/>
@@ -49,141 +39,197 @@
   <rect x="300" y="478" width="320" height="9" fill="#8f8a80" class="thin"/>
 
   <!-- interactive objects, back to front -->
-  <g id="onigiri" data-bbox="184,156,136,56">
+  <g id="onigiri" data-bbox="172,128,156,74">
+    <rect x="172" y="182" width="156" height="8" fill="#d8d2c8" class="thin"/>
     <g fill="#fff8ee" class="thin">
-      <path d="M186 210 L206 158 L226 210 Z"/>
-      <path d="M232 210 L252 158 L272 210 Z"/>
-      <path d="M278 210 L298 158 L318 210 Z"/>
+      <path d="M175 186 L198 132 L221 186 Z"/>
+      <path d="M227 186 L250 132 L273 186 Z"/>
+      <path d="M279 186 L302 132 L325 186 Z"/>
     </g>
     <g fill="#3d6e48">
-      <rect x="199" y="192" width="14" height="18"/>
-      <rect x="245" y="192" width="14" height="18"/>
-      <rect x="291" y="192" width="14" height="18"/>
+      <rect x="190" y="162" width="16" height="24"/>
+      <rect x="242" y="162" width="16" height="24"/>
+      <rect x="294" y="162" width="16" height="24"/>
     </g>
-    <g fill="#efc04a">
-      <circle cx="205" cy="184" r="2"/><circle cx="251" cy="184" r="2"/><circle cx="297" cy="184" r="2"/>
+    <g fill="#2b2320">
+      <circle cx="197" cy="150" r="1.7"/><circle cx="249" cy="150" r="1.7"/><circle cx="301" cy="150" r="1.7"/>
+      <circle cx="204" cy="144" r="1.5"/><circle cx="256" cy="144" r="1.5"/><circle cx="308" cy="144" r="1.5"/>
     </g>
+    <rect x="176" y="192" width="148" height="6" fill="#efc04a" class="thin"/>
   </g>
 
-  <g id="bento" data-bbox="178,232,152,58">
+  <g id="bento" data-bbox="174,200,156,62">
     <g class="thin">
-      <rect x="180" y="238" width="44" height="48" rx="4" fill="#d1495b"/>
-      <rect x="232" y="238" width="44" height="48" rx="4" fill="#efc04a"/>
-      <rect x="284" y="238" width="44" height="48" rx="4" fill="#4f46e5"/>
+      <rect x="178" y="208" width="46" height="50" rx="4" fill="#d1495b"/>
+      <rect x="230" y="208" width="46" height="50" rx="4" fill="#efc04a"/>
+      <rect x="282" y="208" width="46" height="50" rx="4" fill="#4f46e5"/>
     </g>
     <g fill="#fff8ee" class="thin">
-      <rect x="180" y="234" width="44" height="9" rx="3"/><rect x="232" y="234" width="44" height="9" rx="3"/>
-      <rect x="284" y="234" width="44" height="9" rx="3"/>
-    </g>
-    <g class="hair" fill="none">
-      <path d="M202 250 V282 M254 250 V282 M306 250 V282"/>
-      <path d="M186 266 H218 M238 266 H270 M290 266 H322"/>
-    </g>
-    <g fill="#4f8a5b"><rect x="188" y="254" width="10" height="8"/><rect x="240" y="254" width="10" height="8"/></g>
-  </g>
-
-  <g id="bottle" data-bbox="184,304,134,68">
-    <g class="thin">
-      <rect x="192" y="306" width="10" height="6" fill="#4f46e5"/><rect x="194" y="312" width="6" height="8" fill="#cfe3ef"/>
-      <rect x="186" y="318" width="22" height="52" rx="6" fill="#6fa8c7"/>
-      <rect x="228" y="306" width="10" height="6" fill="#d1495b"/><rect x="230" y="312" width="6" height="8" fill="#cfe3ef"/>
-      <rect x="222" y="318" width="22" height="52" rx="6" fill="#6fa8c7"/>
-      <rect x="264" y="306" width="10" height="6" fill="#4f8a5b"/><rect x="266" y="312" width="6" height="8" fill="#cfe3ef"/>
-      <rect x="258" y="318" width="22" height="52" rx="6" fill="#6fa8c7"/>
-      <rect x="300" y="306" width="10" height="6" fill="#efc04a"/><rect x="302" y="312" width="6" height="8" fill="#cfe3ef"/>
-      <rect x="294" y="318" width="22" height="52" rx="6" fill="#6fa8c7"/>
-    </g>
-    <g class="hair">
-      <rect x="188" y="334" width="18" height="18" fill="#fff8ee"/>
-      <rect x="224" y="334" width="18" height="18" fill="#d1495b"/>
-      <rect x="260" y="334" width="18" height="18" fill="#efc04a"/>
-      <rect x="296" y="334" width="18" height="18" fill="#4f8a5b"/>
-    </g>
-    <g fill="#fff8ee"><rect x="190" y="322" width="4" height="38"/><rect x="226" y="322" width="4" height="38"/>
-      <rect x="262" y="322" width="4" height="38"/><rect x="298" y="322" width="4" height="38"/></g>
-  </g>
-
-  <g id="magazine" data-bbox="426,156,126,142">
-    <rect x="428" y="164" width="38" height="124" fill="#d1495b" class="thin"/>
-    <rect x="470" y="158" width="38" height="130" fill="#4f46e5" class="thin"/>
-    <rect x="512" y="166" width="38" height="122" fill="#efc04a" class="thin"/>
-    <g fill="#fff8ee" class="hair">
-      <rect x="434" y="172" width="26" height="16"/><rect x="476" y="166" width="26" height="16"/>
-      <rect x="518" y="174" width="26" height="16"/>
-    </g>
-    <g fill="#2b2320">
-      <rect x="434" y="196" width="26" height="4"/><rect x="438" y="206" width="22" height="3"/>
-      <rect x="476" y="190" width="26" height="4"/><rect x="480" y="200" width="22" height="3"/>
-      <rect x="518" y="198" width="26" height="4"/><rect x="522" y="208" width="22" height="3"/>
-    </g>
-    <rect x="420" y="288" width="140" height="8" fill="#9c6a42" class="thin"/>
-  </g>
-
-  <g id="atm" data-bbox="606,158,126,152">
-    <rect x="608" y="160" width="122" height="148" rx="6" fill="#cfe3ef" class="ink"/>
-    <rect x="620" y="170" width="98" height="20" fill="#4f46e5" class="thin"/>
-    <g fill="#fff8ee"><rect x="626" y="176" width="16" height="8"/><rect x="650" y="176" width="16" height="8"/></g>
-    <rect x="620" y="198" width="98" height="52" fill="#4d87a6" class="thin"/>
-    <path d="M630 238 L648 222 L666 234 L690 208" fill="none" stroke="#fff8ee" stroke-width="2"/>
-    <rect x="634" y="258" width="68" height="26" fill="#8f8a80" class="thin"/>
-    <g fill="#2b2320">
-      <circle cx="644" cy="266" r="2"/><circle cx="654" cy="266" r="2"/><circle cx="664" cy="266" r="2"/>
-      <circle cx="644" cy="276" r="2"/><circle cx="654" cy="276" r="2"/><circle cx="664" cy="276" r="2"/>
-    </g>
-    <rect x="706" y="258" width="12" height="8" fill="#2b2320" class="hair"/>
-    <rect x="634" y="292" width="68" height="8" fill="#6e6a62" class="thin"/>
-    <rect x="708" y="292" width="12" height="8" fill="#efc04a" class="thin"/>
-  </g>
-
-  <g id="drink" data-bbox="756,146,178,148">
-    <rect x="758" y="148" width="174" height="144" rx="4" fill="#fff8ee" class="ink"/>
-    <rect x="766" y="156" width="158" height="112" fill="#cfe3ef" class="thin"/>
-    <rect x="840" y="156" width="6" height="112" fill="#8f8a80" class="thin"/>
-    <g class="thin">
-      <rect x="776" y="170" width="16" height="32" rx="4" fill="#d1495b"/>
-      <rect x="798" y="170" width="16" height="32" rx="4" fill="#efc04a"/>
-      <rect x="820" y="170" width="16" height="32" rx="4" fill="#4f46e5"/>
-      <rect x="852" y="170" width="16" height="32" rx="4" fill="#4f8a5b"/>
-      <rect x="874" y="170" width="16" height="32" rx="4" fill="#d1495b"/>
-      <rect x="896" y="170" width="16" height="32" rx="4" fill="#efc04a"/>
-      <rect x="776" y="216" width="16" height="32" rx="4" fill="#4f46e5"/>
-      <rect x="798" y="216" width="16" height="32" rx="4" fill="#4f8a5b"/>
-      <rect x="820" y="216" width="16" height="32" rx="4" fill="#d1495b"/>
-      <rect x="852" y="216" width="16" height="32" rx="4" fill="#efc04a"/>
-      <rect x="874" y="216" width="16" height="32" rx="4" fill="#4f46e5"/>
-      <rect x="896" y="216" width="16" height="32" rx="4" fill="#6fa8c7"/>
-    </g>
-    <rect x="770" y="206" width="148" height="5" fill="#9c6a42" class="thin"/>
-    <rect x="774" y="188" width="5" height="26" rx="2" fill="#6e6a62" class="thin"/>
-    <rect x="911" y="188" width="5" height="26" rx="2" fill="#6e6a62" class="thin"/>
-  </g>
-
-  <g id="snack" data-bbox="764,310,170,64">
-    <g class="thin">
-      <rect x="766" y="316" width="28" height="54" rx="4" fill="#efc04a"/>
-      <rect x="800" y="316" width="28" height="54" rx="4" fill="#d1495b"/>
-      <rect x="834" y="316" width="28" height="54" rx="4" fill="#4f46e5"/>
-      <rect x="868" y="316" width="28" height="54" rx="4" fill="#4f8a5b"/>
-      <rect x="902" y="316" width="28" height="54" rx="4" fill="#6fa8c7"/>
-    </g>
-    <g fill="#dcaa7f" class="hair">
-      <rect x="766" y="312" width="28" height="6"/><rect x="800" y="312" width="28" height="6"/>
-      <rect x="834" y="312" width="28" height="6"/><rect x="868" y="312" width="28" height="6"/>
-      <rect x="902" y="312" width="28" height="6"/>
+      <rect x="178" y="204" width="46" height="9" rx="3"/><rect x="230" y="204" width="46" height="9" rx="3"/>
+      <rect x="282" y="204" width="46" height="9" rx="3"/>
     </g>
     <g fill="#fff8ee">
-      <circle cx="780" cy="338" r="7"/><circle cx="814" cy="338" r="7"/><circle cx="848" cy="338" r="7"/>
-      <circle cx="882" cy="338" r="7"/><circle cx="916" cy="338" r="7"/>
+      <rect x="188" y="226" width="26" height="13" rx="2"/><rect x="240" y="226" width="26" height="13" rx="2"/><rect x="292" y="226" width="26" height="13" rx="2"/>
     </g>
-    <g class="hair" fill="none">
-      <path d="M772 352 H788 M806 352 H822 M840 352 H856 M874 352 H890 M908 352 H924"/>
+    <g fill="#d1495b">
+      <rect x="192" y="230" width="18" height="5"/><rect x="244" y="230" width="18" height="5"/><rect x="298" y="230" width="18" height="5"/>
+    </g>
+    <path d="M178 248 H224 M230 248 H276 M282 248 H328" class="hair" fill="none"/>
+  </g>
+
+  <g id="bottle" data-bbox="172,266,152,68">
+    <g class="thin">
+      <rect x="186" y="270" width="11" height="6" fill="#4f46e5"/><rect x="188" y="276" width="7" height="10" fill="#cfe3ef"/>
+      <rect x="176" y="286" width="30" height="44" rx="7" fill="#6fa8c7"/>
+      <rect x="222" y="270" width="11" height="6" fill="#d1495b"/><rect x="224" y="276" width="7" height="10" fill="#cfe3ef"/>
+      <rect x="212" y="286" width="30" height="44" rx="7" fill="#6fa8c7"/>
+      <rect x="258" y="270" width="11" height="6" fill="#4f8a5b"/><rect x="260" y="276" width="7" height="10" fill="#cfe3ef"/>
+      <rect x="248" y="286" width="30" height="44" rx="7" fill="#6fa8c7"/>
+      <rect x="294" y="270" width="11" height="6" fill="#efc04a"/><rect x="296" y="276" width="7" height="10" fill="#cfe3ef"/>
+      <rect x="284" y="286" width="30" height="44" rx="7" fill="#6fa8c7"/>
+    </g>
+    <g class="hair">
+      <rect x="181" y="304" width="20" height="15" fill="#fff8ee"/>
+      <rect x="217" y="304" width="20" height="15" fill="#d1495b"/>
+      <rect x="253" y="304" width="20" height="15" fill="#efc04a"/>
+      <rect x="289" y="304" width="20" height="15" fill="#4f8a5b"/>
+    </g>
+    <g fill="#fff8ee" opacity="0.85"><rect x="180" y="292" width="3" height="30"/><rect x="216" y="292" width="3" height="30"/>
+      <rect x="252" y="292" width="3" height="30"/><rect x="288" y="292" width="3" height="30"/></g>
+  </g>
+
+  <g id="magazine" data-bbox="418,144,132,246">
+    <rect x="428" y="152" width="38" height="140" fill="#d1495b" class="thin"/>
+    <rect x="470" y="146" width="38" height="146" fill="#4f46e5" class="thin"/>
+    <rect x="512" y="154" width="38" height="138" fill="#efc04a" class="thin"/>
+    <g fill="#fff8ee" class="hair">
+      <rect x="434" y="160" width="26" height="16"/><rect x="476" y="154" width="26" height="16"/>
+      <rect x="518" y="162" width="26" height="16"/>
+    </g>
+    <g fill="#2b2320">
+      <rect x="434" y="184" width="26" height="4"/><rect x="438" y="194" width="22" height="3"/>
+      <rect x="476" y="178" width="26" height="4"/><rect x="480" y="188" width="22" height="3"/>
+      <rect x="518" y="186" width="26" height="4"/><rect x="522" y="196" width="22" height="3"/>
+    </g>
+    <circle cx="447" cy="240" r="12" fill="#fff8ee"/>
+    <rect x="483" y="226" width="22" height="28" fill="#6fa8c7"/>
+    <circle cx="531" cy="238" r="11" fill="#d1495b"/>
+    <rect x="418" y="292" width="132" height="8" fill="#9c6a42" class="thin"/>
+    <g class="thin">
+      <rect x="430" y="306" width="30" height="58" fill="#4f8a5b"/>
+      <rect x="466" y="306" width="30" height="58" fill="#d1495b"/>
+      <rect x="502" y="306" width="30" height="58" fill="#6fa8c7"/>
+    </g>
+    <g fill="#fff8ee">
+      <rect x="435" y="312" width="20" height="10"/><rect x="471" y="312" width="20" height="10"/><rect x="507" y="312" width="20" height="10"/>
+    </g>
+    <rect x="418" y="364" width="132" height="8" fill="#9c6a42" class="thin"/>
+    <rect x="428" y="372" width="8" height="18" fill="#6e6a62" class="thin"/>
+    <rect x="524" y="372" width="8" height="18" fill="#6e6a62" class="thin"/>
+  </g>
+
+  <g id="pos" data-bbox="612,244,118,186">
+    <ellipse cx="671" cy="430" rx="54" ry="6" fill="#6e6a62" opacity="0.35"/>
+    <rect x="626" y="310" width="90" height="108" fill="#d8d2c8" class="thin"/>
+    <rect x="626" y="310" width="10" height="108" fill="#b9b2a6"/>
+    <rect x="618" y="416" width="102" height="14" fill="#8f8a80" class="thin"/>
+    <rect x="620" y="246" width="102" height="64" rx="6" fill="#2b2320" class="ink"/>
+    <rect x="628" y="254" width="86" height="48" fill="#cfe3ef" class="thin"/>
+    <rect x="628" y="254" width="86" height="9" fill="#4f46e5"/>
+    <g class="hair">
+      <rect x="634" y="269" width="15" height="14" fill="#d1495b"/>
+      <rect x="653" y="269" width="15" height="14" fill="#efc04a"/>
+      <rect x="672" y="269" width="15" height="14" fill="#4f46e5"/>
+      <rect x="691" y="269" width="15" height="14" fill="#4f8a5b"/>
+    </g>
+    <rect x="634" y="288" width="52" height="8" fill="#efc04a"/>
+    <rect x="692" y="288" width="14" height="8" fill="#fff8ee"/>
+    <rect x="638" y="324" width="66" height="22" fill="#2b2320" class="thin"/>
+    <rect x="638" y="334" width="66" height="3" fill="#d1495b"/>
+    <path d="M646 344 L662 326" fill="none" stroke="#fff8ee" stroke-width="4" opacity="0.5"/>
+    <rect x="706" y="318" width="20" height="28" rx="3" fill="#fff8ee" class="thin"/>
+    <circle cx="716" cy="330" r="3" fill="#4f8a5b"/>
+    <rect x="640" y="360" width="44" height="30" fill="#fff8ee" class="thin"/>
+    <rect x="646" y="366" width="32" height="4" fill="#d1495b"/>
+    <rect x="646" y="374" width="32" height="3" fill="#8f8a80"/>
+    <rect x="646" y="381" width="22" height="3" fill="#8f8a80"/>
+    <path d="M614 428 L620 392 H638 L644 428 Z" fill="#33507a" class="thin"/>
+    <path d="M620 392 Q629 378 638 392" fill="none" stroke="#2b2320" stroke-width="3"/>
+  </g>
+
+  <g id="drink" data-bbox="756,132,178,202">
+    <rect x="758" y="134" width="174" height="200" rx="4" fill="#fff8ee" class="ink"/>
+    <rect x="758" y="134" width="174" height="12" fill="#4f46e5"/>
+    <rect x="766" y="152" width="158" height="148" fill="#cfe3ef" class="thin roji-glow-pulse"/>
+    <rect x="840" y="152" width="6" height="148" fill="#8f8a80" class="thin"/>
+    <g class="thin">
+      <rect x="776" y="172" width="14" height="30" rx="4" fill="#d1495b"/>
+      <rect x="796" y="172" width="14" height="30" rx="4" fill="#efc04a"/>
+      <rect x="816" y="172" width="14" height="30" rx="4" fill="#4f46e5"/>
+      <rect x="852" y="172" width="14" height="30" rx="4" fill="#4f8a5b"/>
+      <rect x="872" y="172" width="14" height="30" rx="4" fill="#d1495b"/>
+      <rect x="892" y="172" width="14" height="30" rx="4" fill="#efc04a"/>
+      <rect x="776" y="216" width="14" height="30" rx="4" fill="#4f46e5"/>
+      <rect x="796" y="216" width="14" height="30" rx="4" fill="#4f8a5b"/>
+      <rect x="816" y="216" width="14" height="30" rx="4" fill="#d1495b"/>
+      <rect x="852" y="216" width="14" height="30" rx="4" fill="#efc04a"/>
+      <rect x="872" y="216" width="14" height="30" rx="4" fill="#4f46e5"/>
+      <rect x="892" y="216" width="14" height="30" rx="4" fill="#6fa8c7"/>
+      <rect x="776" y="260" width="14" height="30" rx="4" fill="#efc04a"/>
+      <rect x="796" y="260" width="14" height="30" rx="4" fill="#d1495b"/>
+      <rect x="816" y="260" width="14" height="30" rx="4" fill="#4f46e5"/>
+      <rect x="852" y="260" width="14" height="30" rx="4" fill="#6fa8c7"/>
+      <rect x="872" y="260" width="14" height="30" rx="4" fill="#efc04a"/>
+      <rect x="892" y="260" width="14" height="30" rx="4" fill="#4f8a5b"/>
+    </g>
+    <rect x="766" y="204" width="158" height="5" fill="#9c6a42" class="thin"/>
+    <rect x="766" y="248" width="158" height="5" fill="#9c6a42" class="thin"/>
+    <rect x="774" y="262" width="5" height="26" rx="2" fill="#6e6a62" class="thin"/>
+    <rect x="911" y="262" width="5" height="26" rx="2" fill="#6e6a62" class="thin"/>
+    <rect x="766" y="302" width="158" height="32" fill="#d8d2c8" class="thin"/>
+    <g fill="#8f8a80">
+      <rect x="776" y="310" width="90" height="4"/><rect x="776" y="318" width="90" height="4"/>
     </g>
   </g>
 
-  <g id="register" data-bbox="380,356,138,74">
-    <path d="M400 358 L488 358 L496 396 L392 396 Z" fill="#fff8ee" class="ink"/>
-    <rect x="400" y="364" width="84" height="26" fill="#4d87a6" class="thin"/>
-    <path d="M406 382 L420 374 L434 380 L450 370" fill="none" stroke="#fff8ee" stroke-width="2"/>
+  <g id="snack" data-bbox="764,340,170,64">
+    <g class="thin">
+      <rect x="766" y="350" width="28" height="50" rx="4" fill="#efc04a"/>
+      <rect x="800" y="350" width="28" height="50" rx="4" fill="#d1495b"/>
+      <rect x="834" y="350" width="28" height="50" rx="4" fill="#4f46e5"/>
+      <rect x="868" y="350" width="28" height="50" rx="4" fill="#4f8a5b"/>
+      <rect x="902" y="350" width="28" height="50" rx="4" fill="#6fa8c7"/>
+    </g>
+    <g fill="#dcaa7f" class="hair">
+      <rect x="766" y="344" width="28" height="6"/><rect x="800" y="344" width="28" height="6"/>
+      <rect x="834" y="344" width="28" height="6"/><rect x="868" y="344" width="28" height="6"/>
+      <rect x="902" y="344" width="28" height="6"/>
+    </g>
+    <g fill="#fff8ee">
+      <circle cx="780" cy="368" r="7"/><circle cx="814" cy="368" r="7"/><circle cx="848" cy="368" r="7"/>
+      <circle cx="882" cy="368" r="7"/><circle cx="916" cy="368" r="7"/>
+    </g>
+    <g class="hair" fill="none">
+      <path d="M772 384 H788 M806 384 H822 M840 384 H856 M874 384 H890 M908 384 H924"/>
+    </g>
+  </g>
+
+  <!-- clerk behind the register -->
+  <g class="roji-npc"><g class="roji-npc-bob">
+    <rect x="443" y="272" width="10" height="8" fill="#dcaa7f"/>
+    <circle cx="448" cy="264" r="11" fill="#dcaa7f" class="thin"/>
+    <path d="M437 264 A11 11 0 0 1 459 264 Z" fill="#d1495b"/>
+    <rect x="434" y="261" width="28" height="5" rx="2" fill="#d1495b" class="thin"/>
+    <rect x="434" y="278" width="28" height="52" rx="7" fill="#4f46e5" class="thin"/>
+    <rect x="440" y="286" width="16" height="40" fill="#fff8ee" class="thin"/>
+    <path d="M435 288 L424 310 M461 288 L472 310" fill="none" stroke="#2b2320" stroke-width="5" stroke-linecap="round"/>
+  </g></g>
+
+  <g id="register" data-bbox="380,352,138,78">
+    <rect x="400" y="354" width="88" height="36" rx="4" fill="#fff8ee" class="ink"/>
+    <rect x="406" y="360" width="76" height="24" fill="#4d87a6" class="thin"/>
+    <path d="M412 378 L426 368 L440 374 L458 364" fill="none" stroke="#fff8ee" stroke-width="2"/>
+    <rect x="438" y="388" width="12" height="14" fill="#6e6a62" class="thin"/>
     <rect x="382" y="400" width="134" height="28" rx="4" fill="#6e6a62" class="ink"/>
     <rect x="398" y="404" width="62" height="18" fill="#8f8a80" class="thin"/>
     <g fill="#2b2320">
@@ -192,6 +238,8 @@
     </g>
     <rect x="464" y="402" width="48" height="22" fill="#8f8a80" class="thin"/>
     <rect x="480" y="410" width="18" height="4" fill="#2b2320" class="hair"/>
+    <rect x="488" y="394" width="28" height="30" rx="3" fill="#2b2320" class="thin"/>
+    <rect x="493" y="399" width="18" height="10" fill="#4f8a5b"/>
   </g>
 
   <g id="receipt" data-bbox="532,382,44,38">
@@ -200,7 +248,9 @@
   </g>
 
   <!-- foreground accents -->
+  <g data-layer="front">
   <path d="M250 486 H300" class="hair" fill="none"/>
   <circle cx="700" cy="498" r="5" fill="#efc04a" class="hair"/>
   <rect x="600" y="480" width="26" height="12" rx="2" fill="#fff8ee" class="thin"/>
+  </g>
 </svg>

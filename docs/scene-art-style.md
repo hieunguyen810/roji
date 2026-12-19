@@ -71,6 +71,12 @@ Consistency rules that matter more than ornament:
   object must not swallow a smaller interactive one.
 - Silhouettes over detail: a learner should recognise the object at thumbnail
   size. Fine linework is for texture, not for the main read.
+- Detail pass for realism: interactive objects carry their real functional
+  details (coin slots, signal visors, shelf price rails, pantographs, card
+  readers, hinges) and sit on the floor/shelf line of their depth plane with a
+  flat contact shadow. Products rest *on* shelf boards, never through them;
+  freestanding objects reach the floor, never float. Realism comes from
+  proportion, placement and detail — still flat tints, no gradients.
 
 ## Interactive groups
 

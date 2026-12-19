@@ -50,6 +50,16 @@ async def test_prefecture_detail_has_links() -> None:
 
 
 @pytest.mark.asyncio
+async def test_prefecture_links_include_new_places() -> None:
+    async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:
+        res = await client.get("/api/v1/explore/geo/prefectures/13")
+    assert res.status_code == 200
+    place_ids = [p["id"] for p in res.json()["links"]["places"]]
+    assert "supermarket" in place_ids
+    assert "airport" in place_ids
+
+
+@pytest.mark.asyncio
 async def test_prefecture_not_found() -> None:
     async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:
         res = await client.get("/api/v1/explore/geo/prefectures/999")
@@ -104,6 +114,6 @@ async def test_topics_have_geo_and_grade() -> None:
         )
     assert res.status_code == 200
     items = res.json()["items"]
-    assert len(items) == 10
+    assert len(items) == 20
     assert all(t.get("geo", {}).get("prefectureIds") is not None for t in items)
     assert all(t["audience"]["grade"] in ("小学5年", "小学6年") for t in items)

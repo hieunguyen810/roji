@@ -93,7 +93,7 @@ A plain string is also accepted. Each place currently has **8 errands**.
 ### `story`
 
 A single string or an array of Japanese paragraphs. Longer stories use the
-array form so each paragraph renders separately. All 14 places have stories of
+array form so each paragraph renders separately. All 16 places have stories of
 roughly 240–290 characters. `storyFurigana` holds one segment array per
 paragraph.
 
@@ -131,5 +131,5 @@ values into the JSON so hotspots can never drift from the drawing. Follow
 
 ## Current places
 
-14 places: street, conbini, school, hospital, bank, restaurant, station, park,
-shrine, office, home, library, postoffice, onsen.
+16 places: street, conbini, supermarket, school, hospital, bank, restaurant,
+station, airport, park, shrine, office, home, library, postoffice, onsen.

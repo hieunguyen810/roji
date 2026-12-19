@@ -58,5 +58,5 @@ export function useDiscoveredWords() {
     [discovered]
   );
 
-  return { discovered, isDiscovered, markDiscovered, countFor };
+  return { discovered, isDiscovered, markDiscovered, countFor, loaded };
 }

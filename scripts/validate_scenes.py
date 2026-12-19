@@ -222,12 +222,40 @@ def validate() -> tuple[list[str], list[str]]:
             reciprocal = any(c.get("to") == sid for c in target_scene.get("connections", []))
             if not reciprocal:
                 warnings.append(f"{sid} -> {target}: no return connection")
-            for obj in scene.get("objects", []):
-                area = _overlap(conn["bbox"], obj.get("bbox", [0, 0, 0, 0]))
-                if area:
-                    warnings.append(
-                        f"{sid} -> {target}: exit overlaps object {obj.get('id')} ({area} px²)"
-                    )
+            # An exit drawn on a door/threshold/floor belonging to a single
+            # object (e.g. the conbini door inside the convenience-store
+            # building) is intentional: the object stays tappable everywhere
+            # else. Only flag exits that straddle object edges.
+            contained = any(
+                obj.get("bbox")
+                and conn["bbox"][0] >= obj["bbox"][0]
+                and conn["bbox"][1] >= obj["bbox"][1]
+                and conn["bbox"][0] + conn["bbox"][2] <= obj["bbox"][0] + obj["bbox"][2]
+                and conn["bbox"][1] + conn["bbox"][3] <= obj["bbox"][1] + obj["bbox"][3]
+                for obj in scene.get("objects", [])
+            )
+            if not contained:
+                for obj in scene.get("objects", []):
+                    area = _overlap(conn["bbox"], obj.get("bbox", [0, 0, 0, 0]))
+                    if area:
+                        warnings.append(
+                            f"{sid} -> {target}: exit overlaps object {obj.get('id')} ({area} px²)"
+                        )
+
+        for npc in scene.get("npcs", []):
+            nid = npc.get("id")
+            if not nid or not npc.get("label") or not npc.get("greetingJa"):
+                errors.append(f"{sid}: npc missing id/label/greetingJa: {npc!r}")
+            if not _valid_bbox(npc.get("bbox"), width, height):
+                errors.append(f"{sid}/{nid}: invalid npc bbox {npc.get('bbox')}")
+            if not npc.get("lines"):
+                errors.append(f"{sid}/{nid}: npc has no dialogue lines")
+
+        for sign in scene.get("signs", []):
+            if not sign.get("text"):
+                errors.append(f"{sid}: sign missing text: {sign!r}")
+            if not _valid_bbox(sign.get("bbox"), width, height):
+                errors.append(f"{sid}/{sign.get('id')}: invalid sign bbox {sign.get('bbox')}")
 
         if not scene.get("connections"):
             warnings.append(f"{sid}: no connections (island)")

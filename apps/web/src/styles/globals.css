@@ -84,6 +84,15 @@
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    /* clip (not hidden) keeps position:sticky working while preventing
+       stray wide children from causing horizontal scroll on phones. */
+    overflow-x: hidden;
+    overflow-x: clip;
+  }
+
+  /* Media never exceeds its container on any screen size. */
+  img, svg, video {
+    max-width: 100%;
   }
 
   /* Heading scale */
@@ -91,6 +100,7 @@
     font-weight: 700;
     letter-spacing: -0.015em;
     line-height: 1.2;
+    overflow-wrap: break-word;
   }
   h1 { font-size: clamp(1.75rem, 5vw, 2.5rem); }
   h2 { font-size: clamp(1.375rem, 3vw, 1.875rem); }
@@ -127,8 +137,87 @@
     @apply mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 lg:px-8;
   }
   .page-explore {
-    @apply mx-auto w-full max-w-[1600px] px-4 py-6 sm:px-6 lg:px-8 2xl:px-10;
+    /* Full-bleed: Places mode fills the viewport; Topics/Gallery pad themselves. */
+    @apply w-full;
   }
+
+  /* ── Immersive scene HUD (floating over the stage) ── */
+  .hud-chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-white/25
+           bg-black/45 px-3 py-1.5 text-xs font-semibold text-white
+           shadow-[var(--shadow-card)] backdrop-blur transition
+           hover:bg-black/65 focus:outline-none focus-visible:ring-2 focus-visible:ring-white;
+  }
+  .hud-chip[aria-pressed="true"] {
+    background-color: rgb(255 255 255);
+    color: rgb(23 19 16);
+    border-color: rgb(255 255 255);
+  }
+  .hud-chip[aria-pressed="true"]:hover { background-color: rgb(255 255 255 / 0.85); }
+
+  /* Dark warm backdrop / vignette behind the letterboxed stage */
+  .scene-stage-bg {
+    background:
+      radial-gradient(ellipse at center, rgb(38 31 26) 0%, rgb(23 19 16) 75%);
+  }
+
+  /* Walk-through transitions: push into the exit, settle in at the entrance */
+  .walk-leave { transition: transform 350ms ease-in, opacity 350ms ease-in; }
+  .walk-arrive { transition: transform 450ms ease-out, opacity 450ms ease-out; }
+
+  /* Activity drawer entrance (bottom sheet on mobile, side drawer on desktop) */
+  .drawer-enter { animation: drawer-enter 220ms ease-out both; }
+
+  /* ── Living scenes: parallax layers (vars --plx/--ply set from pointer) ──
+     Only back/front decorative layers move; the object layer stays put so
+     HTML hotspots remain aligned with the art. */
+  [data-layer="back"], [data-layer="front"] {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: transform 350ms cubic-bezier(.2, .7, .3, 1);
+  }
+  [data-layer="back"] {
+    transform: translate(calc(var(--plx, 0) * 6px), calc(var(--ply, 0) * 3px)) scale(1.02);
+  }
+  [data-layer="front"] {
+    transform: translate(calc(var(--plx, 0) * -10px), calc(var(--ply, 0) * -5px)) scale(1.02);
+  }
+
+  /* ── Living scenes: ambient motion hooks inside inline SVGs ── */
+  .roji-cloud { animation: roji-drift 48s ease-in-out infinite alternate; }
+  .roji-signal-red { animation: roji-signal-red 9s linear infinite; }
+  .roji-signal-amber { animation: roji-signal-amber 9s linear infinite; }
+  .roji-signal-green { animation: roji-signal-green 9s linear infinite; }
+  .roji-flicker { animation: roji-flicker 3.4s linear infinite; }
+  .roji-glow-pulse { animation: roji-glow 2.8s ease-in-out infinite alternate; }
+  .roji-sway {
+    animation: roji-sway 5s ease-in-out infinite alternate;
+    transform-box: fill-box;
+    transform-origin: top center;
+  }
+  .roji-npc-bob { animation: roji-bob 2.4s ease-in-out infinite alternate; }
+  .scene-paused .roji-cloud, .scene-paused .roji-signal-red,
+  .scene-paused .roji-signal-amber, .scene-paused .roji-signal-green,
+  .scene-paused .roji-flicker, .scene-paused .roji-glow-pulse,
+  .scene-paused .roji-sway, .scene-paused .roji-npc-bob {
+    animation-play-state: paused;
+  }
+
+  /* ── Living scenes: day/night relight hooks ── */
+  .light-morning .scene-art { filter: brightness(1.02) sepia(.08); }
+  .light-evening .scene-art { filter: sepia(.18) brightness(.97); }
+  .light-night .scene-art { filter: brightness(.86) saturate(1.06); }
+  .roji-sky { transition: fill 600ms ease; }
+  .light-morning .roji-sky { fill: #f0d9b5; }
+  .light-evening .roji-sky { fill: #e9a05f; }
+  .light-night .roji-sky { fill: #22335c; }
+  .roji-window { transition: fill 600ms ease; }
+  .light-evening .roji-window { fill: #eec27f; }
+  .light-night .roji-window { fill: #f3d27a; }
+  .roji-lamp-glow { opacity: .18; transition: opacity 600ms ease; }
+  .light-morning .roji-lamp-glow { opacity: .35; }
+  .light-evening .roji-lamp-glow { opacity: .7; }
+  .light-night .roji-lamp-glow { opacity: 1; }
 
   /* ── Buttons ── */
   .btn {
@@ -272,6 +361,23 @@
 
   /* Scene arrival — plays when walking into a new place */
   .scene-enter { animation: scene-enter 220ms ease-out both; }
+
+  @media (pointer: coarse) {
+    .hud-chip { min-height: 2.5rem; }
+  }
+
+  /* Touch devices get comfortable tap targets (≈44px tall). */
+  @media (pointer: coarse) {
+    .btn { min-height: 2.75rem; }
+    .btn-sm { min-height: 2.5rem; }
+    .btn-icon { min-height: 2.75rem; min-width: 2.75rem; }
+    .input { min-height: 2.75rem; }
+  }
+
+  /* 16px inputs on small screens stop iOS Safari auto-zooming on focus. */
+  @media (max-width: 767px) {
+    .input, input, select, textarea { font-size: 1rem; }
+  }
 }
 
 @keyframes scene-enter {
@@ -279,8 +385,60 @@
   to   { opacity: 1; transform: translateY(0); }
 }
 
+@keyframes drawer-enter {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes roji-drift {
+  from { transform: translateX(-24px); }
+  to   { transform: translateX(24px); }
+}
+@keyframes roji-signal-red {
+  0%, 42% { opacity: 1; }
+  46%, 100% { opacity: .22; }
+}
+@keyframes roji-signal-amber {
+  0%, 42% { opacity: .22; }
+  46%, 50% { opacity: 1; }
+  54%, 92% { opacity: .22; }
+  95%, 99% { opacity: 1; }
+  100% { opacity: .22; }
+}
+@keyframes roji-signal-green {
+  0%, 50% { opacity: .22; }
+  54%, 92% { opacity: 1; }
+  96%, 100% { opacity: .22; }
+}
+@keyframes roji-flicker {
+  0%, 100% { opacity: 1; }
+  8% { opacity: .45; }
+  10% { opacity: 1; }
+  63% { opacity: 1; }
+  65% { opacity: .55; }
+  67% { opacity: 1; }
+}
+@keyframes roji-glow {
+  from { opacity: .55; }
+  to   { opacity: 1; }
+}
+@keyframes roji-sway {
+  from { transform: rotate(-.8deg); }
+  to   { transform: rotate(.8deg); }
+}
+@keyframes roji-bob {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-2px); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .scene-enter { animation: none; }
+  .drawer-enter { animation: none; }
+  .walk-leave { transition-duration: 60ms; }
+  .walk-arrive { transition-duration: 60ms; }
+  .roji-cloud, .roji-signal-red, .roji-signal-amber, .roji-signal-green,
+  .roji-flicker, .roji-glow-pulse, .roji-sway, .roji-npc-bob { animation: none; }
+  [data-layer="back"], [data-layer="front"] { transform: none !important; transition: none; }
 }
 
 /* ── Ruby / furigana ────────────────────────────────────────────────────────── */

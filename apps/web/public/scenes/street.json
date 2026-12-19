@@ -10,70 +10,80 @@
       "to": "conbini",
       "label": "コンビニへ",
       "bbox": [
-        4,
-        4,
-        140,
-        52
+        866,
+        198,
+        66,
+        192
       ]
     },
     {
       "to": "station",
       "label": "駅へ",
       "bbox": [
-        406,
-        4,
-        148,
-        52
+        360,
+        468,
+        140,
+        62
       ]
     },
     {
       "to": "school",
       "label": "教室へ",
       "bbox": [
-        810,
-        4,
-        146,
-        52
+        790,
+        470,
+        150,
+        58
       ]
     },
     {
       "to": "park",
       "label": "公園へ",
       "bbox": [
-        4,
-        60,
-        32,
-        170
+        2,
+        170,
+        42,
+        120
       ]
     },
     {
       "to": "hospital",
       "label": "病院へ",
       "bbox": [
-        4,
-        240,
-        32,
-        170
+        2,
+        316,
+        42,
+        140
       ]
     },
     {
       "to": "bank",
       "label": "銀行へ",
       "bbox": [
-        406,
-        60,
-        148,
-        50
+        515,
+        468,
+        140,
+        62
       ]
     },
     {
       "to": "postoffice",
       "label": "郵便局へ",
       "bbox": [
-        406,
-        505,
-        148,
-        32
+        665,
+        476,
+        95,
+        56
+      ]
+    },
+    {
+      "to": "supermarket",
+      "label": "スーパーへ",
+      "bbox": [
+        140,
+        464,
+        160,
+        56
       ]
     }
   ],
@@ -185,10 +195,10 @@
       "id": "bicycle",
       "label": "自転車",
       "bbox": [
-        374,
-        350,
-        182,
-        104
+        362,
+        344,
+        176,
+        112
       ],
       "vocab": {
         "word": "自転車",
@@ -240,7 +250,7 @@
         702,
         140,
         50,
-        162
+        262
       ],
       "vocab": {
         "word": "信号機",
@@ -288,10 +298,10 @@
       "id": "trash-can",
       "label": "ゴミ箱",
       "bbox": [
-        690,
-        422,
-        46,
-        50
+        688,
+        420,
+        50,
+        56
       ],
       "vocab": {
         "word": "ゴミ箱",
@@ -1868,5 +1878,100 @@
         "key": "。"
       }
     ]
+  ],
+  "npcs": [
+    {
+      "id": "vending-user",
+      "label": "利用者",
+      "bbox": [
+        120,
+        288,
+        72,
+        122
+      ],
+      "greetingJa": "こんにちは。暑い日は冷たい飲み物がほしくなりますね。",
+      "greetingEn": "Hello. On a hot day, you just want something cold.",
+      "lines": [
+        {
+          "speaker": "利用者",
+          "ja": "こんにちは。暑い日は冷たい飲み物がほしくなりますね。",
+          "en": "Hello. On a hot day, you just want something cold."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "そうですね。何を買いますか。",
+          "en": "Right. What will you buy?"
+        },
+        {
+          "speaker": "利用者",
+          "ja": "お茶を買います。あなたは何を買いますか。",
+          "en": "I'll buy tea. What about you?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "水を買います。ありがとうございます。",
+          "en": "I'll buy water. Thank you."
+        }
+      ]
+    },
+    {
+      "id": "pedestrian",
+      "label": "歩行者",
+      "bbox": [
+        798,
+        300,
+        62,
+        126
+      ],
+      "greetingJa": "こんにちは。渋谷の交差点は人が多いですね。",
+      "greetingEn": "Hello. Shibuya crossing gets busy, doesn't it?",
+      "lines": [
+        {
+          "speaker": "歩行者",
+          "ja": "こんにちは。渋谷の交差点は人が多いですね。",
+          "en": "Hello. Shibuya crossing gets busy, doesn't it?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "人がたくさんいますね。駅はどこですか。",
+          "en": "There are so many people. Where is the station?"
+        },
+        {
+          "speaker": "歩行者",
+          "ja": "駅はあちらです。信号を渡ってください。",
+          "en": "The station is over there. Please cross at the light."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "ありがとうございます。",
+          "en": "Thank you."
+        }
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "id": "street-banner",
+      "text": "渋谷",
+      "bbox": [
+        204,
+        36,
+        26,
+        120
+      ],
+      "vertical": true,
+      "tone": "paper"
+    },
+    {
+      "id": "street-signboard",
+      "text": "渋谷",
+      "bbox": [
+        512,
+        166,
+        136,
+        64
+      ],
+      "tone": "paper"
+    }
   ]
 }

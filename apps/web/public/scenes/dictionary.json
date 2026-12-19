@@ -1,7 +1,7 @@
 {
   "metadata": {
     "name": "Roji Places lookup dictionary",
-    "count": 1171,
+    "count": 1278,
     "sources": [
       "data/learning/sentences.json (JMDict-derived)",
       "data/explore/topics.json",
@@ -130,6 +130,12 @@
       "meaning": "particle",
       "jlpt": "N5",
       "pos": "n"
+    },
+    "得": {
+      "reading": "え",
+      "meaning": "profit",
+      "jlpt": "",
+      "pos": "adj-na,n"
     },
     "この": {
       "reading": "この",
@@ -515,6 +521,12 @@
       "jlpt": "N5",
       "pos": "pn"
     },
+    "走り": {
+      "reading": "はしり",
+      "meaning": "running",
+      "jlpt": "",
+      "pos": "n"
+    },
     "会社": {
       "reading": "かいしゃ",
       "meaning": "company",
@@ -557,6 +569,12 @@
       "jlpt": "",
       "pos": ""
     },
+    "心配": {
+      "reading": "しんぱい",
+      "meaning": "worry",
+      "jlpt": "N4",
+      "pos": "n,vs,vt,adj-na"
+    },
     "よう": {
       "reading": "よう",
       "meaning": "to get drunk",
@@ -598,6 +616,12 @@
       "meaning": "to hold (in one's hand)",
       "jlpt": "N5",
       "pos": "v5t,vt"
+    },
+    "ここ": {
+      "reading": "ここ",
+      "meaning": "here",
+      "jlpt": "N5",
+      "pos": "pn"
     },
     "立ち入る": {
       "reading": "たちいる",
@@ -688,6 +712,12 @@
       "meaning": "explanation",
       "jlpt": "N4",
       "pos": "n,vs,vt"
+    },
+    "しよう": {
+      "reading": "しよう",
+      "meaning": "way",
+      "jlpt": "N1",
+      "pos": "n"
     },
     "言葉": {
       "reading": "ことば",
@@ -809,6 +839,12 @@
       "jlpt": "N4",
       "pos": "v5s,vt"
     },
+    "忙しい": {
+      "reading": "いそがしい",
+      "meaning": "busy",
+      "jlpt": "N5",
+      "pos": "adj-i"
+    },
     "ありがとう": {
       "reading": "ありがとう",
       "meaning": "thank you",
@@ -887,6 +923,12 @@
       "jlpt": "",
       "pos": "n"
     },
+    "始まる": {
+      "reading": "はじまる",
+      "meaning": "to begin",
+      "jlpt": "N5",
+      "pos": "v5r,vi"
+    },
     "店": {
       "reading": "みせ",
       "meaning": "store",
@@ -941,6 +983,12 @@
       "jlpt": "N5",
       "pos": "n"
     },
+    "準備": {
+      "reading": "じゅんび",
+      "meaning": "preparation",
+      "jlpt": "N4",
+      "pos": "n,vs,vt"
+    },
     "値段": {
       "reading": "ねだん",
       "meaning": "price",
@@ -982,6 +1030,12 @@
       "meaning": "now",
       "jlpt": "N1",
       "pos": "adv,int"
+    },
+    "決め": {
+      "reading": "きめ",
+      "meaning": "agreement",
+      "jlpt": "",
+      "pos": "n,n-suf"
     },
     "たら": {
       "reading": "たら",
@@ -1115,6 +1169,12 @@
       "jlpt": "N3",
       "pos": "pref"
     },
+    "考え": {
+      "reading": "かんがえ",
+      "meaning": "thinking",
+      "jlpt": "N3",
+      "pos": "n"
+    },
     "親切": {
       "reading": "しんせつ",
       "meaning": "kind",
@@ -1187,6 +1247,12 @@
       "jlpt": "N5",
       "pos": "n,adj-no"
     },
+    "考える": {
+      "reading": "かんがえる",
+      "meaning": "to think (about, of)",
+      "jlpt": "N4",
+      "pos": "v1,vt"
+    },
     "こそ": {
       "reading": "こそ",
       "meaning": "particle",
@@ -1228,6 +1294,12 @@
       "meaning": "helper",
       "jlpt": "N3",
       "pos": "n"
+    },
+    "大事": {
+      "reading": "だいじ",
+      "meaning": "important",
+      "jlpt": "N4",
+      "pos": "adj-na"
     },
     "朝": {
       "reading": "あさ",
@@ -1274,6 +1346,12 @@
     "時": {
       "reading": "とき",
       "meaning": "time",
+      "jlpt": "N3",
+      "pos": "n"
+    },
+    "流れ": {
+      "reading": "ながれ",
+      "meaning": "flow (of a fluid or gas)",
       "jlpt": "N3",
       "pos": "n"
     },
@@ -1349,6 +1427,12 @@
       "jlpt": "N5",
       "pos": "adj-i"
     },
+    "そう": {
+      "reading": "そう",
+      "meaning": "appearing that",
+      "jlpt": "N4",
+      "pos": "aux,adj-na"
+    },
     "悪い": {
       "reading": "わるい",
       "meaning": "bad",
@@ -1378,6 +1462,12 @@
       "meaning": "to see",
       "jlpt": "N5",
       "pos": "v1,vt"
+    },
+    "商品": {
+      "reading": "しょうひん",
+      "meaning": "commodity",
+      "jlpt": "N3",
+      "pos": "n"
     },
     "様": {
       "reading": "さま",
@@ -1445,6 +1535,12 @@
       "jlpt": "N5",
       "pos": "n"
     },
+    "出発": {
+      "reading": "しゅっぱつ",
+      "meaning": "departure",
+      "jlpt": "N4",
+      "pos": "n,vs,vi"
+    },
     "整え": {
       "reading": "ととのえ",
       "meaning": "to put in order",
@@ -1463,11 +1559,23 @@
       "jlpt": "N2",
       "pos": "n"
     },
+    "パスポート": {
+      "reading": "ぱすぽーと",
+      "meaning": "passport",
+      "jlpt": "N4",
+      "pos": "n"
+    },
     "確認": {
       "reading": "かくにん",
       "meaning": "confirmation",
       "jlpt": "N3",
       "pos": "n,vs,vt"
+    },
+    "旅行": {
+      "reading": "りょこう",
+      "meaning": "travel",
+      "jlpt": "N5",
+      "pos": "n,vs,vi"
     },
     "きっかけ": {
       "reading": "きっかけ",
@@ -1666,6 +1774,12 @@
       "meaning": "every day",
       "jlpt": "N5",
       "pos": "n,adv"
+    },
+    "人気": {
+      "reading": "にんき",
+      "meaning": "popularity",
+      "jlpt": "N3",
+      "pos": "n,adj-no"
     },
     "漢字": {
       "reading": "かんじ",
@@ -1955,6 +2069,12 @@
       "jlpt": "N3",
       "pos": "n"
     },
+    "押し": {
+      "reading": "おし",
+      "meaning": "push",
+      "jlpt": "",
+      "pos": "n"
+    },
     "利用": {
       "reading": "りよう",
       "meaning": "use",
@@ -1972,6 +2092,12 @@
       "meaning": "pluralizing suffix",
       "jlpt": "",
       "pos": "suf"
+    },
+    "決める": {
+      "reading": "きめる",
+      "meaning": "to decide",
+      "jlpt": "N4",
+      "pos": "v1,vt"
     },
     "全員": {
       "reading": "ぜんいん",
@@ -2117,6 +2243,12 @@
       "jlpt": "N5",
       "pos": "v5k,vt"
     },
+    "気分": {
+      "reading": "きぶん",
+      "meaning": "feeling",
+      "jlpt": "N4",
+      "pos": "n"
+    },
     "貸し": {
       "reading": "かし",
       "meaning": "loan",
@@ -2177,6 +2309,12 @@
       "jlpt": "N5",
       "pos": "adj-i"
     },
+    "安い": {
+      "reading": "やすい",
+      "meaning": "cheap",
+      "jlpt": "N5",
+      "pos": "adj-i"
+    },
     "上がる": {
       "reading": "あがる",
       "meaning": "to rise",
@@ -2194,6 +2332,12 @@
       "meaning": "action",
       "jlpt": "N1",
       "pos": "n,vs,vi"
+    },
+    "晴れ": {
+      "reading": "はれ",
+      "meaning": "clear weather",
+      "jlpt": "N5",
+      "pos": "n,adj-no"
     },
     "所": {
       "reading": "しょ",
@@ -2234,6 +2378,12 @@
     "駅": {
       "reading": "えき",
       "meaning": "railway station",
+      "jlpt": "N5",
+      "pos": "n"
+    },
+    "パン": {
+      "reading": "ぱん",
+      "meaning": "bread",
       "jlpt": "N5",
       "pos": "n"
     },
@@ -2339,6 +2489,12 @@
       "jlpt": "N5",
       "pos": "v5m,vt"
     },
+    "野菜": {
+      "reading": "やさい",
+      "meaning": "vegetables",
+      "jlpt": "N5",
+      "pos": "n"
+    },
     "辞書": {
       "reading": "じしょ",
       "meaning": "dictionary",
@@ -2441,11 +2597,23 @@
       "jlpt": "",
       "pos": "n"
     },
+    "食べ物": {
+      "reading": "たべもの",
+      "meaning": "food",
+      "jlpt": "N5",
+      "pos": "n"
+    },
     "夏": {
       "reading": "なつ",
       "meaning": "summer",
       "jlpt": "N5",
       "pos": "n,adv"
+    },
+    "果物": {
+      "reading": "くだもの",
+      "meaning": "fruit",
+      "jlpt": "N5",
+      "pos": "n"
     },
     "たくさん": {
       "reading": "たくさん",
@@ -2543,6 +2711,12 @@
       "jlpt": "N5",
       "pos": "v5m,vt"
     },
+    "比べ": {
+      "reading": "くらべ",
+      "meaning": "contest",
+      "jlpt": "",
+      "pos": "n,n-suf"
+    },
     "ドル": {
       "reading": "どる",
       "meaning": "dollar",
@@ -2566,6 +2740,12 @@
       "meaning": "computer",
       "jlpt": "N4",
       "pos": "n"
+    },
+    "押す": {
+      "reading": "おす",
+      "meaning": "to push",
+      "jlpt": "N5",
+      "pos": "v5s,vt"
     },
     "開き": {
       "reading": "ひらき",
@@ -2637,6 +2817,12 @@
       "reading": "じ",
       "meaning": "character (esp. kanji)",
       "jlpt": "N4",
+      "pos": "n"
+    },
+    "肉": {
+      "reading": "にく",
+      "meaning": "meat",
+      "jlpt": "N5",
       "pos": "n"
     },
     "消し": {
@@ -2801,6 +2987,12 @@
       "jlpt": "N4",
       "pos": "v1,vi"
     },
+    "牛乳": {
+      "reading": "ぎゅうにゅう",
+      "meaning": "milk",
+      "jlpt": "N5",
+      "pos": "n"
+    },
     "しかし": {
       "reading": "しかし",
       "meaning": "however",
@@ -2823,6 +3015,12 @@
       "reading": "げつよう",
       "meaning": "Monday",
       "jlpt": "N3",
+      "pos": "n"
+    },
+    "バス": {
+      "reading": "ばす",
+      "meaning": "bus",
+      "jlpt": "N5",
       "pos": "n"
     },
     "車": {
@@ -2890,6 +3088,12 @@
       "meaning": "four",
       "jlpt": "N5",
       "pos": "num"
+    },
+    "スーパー": {
+      "reading": "すーぱー",
+      "meaning": "supermarket",
+      "jlpt": "",
+      "pos": "n"
     },
     "優しく": {
       "reading": "やさしく",
@@ -2975,6 +3179,12 @@
       "jlpt": "N5",
       "pos": "num"
     },
+    "六": {
+      "reading": "ろく",
+      "meaning": "six",
+      "jlpt": "N5",
+      "pos": "num"
+    },
     "置き": {
       "reading": "おき",
       "meaning": "to put",
@@ -2998,6 +3208,36 @@
       "meaning": "automatic",
       "jlpt": "N3",
       "pos": "adj-no,n"
+    },
+    "広がり": {
+      "reading": "ひろがり",
+      "meaning": "spread",
+      "jlpt": "",
+      "pos": "n"
+    },
+    "動き": {
+      "reading": "うごき",
+      "meaning": "movement",
+      "jlpt": "N1",
+      "pos": "n"
+    },
+    "空気": {
+      "reading": "くうき",
+      "meaning": "air",
+      "jlpt": "N4",
+      "pos": "n"
+    },
+    "点": {
+      "reading": "てん",
+      "meaning": "dot",
+      "jlpt": "N4",
+      "pos": "n"
+    },
+    "入り": {
+      "reading": "はいり",
+      "meaning": "entering",
+      "jlpt": "",
+      "pos": "n,n-suf"
     },
     "囲ま": {
       "reading": "かこま",
@@ -3028,6 +3268,24 @@
       "meaning": "line",
       "jlpt": "N4",
       "pos": "n,n-suf"
+    },
+    "姿": {
+      "reading": "すがた",
+      "meaning": "figure",
+      "jlpt": "N3",
+      "pos": "n"
+    },
+    "並び": {
+      "reading": "ならび",
+      "meaning": "line",
+      "jlpt": "",
+      "pos": "n"
+    },
+    "欠かせ": {
+      "reading": "かかせ",
+      "meaning": "indispensable; cannot be omitted (欠かせない)",
+      "jlpt": "",
+      "pos": "v5s,vt"
     },
     "音": {
       "reading": "おん",
@@ -3069,6 +3327,126 @@
       "reading": "さし",
       "meaning": "pointing to; indicating (指しています)",
       "jlpt": "",
+      "pos": ""
+    },
+    "注文": {
+      "reading": "ちゅうもん",
+      "meaning": "order (at a restaurant)",
+      "jlpt": "N3",
+      "pos": "n,vs,vt"
+    },
+    "文": {
+      "reading": "ぶん",
+      "meaning": "sentence; passage; text",
+      "jlpt": "N3",
+      "pos": "n"
+    },
+    "絵本": {
+      "reading": "えほん",
+      "meaning": "picture book",
+      "jlpt": "",
+      "pos": "n"
+    },
+    "運ぶ": {
+      "reading": "はこぶ",
+      "meaning": "to carry",
+      "jlpt": "N4",
+      "pos": "v5b,vt"
+    },
+    "受け": {
+      "reading": "うけ",
+      "meaning": "receiving; undergoing (診察を受ける)",
+      "jlpt": "",
+      "pos": "n,n-suf"
+    },
+    "二十": {
+      "reading": "にじゅう",
+      "meaning": "twenty",
+      "jlpt": "N5",
+      "pos": "num"
+    },
+    "緑": {
+      "reading": "みどり",
+      "meaning": "green",
+      "jlpt": "N5",
+      "pos": "n,adj-no"
+    },
+    "下": {
+      "reading": "か",
+      "meaning": "under; below",
+      "jlpt": "N5",
+      "pos": "n"
+    },
+    "出発案内": {
+      "reading": "しゅっぱつあんない",
+      "meaning": "departure board / flight information",
+      "jlpt": "N3",
+      "pos": ""
+    },
+    "飛行機": {
+      "reading": "ひこうき",
+      "meaning": "airplane",
+      "jlpt": "N5",
+      "pos": "n"
+    },
+    "カウンター": {
+      "reading": "カウンター",
+      "meaning": "counter",
+      "jlpt": "N4",
+      "pos": "n"
+    },
+    "職員": {
+      "reading": "しょくいん",
+      "meaning": "staff member",
+      "jlpt": "N3",
+      "pos": "n"
+    },
+    "案内板": {
+      "reading": "あんないばん",
+      "meaning": "information sign / board",
+      "jlpt": "N3",
+      "pos": ""
+    },
+    "自動ドア": {
+      "reading": "じどうどあ",
+      "meaning": "automatic door",
+      "jlpt": "N4",
+      "pos": ""
+    },
+    "スーツケース": {
+      "reading": "すーつけーす",
+      "meaning": "suitcase",
+      "jlpt": "N4",
+      "pos": "n"
+    },
+    "搭乗券": {
+      "reading": "とうじょうけん",
+      "meaning": "boarding pass",
+      "jlpt": "N3",
+      "pos": ""
+    },
+    "椅子": {
+      "reading": "いす",
+      "meaning": "chair",
+      "jlpt": "N4",
+      "pos": "n"
+    },
+    "搭乗口": {
+      "reading": "とうじょうぐち",
+      "meaning": "boarding gate",
+      "jlpt": "N3",
+      "pos": ""
+    },
+    "遅延": {
+      "reading": "ちえん",
+      "meaning": "delay (flights, trains)",
+      "jlpt": "N3",
+      "pos": "n,vs,vi,adj-no"
+    },
+    "預け荷物": {
+      "reading": "あずけにもつ",
+      "meaning": "checked baggage",
+      "jlpt": "N3",
       "pos": ""
     },
     "窓口": {
@@ -3169,7 +3547,7 @@
     },
     "レジ": {
       "reading": "れじ",
-      "meaning": "cash register",
+      "meaning": "cash register / checkout",
       "jlpt": "N5",
       "pos": "n"
     },
@@ -3353,12 +3731,6 @@
       "jlpt": "N2",
       "pos": "n"
     },
-    "カウンター": {
-      "reading": "カウンター",
-      "meaning": "counter",
-      "jlpt": "N4",
-      "pos": "n"
-    },
     "図書館カード": {
       "reading": "としょかんカード",
       "meaning": "library card",
@@ -3376,12 +3748,6 @@
       "meaning": "return box",
       "jlpt": "N3",
       "pos": ""
-    },
-    "椅子": {
-      "reading": "いす",
-      "meaning": "chair",
-      "jlpt": "N4",
-      "pos": "n"
     },
     "案内表示": {
       "reading": "あんないひょうじ",
@@ -3616,12 +3982,6 @@
       "meaning": "table",
       "jlpt": "N5",
       "pos": "n"
-    },
-    "注文": {
-      "reading": "ちゅうもん",
-      "meaning": "order (at a restaurant)",
-      "jlpt": "N3",
-      "pos": "n,vs,vt"
     },
     "会計": {
       "reading": "かいけい",
@@ -3911,6 +4271,192 @@
       "jlpt": "N3",
       "pos": "n"
     },
+    "卵": {
+      "reading": "たまご",
+      "meaning": "egg",
+      "jlpt": "N5",
+      "pos": "n"
+    },
+    "惣菜": {
+      "reading": "そうざい",
+      "meaning": "prepared foods / deli dishes",
+      "jlpt": "N3",
+      "pos": "n"
+    },
+    "買い物かご": {
+      "reading": "かいものかご",
+      "meaning": "shopping basket",
+      "jlpt": "N4",
+      "pos": ""
+    },
+    "エコバッグ": {
+      "reading": "えこばっぐ",
+      "meaning": "reusable shopping bag",
+      "jlpt": "N4",
+      "pos": ""
+    },
+    "カート": {
+      "reading": "かーと",
+      "meaning": "shopping cart",
+      "jlpt": "N4",
+      "pos": "n"
+    },
+    "半額": {
+      "reading": "はんがく",
+      "meaning": "half price",
+      "jlpt": "N3",
+      "pos": "n"
+    },
+    "ポイントカード": {
+      "reading": "ぽいんとかーど",
+      "meaning": "points (loyalty) card",
+      "jlpt": "N3",
+      "pos": ""
+    },
+    "当日": {
+      "reading": "とうじつ",
+      "meaning": "day in question; appointed day",
+      "jlpt": "N2",
+      "pos": "n,adv"
+    },
+    "空港": {
+      "reading": "くうこう",
+      "meaning": "airport",
+      "jlpt": "N4",
+      "pos": "n"
+    },
+    "飛行": {
+      "reading": "ひこう",
+      "meaning": "flight; flying",
+      "jlpt": "N3",
+      "pos": "n,vs,vi"
+    },
+    "機": {
+      "reading": "き",
+      "meaning": "machine; device (券売機)",
+      "jlpt": "N1",
+      "pos": "n"
+    },
+    "板": {
+      "reading": "ばん",
+      "meaning": "board; plank",
+      "jlpt": "N3",
+      "pos": "n"
+    },
+    "行き先": {
+      "reading": "いきさき",
+      "meaning": "destination; whereabouts",
+      "jlpt": "",
+      "pos": "n"
+    },
+    "手続き": {
+      "reading": "てつづき",
+      "meaning": "procedure; process",
+      "jlpt": "N2",
+      "pos": "n"
+    },
+    "預ける": {
+      "reading": "あずける",
+      "meaning": "to leave (in someone's keeping); to put (in someone's care)",
+      "jlpt": "N3",
+      "pos": "v1,vt"
+    },
+    "搭乗": {
+      "reading": "とうじょう",
+      "meaning": "embarkation; boarding (a ship or aircraft)",
+      "jlpt": "",
+      "pos": "n,vs,vi"
+    },
+    "券": {
+      "reading": "けん",
+      "meaning": "ticket; coupon",
+      "jlpt": "N3",
+      "pos": "n,n-suf"
+    },
+    "受け取り": {
+      "reading": "うけとり",
+      "meaning": "receiving; receipt",
+      "jlpt": "N2",
+      "pos": "n"
+    },
+    "預け": {
+      "reading": "あずけ",
+      "meaning": "",
+      "jlpt": "",
+      "pos": ""
+    },
+    "矢印": {
+      "reading": "やじるし",
+      "meaning": "arrow (symbol); (romantic) interest (for a certain person)",
+      "jlpt": "N2",
+      "pos": "n"
+    },
+    "滑走": {
+      "reading": "かっそう",
+      "meaning": "gliding; sliding",
+      "jlpt": "",
+      "pos": "n,vs,vi"
+    },
+    "路": {
+      "reading": "ろ",
+      "meaning": "road; path",
+      "jlpt": "N5",
+      "pos": "n"
+    },
+    "離陸": {
+      "reading": "りりく",
+      "meaning": "takeoff",
+      "jlpt": "",
+      "pos": "n,vs,vi"
+    },
+    "確かめる": {
+      "reading": "たしかめる",
+      "meaning": "to make sure; to check",
+      "jlpt": "N3",
+      "pos": "v1,vt"
+    },
+    "探す": {
+      "reading": "さがす",
+      "meaning": "to search for; to look for",
+      "jlpt": "N4",
+      "pos": "v5s,vt"
+    },
+    "乗っ": {
+      "reading": "のっ",
+      "meaning": "riding; boarding (乗って)",
+      "jlpt": "",
+      "pos": ""
+    },
+    "見せる": {
+      "reading": "みせる",
+      "meaning": "to show; to display",
+      "jlpt": "N5",
+      "pos": "v1,vt"
+    },
+    "忙し": {
+      "reading": "いそがし",
+      "meaning": "busy (忙しそう = looks busy)",
+      "jlpt": "",
+      "pos": ""
+    },
+    "歩く": {
+      "reading": "あるく",
+      "meaning": "to walk",
+      "jlpt": "N5",
+      "pos": "v5k,vi"
+    },
+    "座席": {
+      "reading": "ざせき",
+      "meaning": "seat (esp. in public places or places with assigned seating); seating",
+      "jlpt": "N3",
+      "pos": "n"
+    },
+    "知らせ": {
+      "reading": "しらせ",
+      "meaning": "news; word",
+      "jlpt": "N3",
+      "pos": "n"
+    },
     "午前": {
       "reading": "ごぜん",
       "meaning": "morning; a.m.",
@@ -3976,12 +4522,6 @@
       "meaning": "if you memorize (覚えれば)",
       "jlpt": "",
       "pos": ""
-    },
-    "手続き": {
-      "reading": "てつづき",
-      "meaning": "procedure; process",
-      "jlpt": "N2",
-      "pos": "n"
     },
     "引き出す": {
       "reading": "ひきだす",
@@ -4126,12 +4666,6 @@
       "meaning": "asked; was asked (聞かれた)",
       "jlpt": "",
       "pos": ""
-    },
-    "二十": {
-      "reading": "にじゅう",
-      "meaning": "twenty; 20",
-      "jlpt": "N5",
-      "pos": "num"
     },
     "営業": {
       "reading": "えいぎょう",
@@ -4349,12 +4883,6 @@
       "jlpt": "N3",
       "pos": "n,vs,vt"
     },
-    "入り": {
-      "reading": "はいり",
-      "meaning": "entering; entrance",
-      "jlpt": "",
-      "pos": "n,n-suf"
-    },
     "処方": {
       "reading": "しょほう",
       "meaning": "prescription (of medicine); formula",
@@ -4366,12 +4894,6 @@
       "meaning": "",
       "jlpt": "",
       "pos": ""
-    },
-    "見せる": {
-      "reading": "みせる",
-      "meaning": "to show; to display",
-      "jlpt": "N5",
-      "pos": "v1,vt"
     },
     "回数": {
       "reading": "かいすう",
@@ -4396,12 +4918,6 @@
       "meaning": "peace of mind; relief",
       "jlpt": "N4",
       "pos": "n,adj-na,vs,vi"
-    },
-    "受け": {
-      "reading": "うけ",
-      "meaning": "receiving; undergoing (診察を受ける)",
-      "jlpt": "",
-      "pos": "n,n-suf"
     },
     "提示": {
       "reading": "ていじ",
@@ -4438,12 +4954,6 @@
       "meaning": "patient",
       "jlpt": "N3",
       "pos": "n"
-    },
-    "運ぶ": {
-      "reading": "はこぶ",
-      "meaning": "to carry; to transport",
-      "jlpt": "N4",
-      "pos": "v5b,vt"
     },
     "担ぐ": {
       "reading": "かつぐ",
@@ -4486,12 +4996,6 @@
       "meaning": "afternoon; p.m.",
       "jlpt": "N5",
       "pos": "n,adv"
-    },
-    "絵本": {
-      "reading": "えほん",
-      "meaning": "picture book",
-      "jlpt": "",
-      "pos": "n"
     },
     "順番": {
       "reading": "じゅんばん",
@@ -4546,12 +5050,6 @@
       "meaning": "looking up (in a dictionary); referring to",
       "jlpt": "",
       "pos": ""
-    },
-    "文": {
-      "reading": "ぶん",
-      "meaning": "sentence; passage; text",
-      "jlpt": "N1",
-      "pos": "n"
     },
     "書き写す": {
       "reading": "かきうつす",
@@ -4685,12 +5183,6 @@
       "jlpt": "N3",
       "pos": "n"
     },
-    "機": {
-      "reading": "き",
-      "meaning": "machine; device (券売機)",
-      "jlpt": "N1",
-      "pos": "n"
-    },
     "印刷": {
       "reading": "いんさつ",
       "meaning": "printing",
@@ -4732,12 +5224,6 @@
       "meaning": "corridor; hallway",
       "jlpt": "N5",
       "pos": "n"
-    },
-    "歩く": {
-      "reading": "あるく",
-      "meaning": "to walk",
-      "jlpt": "N5",
-      "pos": "v5k,vi"
     },
     "匂い": {
       "reading": "におい",
@@ -4810,12 +5296,6 @@
       "meaning": "breathing; respiration",
       "jlpt": "N3",
       "pos": "n,vs,vt,vi"
-    },
-    "欠かせ": {
-      "reading": "かかせ",
-      "meaning": "indispensable; cannot be omitted (欠かせない)",
-      "jlpt": "",
-      "pos": ""
     },
     "入浴": {
       "reading": "にゅうよく",
@@ -4961,12 +5441,6 @@
       "jlpt": "N1",
       "pos": "n"
     },
-    "下": {
-      "reading": "もと",
-      "meaning": "under; below",
-      "jlpt": "N5",
-      "pos": "n"
-    },
     "滑る": {
       "reading": "すべる",
       "meaning": "to slide; to glide",
@@ -5027,12 +5501,6 @@
       "jlpt": "",
       "pos": "n,adj-no"
     },
-    "姿": {
-      "reading": "すがた",
-      "meaning": "figure; form",
-      "jlpt": "N3",
-      "pos": "n"
-    },
     "箱": {
       "reading": "ばこ",
       "meaning": "box; case",
@@ -5086,12 +5554,6 @@
       "meaning": "express; special delivery",
       "jlpt": "N2",
       "pos": "n,vs,vt"
-    },
-    "緑": {
-      "reading": "みどり",
-      "meaning": "green; greenery",
-      "jlpt": "N5",
-      "pos": "n,adj-no"
     },
     "量る": {
       "reading": "はかる",
@@ -5237,12 +5699,6 @@
       "jlpt": "N4",
       "pos": "n"
     },
-    "卵": {
-      "reading": "たまご",
-      "meaning": "eggs; egg",
-      "jlpt": "N5",
-      "pos": "n"
-    },
     "教える": {
       "reading": "おしえる",
       "meaning": "to teach; to instruct",
@@ -5339,12 +5795,6 @@
       "jlpt": "N3",
       "pos": "n,adj-no"
     },
-    "空気": {
-      "reading": "くうき",
-      "meaning": "air; atmosphere",
-      "jlpt": "N4",
-      "pos": "n"
-    },
     "両側": {
       "reading": "りょうがわ",
       "meaning": "both sides",
@@ -5356,12 +5806,6 @@
       "meaning": "",
       "jlpt": "",
       "pos": ""
-    },
-    "並び": {
-      "reading": "ならび",
-      "meaning": "line; row",
-      "jlpt": "",
-      "pos": "n"
     },
     "砂利": {
       "reading": "じゃり",
@@ -5591,12 +6035,6 @@
       "jlpt": "",
       "pos": "n"
     },
-    "動き": {
-      "reading": "うごき",
-      "meaning": "movement; move",
-      "jlpt": "N1",
-      "pos": "n"
-    },
     "自転": {
       "reading": "じてん",
       "meaning": "rotation (on an axis); rotation (under its own power)",
@@ -5693,17 +6131,113 @@
       "jlpt": "N2",
       "pos": "n,vs,vi"
     },
-    "点": {
-      "reading": "てん",
-      "meaning": "dot; spot",
-      "jlpt": "N4",
-      "pos": "n"
-    },
     "避ける": {
       "reading": "さける",
       "meaning": "to avoid (physical contact with); to avoid (situation)",
       "jlpt": "N3",
       "pos": "v1,vt"
+    },
+    "夕方": {
+      "reading": "ゆうがた",
+      "meaning": "early evening (usu. from 3pm to 6pm); dusk",
+      "jlpt": "N5",
+      "pos": "n,adv"
+    },
+    "売り場": {
+      "reading": "うりば",
+      "meaning": "selling area; counter",
+      "jlpt": "N4",
+      "pos": "n"
+    },
+    "夕ご飯": {
+      "reading": "ゆうごはん",
+      "meaning": "dinner; evening meal",
+      "jlpt": "",
+      "pos": ""
+    },
+    "焼きたて": {
+      "reading": "やきたて",
+      "meaning": "freshly baked; just grilled",
+      "jlpt": "",
+      "pos": ""
+    },
+    "詰める": {
+      "reading": "つめる",
+      "meaning": "to stuff into; to jam",
+      "jlpt": "N3",
+      "pos": "v1,vt"
+    },
+    "重く": {
+      "reading": "おもく",
+      "meaning": "heavy; heavily (重くて)",
+      "jlpt": "",
+      "pos": ""
+    },
+    "両手": {
+      "reading": "りょうて",
+      "meaning": "both hands; both arms",
+      "jlpt": "",
+      "pos": "n"
+    },
+    "旬": {
+      "reading": "しゅん",
+      "meaning": "season (for fruit, seafood, etc.); best time of the year (for)",
+      "jlpt": "",
+      "pos": "n,adj-no"
+    },
+    "食材": {
+      "reading": "しょくざい",
+      "meaning": "foodstuff; ingredient",
+      "jlpt": "",
+      "pos": "n"
+    },
+    "献立": {
+      "reading": "こんだて",
+      "meaning": "menu; bill of fare",
+      "jlpt": "N2",
+      "pos": "n"
+    },
+    "新鮮": {
+      "reading": "しんせん",
+      "meaning": "fresh",
+      "jlpt": "N3",
+      "pos": "adj-na"
+    },
+    "焼い": {
+      "reading": "やい",
+      "meaning": "grilling; baking (焼いて)",
+      "jlpt": "",
+      "pos": ""
+    },
+    "冷蔵": {
+      "reading": "れいぞう",
+      "meaning": "cold storage; refrigeration",
+      "jlpt": "N1",
+      "pos": "n,vs,vt"
+    },
+    "庫": {
+      "reading": "こ",
+      "meaning": "warehouse; storehouse",
+      "jlpt": "N1",
+      "pos": "n"
+    },
+    "個": {
+      "reading": "こ",
+      "meaning": "counter for (small) things or pieces; counter for military units",
+      "jlpt": "N1",
+      "pos": "ctr"
+    },
+    "選ぶ": {
+      "reading": "えらぶ",
+      "meaning": "to choose; to select",
+      "jlpt": "N4",
+      "pos": "v5b,vt"
+    },
+    "安く": {
+      "reading": "やすく",
+      "meaning": "cheaply; at a low price (安く買う)",
+      "jlpt": "",
+      "pos": ""
     },
     "御握り": {
       "reading": "おにぎり",
@@ -5813,6 +6347,12 @@
       "jlpt": "",
       "pos": "n,vs,vt"
     },
+    "オムレツ": {
+      "reading": "オムレツ",
+      "meaning": "omelette; omelet",
+      "jlpt": "",
+      "pos": "n"
+    },
     "カード": {
       "reading": "カード",
       "meaning": "card (information, filing, etc.); card (greetings, congratulations, etc.)",
@@ -5841,6 +6381,12 @@
       "reading": "ゲート",
       "meaning": "gate (for entry, boarding, etc.); gate",
       "jlpt": "",
+      "pos": "n"
+    },
+    "コーナー": {
+      "reading": "コーナー",
+      "meaning": "corner; bend",
+      "jlpt": "N1",
       "pos": "n"
     },
     "コピー": {
@@ -5879,6 +6425,12 @@
       "jlpt": "N2",
       "pos": "adj-na"
     },
+    "ターミナル": {
+      "reading": "ターミナル",
+      "meaning": "terminal",
+      "jlpt": "",
+      "pos": "n"
+    },
     "タイトル": {
       "reading": "タイトル",
       "meaning": "title",
@@ -5903,6 +6455,12 @@
       "jlpt": "N1",
       "pos": "n"
     },
+    "バッグ": {
+      "reading": "バッグ",
+      "meaning": "bag",
+      "jlpt": "N3",
+      "pos": "n"
+    },
     "ペット": {
       "reading": "ペット",
       "meaning": "pet; trumpet",
@@ -5919,6 +6477,12 @@
       "reading": "ボトル",
       "meaning": "bottle",
       "jlpt": "",
+      "pos": "n"
+    },
+    "ポイント": {
+      "reading": "ポイント",
+      "meaning": "point (of a story, argument, etc.); key point",
+      "jlpt": "N1",
       "pos": "n"
     },
     "ライト": {
@@ -6017,6 +6581,12 @@
       "jlpt": "N5",
       "pos": "n,adj-no"
     },
+    "一本": {
+      "reading": "いっぽん",
+      "meaning": "one long cylindrical thing; one film, TV show, etc.",
+      "jlpt": "",
+      "pos": "n"
+    },
     "溢れる": {
       "reading": "あふれる",
       "meaning": "to overflow; to brim over",
@@ -6058,6 +6628,12 @@
       "meaning": "to speak to; to call out to (声をかける)",
       "jlpt": "N5",
       "pos": "v1,vt"
+    },
+    "滑走路": {
+      "reading": "かっそうろ",
+      "meaning": "runway; airstrip",
+      "jlpt": "",
+      "pos": "n"
     },
     "間違える": {
       "reading": "まちがえる",
@@ -6161,6 +6737,12 @@
       "jlpt": "N4",
       "pos": "v1-s,vt"
     },
+    "此処": {
+      "reading": "ここ",
+      "meaning": "here; this place",
+      "jlpt": "N5",
+      "pos": "pn"
+    },
     "差し込む": {
       "reading": "さしこむ",
       "meaning": "to insert; to put in",
@@ -6263,6 +6845,12 @@
       "jlpt": "",
       "pos": "adv"
     },
+    "焼く": {
+      "reading": "やく",
+      "meaning": "to burn; to roast",
+      "jlpt": "N4",
+      "pos": "v5k,vt"
+    },
     "照らす": {
       "reading": "てらす",
       "meaning": "to shine on; to illuminate",
@@ -6364,6 +6952,12 @@
       "meaning": "to dye; to colour",
       "jlpt": "N1",
       "pos": "v1,vt"
+    },
+    "総菜": {
+      "reading": "そうざい",
+      "meaning": "small dish (served as a part of an ordinary household meal); side dish",
+      "jlpt": "",
+      "pos": "n"
     },
     "走り回る": {
       "reading": "はしりまわる",
@@ -6521,6 +7115,12 @@
       "jlpt": "N2",
       "pos": "v5r,vt"
     },
+    "比べる": {
+      "reading": "くらべる",
+      "meaning": "to compare; to make a comparison (between)",
+      "jlpt": "N4",
+      "pos": "v1,vt"
+    },
     "非常口": {
       "reading": "ひじょうぐち",
       "meaning": "emergency exit",
@@ -6665,6 +7265,12 @@
       "jlpt": "N3",
       "pos": "v5r,vi"
     },
+    "流れる": {
+      "reading": "ながれる",
+      "meaning": "to stream; to flow (liquid, time, etc.)",
+      "jlpt": "N3",
+      "pos": "v1,vi"
+    },
     "涼しい": {
       "reading": "すずしい",
       "meaning": "cool; refreshing",
@@ -6676,6 +7282,12 @@
       "meaning": "next (to); adjoining",
       "jlpt": "N5",
       "pos": "adj-no,n"
+    },
+    "冷蔵庫": {
+      "reading": "れいぞうこ",
+      "meaning": "refrigerator; fridge",
+      "jlpt": "N5",
+      "pos": "n"
     },
     "茹でる": {
       "reading": "ゆでる",
@@ -6743,11 +7355,17 @@
       "jlpt": "N4",
       "pos": "n"
     },
-    "選ぶ": {
-      "reading": "えらぶ",
-      "meaning": "to choose; to select",
-      "jlpt": "N4",
-      "pos": "v5b,vt"
+    "御数": {
+      "reading": "おかず",
+      "meaning": "small dish (usu. one of several accompanying rice); side dish",
+      "jlpt": "N2",
+      "pos": "n"
+    },
+    "おかず": {
+      "reading": "おかず",
+      "meaning": "small dish (usu. one of several accompanying rice); side dish",
+      "jlpt": "N2",
+      "pos": "n"
     },
     "行う": {
       "reading": "おこなう",
@@ -6767,6 +7385,18 @@
       "jlpt": "N5",
       "pos": "v5r,vi"
     },
+    "籠": {
+      "reading": "かご",
+      "meaning": "basket (shopping, etc.); hamper",
+      "jlpt": "N3",
+      "pos": "n"
+    },
+    "かご": {
+      "reading": "かご",
+      "meaning": "basket (shopping, etc.); hamper",
+      "jlpt": "N3",
+      "pos": "n"
+    },
     "切っ掛け": {
       "reading": "きっかけ",
       "meaning": "chance; start",
@@ -6778,12 +7408,6 @@
       "meaning": "pretty; lovely",
       "jlpt": "N5",
       "pos": "adj-na"
-    },
-    "探す": {
-      "reading": "さがす",
-      "meaning": "to search for; to look for",
-      "jlpt": "N4",
-      "pos": "v5s,vt"
     },
     "勧める": {
       "reading": "すすめる",
@@ -6820,6 +7444,18 @@
       "meaning": "lunch; midday meal",
       "jlpt": "N5",
       "pos": "n"
+    },
+    "広がる": {
+      "reading": "ひろがる",
+      "meaning": "to spread (out); to extend",
+      "jlpt": "N3",
+      "pos": "v5r,vi"
+    },
+    "塞がる": {
+      "reading": "ふさがる",
+      "meaning": "to be closed; to be blocked",
+      "jlpt": "N2",
+      "pos": "v5r,vi"
     },
     "振り込み": {
       "reading": "ふりこみ",
@@ -6904,6 +7540,12 @@
       "meaning": "account number (bank, etc.)",
       "jlpt": "",
       "pos": "n"
+    },
+    "エコ": {
+      "reading": "エコ",
+      "meaning": "ecological; eco-",
+      "jlpt": "",
+      "pos": "adj-na,pref"
     },
     "混む": {
       "reading": "こむ",
@@ -7036,6 +7678,12 @@
       "meaning": "phone (as in スマートフォン, smartphone)",
       "jlpt": "",
       "pos": ""
+    },
+    "POS": {
+      "reading": "ポス",
+      "meaning": "POS register / self-checkout",
+      "jlpt": "N3",
+      "pos": "noun"
     }
   }
 }

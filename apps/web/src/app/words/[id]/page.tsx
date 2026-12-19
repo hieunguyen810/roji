@@ -101,8 +101,8 @@ export default async function WordDetailPage({
               <p className="text-xs font-semibold uppercase tracking-widest text-[rgb(var(--color-fg-subtle))] mb-2">
                 Japanese Word
               </p>
-              <div className="flex items-center gap-3">
-                <div className="text-5xl font-serif leading-none">{word.text}</div>
+              <div className="flex min-w-0 items-center gap-3">
+                <div className="min-w-0 break-all text-4xl font-serif leading-tight sm:text-5xl">{word.text}</div>
                 <ListenButton text={word.text} ariaLabel="Listen to word pronunciation" />
               </div>
             </div>
@@ -111,8 +111,8 @@ export default async function WordDetailPage({
               <p className="text-xs font-semibold uppercase tracking-widest text-[rgb(var(--color-fg-subtle))] mb-2">
                 Reading
               </p>
-              <div className="flex items-center gap-3">
-                <div className="text-2xl font-mono text-[rgb(var(--color-fg-muted))]">
+              <div className="flex min-w-0 items-center gap-3">
+                <div className="min-w-0 break-all text-xl font-mono text-[rgb(var(--color-fg-muted))] sm:text-2xl">
                   {word.reading}
                 </div>
                 <ListenButton text={word.reading} ariaLabel="Listen to reading" />
@@ -260,7 +260,7 @@ export default async function WordDetailPage({
                       <span className="font-semibold text-[rgb(var(--color-fg-subtle))] w-20 flex-shrink-0">
                         {form}
                       </span>
-                      <span className="font-mono">{val}</span>
+                      <span className="min-w-0 break-all font-mono">{val}</span>
                     </div>
                   ))}
                   {Object.entries(c.forms).length > 6 && (

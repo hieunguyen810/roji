@@ -1,7 +1,7 @@
 {
   "metadata": {
     "name": "Real-world coordinates for Roji places and landmarks",
-    "note": "Latitude/longitude for the 14 explorable scenes and the map landmarks. scripts/tokyo_geo.py projects these into the basemap's coordinate space; scripts/generate_tokyo_basemap.py uses the same projection for the OSM geometry. Generic scenes (conbini, school, home, onsen, ...) are placed in the neighbourhood they represent."
+    "note": "Latitude/longitude for the 16 explorable scenes and the map landmarks. scripts/tokyo_geo.py projects these into the basemap's coordinate space; scripts/generate_tokyo_basemap.py uses the same projection for the OSM geometry. Generic scenes (conbini, school, home, onsen, ...) are placed in the neighbourhood they represent."
   },
   "districts": {
     "shinjuku": { "lat": 35.6938, "lon": 139.7034, "nameJa": "新宿" },
@@ -16,11 +16,13 @@
   "positions": {
     "street":     { "lat": 35.6595, "lon": 139.7005 },
     "conbini":    { "lat": 35.6520, "lon": 139.7120 },
+    "supermarket": { "lat": 35.6455, "lon": 139.6680 },
     "school":     { "lat": 35.6980, "lon": 139.7120 },
     "hospital":   { "lat": 35.6910, "lon": 139.7220 },
     "bank":       { "lat": 35.6640, "lon": 139.6850 },
     "restaurant": { "lat": 35.6610, "lon": 139.7200 },
     "station":    { "lat": 35.6580, "lon": 139.7016 },
+    "airport":    { "lat": 35.6190, "lon": 139.7520 },
     "park":       { "lat": 35.6715, "lon": 139.6955 },
     "shrine":     { "lat": 35.6764, "lon": 139.6993 },
     "office":     { "lat": 35.6850, "lon": 139.7450 },

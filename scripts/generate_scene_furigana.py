@@ -35,8 +35,8 @@ MAX_MERGE = 6  # longest dictionary word (in tokens) we will merge across
 
 # Stable chooser / walk order for the Places tab. Unknown ids sort last.
 PLACE_ORDER = [
-    "street", "conbini", "school", "hospital", "bank", "restaurant",
-    "station", "park", "shrine", "office", "home", "library",
+    "street", "conbini", "supermarket", "school", "hospital", "bank", "restaurant",
+    "station", "airport", "park", "shrine", "office", "home", "library",
     "postoffice", "onsen",
 ]
 

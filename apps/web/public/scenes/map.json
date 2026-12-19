@@ -1,8 +1,8 @@
 {
   "metadata": {
     "name": "Roji Places minimap",
-    "nodeCount": 14,
-    "edgeCount": 30,
+    "nodeCount": 16,
+    "edgeCount": 36,
     "landmarkCount": 22,
     "basemap": "/maps/tokyo-base.svg"
   },
@@ -22,6 +22,14 @@
       "x": 47.179,
       "y": 58.206,
       "objectCount": 9
+    },
+    {
+      "id": "supermarket",
+      "name": "Supermarket",
+      "nameJa": "スーパー",
+      "x": 24.615,
+      "y": 62.309,
+      "objectCount": 12
     },
     {
       "id": "school",
@@ -62,6 +70,14 @@
       "x": 41.846,
       "y": 54.418,
       "objectCount": 9
+    },
+    {
+      "id": "airport",
+      "name": "Airport",
+      "nameJa": "空港",
+      "x": 67.692,
+      "y": 79.036,
+      "objectCount": 11
     },
     {
       "id": "park",
@@ -122,6 +138,18 @@
   ],
   "edges": [
     {
+      "from": "airport",
+      "to": "office"
+    },
+    {
+      "from": "airport",
+      "to": "onsen"
+    },
+    {
+      "from": "airport",
+      "to": "station"
+    },
+    {
       "from": "bank",
       "to": "office"
     },
@@ -152,6 +180,10 @@
     {
       "from": "conbini",
       "to": "street"
+    },
+    {
+      "from": "conbini",
+      "to": "supermarket"
     },
     {
       "from": "home",
@@ -230,6 +262,10 @@
       "to": "station"
     },
     {
+      "from": "restaurant",
+      "to": "supermarket"
+    },
+    {
       "from": "school",
       "to": "shrine"
     },
@@ -240,6 +276,10 @@
     {
       "from": "station",
       "to": "street"
+    },
+    {
+      "from": "street",
+      "to": "supermarket"
     }
   ],
   "landmarks": [

@@ -77,6 +77,26 @@ export interface SceneConnection {
   bbox: [number, number, number, number];
 }
 
+/** A scripted person standing in the scene. Tapping opens a dialogue drawer. */
+export interface SceneNpc {
+  id: string;
+  label: string;
+  bbox: [number, number, number, number];
+  greetingJa: string;
+  greetingEn?: string;
+  lines: DialogueLine[];
+}
+
+/** Japanese environmental signage overlaid on the art. Clickable when vocab is set. */
+export interface SceneSign {
+  id: string;
+  text: string;
+  bbox: [number, number, number, number];
+  vertical?: boolean;
+  tone?: "dark" | "red" | "paper";
+  vocab?: Vocab;
+}
+
 export interface Scene {
   id: string;
   name: string;
@@ -86,6 +106,8 @@ export interface Scene {
   background: string;
   connections?: SceneConnection[];
   objects: SceneObject[];
+  npcs?: SceneNpc[];
+  signs?: SceneSign[];
   story?: string | string[];
   storyFurigana?: FuriganaSegment[][];
   errands?: (string | Errand)[];

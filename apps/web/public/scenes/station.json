@@ -10,50 +10,60 @@
       "to": "street",
       "label": "渋谷の街へ",
       "bbox": [
-        4,
-        4,
-        140,
-        52
+        60,
+        300,
+        180,
+        90
       ]
     },
     {
       "to": "restaurant",
       "label": "レストランへ",
       "bbox": [
-        810,
-        4,
-        146,
-        52
+        300,
+        452,
+        130,
+        76
       ]
     },
     {
       "to": "office",
       "label": "会社へ",
       "bbox": [
-        4,
-        60,
-        32,
-        170
+        450,
+        452,
+        130,
+        76
       ]
     },
     {
       "to": "bank",
       "label": "銀行へ",
       "bbox": [
-        924,
-        60,
-        32,
-        170
+        615,
+        478,
+        80,
+        52
       ]
     },
     {
       "to": "hospital",
       "label": "病院へ",
       "bbox": [
-        4,
-        240,
-        32,
-        154
+        220,
+        452,
+        70,
+        76
+      ]
+    },
+    {
+      "to": "airport",
+      "label": "空港へ",
+      "bbox": [
+        760,
+        200,
+        120,
+        150
       ]
     }
   ],
@@ -302,7 +312,7 @@
         60,
         140,
         120,
-        140
+        260
       ],
       "vocab": {
         "word": "券売機",
@@ -556,9 +566,9 @@
       "label": "電車",
       "bbox": [
         350,
-        160,
+        114,
         550,
-        230
+        276
       ],
       "vocab": {
         "word": "電車",
@@ -668,7 +678,7 @@
         64,
         414,
         146,
-        70
+        76
       ],
       "vocab": {
         "word": "ベンチ",
@@ -831,10 +841,10 @@
       "id": "suica",
       "label": "ICカード",
       "bbox": [
-        700,
-        408,
+        310,
+        340,
         70,
-        64
+        132
       ],
       "vocab": {
         "word": "ICカード",
@@ -2197,5 +2207,107 @@
         "key": "。"
       }
     ]
+  ],
+  "npcs": [
+    {
+      "id": "station-staff",
+      "label": "駅員",
+      "bbox": [
+        175,
+        192,
+        62,
+        108
+      ],
+      "greetingJa": "いらっしゃいませ。切符はお持ちですか。",
+      "greetingEn": "Welcome. Do you have your ticket?",
+      "lines": [
+        {
+          "speaker": "駅員",
+          "ja": "いらっしゃいませ。切符はお持ちですか。",
+          "en": "Welcome. Do you have your ticket?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "はい、持っています。電車はどこですか。",
+          "en": "Yes, I do. Where is the train?"
+        },
+        {
+          "speaker": "駅員",
+          "ja": "ホームはあちらです。気をつけてください。",
+          "en": "The platform is over there. Please take care."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "ありがとうございます。",
+          "en": "Thank you."
+        }
+      ]
+    },
+    {
+      "id": "passenger",
+      "label": "乗客",
+      "bbox": [
+        657,
+        254,
+        84,
+        140
+      ],
+      "greetingJa": "電車はもう来るでしょうか。",
+      "greetingEn": "I wonder if the train is coming soon.",
+      "lines": [
+        {
+          "speaker": "乗客",
+          "ja": "電車はもう来るでしょうか。",
+          "en": "I wonder if the train is coming soon."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "時刻表を見ましたか。",
+          "en": "Did you check the timetable?"
+        },
+        {
+          "speaker": "乗客",
+          "ja": "見ました。あと三分です。",
+          "en": "I did. It's in three minutes."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "よかったですね。",
+          "en": "That's good."
+        }
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "id": "station-name",
+      "text": "渋谷駅",
+      "bbox": [
+        202,
+        47,
+        116,
+        22
+      ],
+      "tone": "dark"
+    },
+    {
+      "id": "station-exit",
+      "text": "出口",
+      "bbox": [
+        290,
+        230,
+        38,
+        56
+      ],
+      "vertical": true,
+      "tone": "dark",
+      "vocab": {
+        "word": "出口",
+        "reading": "しゅつぐち",
+        "meaning": "exit",
+        "jlpt": "N4",
+        "example": "出口はあちらです。"
+      }
+    }
   ]
 }

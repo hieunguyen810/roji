@@ -43,11 +43,14 @@
     <rect x="56" y="136" width="24" height="22" fill="#fff8ee" class="hair"/>
     <rect x="88" y="134" width="18" height="24" rx="2" fill="#4f8a5b" class="hair"/>
     <rect x="114" y="138" width="20" height="20" rx="2" fill="#d1495b" class="hair"/>
+    <rect x="56" y="166" width="18" height="22" rx="3" fill="#4f46e5" class="hair"/>
+    <rect x="88" y="168" width="16" height="20" rx="3" fill="#d1495b" class="hair"/>
+    <rect x="114" y="166" width="20" height="22" rx="3" fill="#efc04a" class="hair"/>
     <path d="M52 100 V188" fill="none" class="hair"/>
   </g>
 
   <!-- Examination room door with a small sign plate -->
-  <g id="exam-room" data-bbox="190,120,80,210">
+  <g id="exam-room" data-bbox="190,120,80,218">
     <rect x="204" y="120" width="52" height="22" rx="3" fill="#fff8ee" class="thin"/>
     <circle cx="230" cy="131" r="7" fill="#4f46e5" class="hair"/>
     <rect x="190" y="148" width="80" height="182" fill="#9c6a42" class="ink"/>
@@ -55,6 +58,10 @@
     <rect x="208" y="168" width="44" height="42" fill="#cfe3ef" class="thin"/>
     <circle cx="252" cy="250" r="5" fill="#efc04a" class="thin"/>
     <rect x="210" y="300" width="40" height="14" fill="#8f8a80" class="thin"/>
+    <rect x="202" y="142" width="8" height="6" fill="#6e6a62"/>
+    <rect x="250" y="142" width="8" height="6" fill="#6e6a62"/>
+    <rect x="260" y="196" width="6" height="16" fill="#6e6a62" class="thin"/>
+    <rect x="186" y="330" width="88" height="8" fill="#8f8a80" class="thin"/>
   </g>
 
   <!-- Pharmacy counter with a green and red cross sign -->
@@ -67,6 +74,7 @@
     <rect x="664" y="272" width="16" height="22" rx="2" fill="#6fa8c7" class="hair"/>
     <rect x="686" y="276" width="14" height="18" rx="2" fill="#efc04a" class="hair"/>
     <rect x="706" y="274" width="16" height="20" rx="2" fill="#4f8a5b" class="hair"/>
+    <path d="M796 294 Q810 282 824 294 Z" fill="#d8d2c8" class="thin"/>
     <rect x="620" y="294" width="230" height="12" rx="3" fill="#dcaa7f" class="ink"/>
     <rect x="630" y="306" width="210" height="58" fill="#c08a5e" class="ink"/>
     <rect x="644" y="316" width="60" height="38" fill="#dcaa7f" class="thin"/>
@@ -79,12 +87,14 @@
     <ellipse cx="896" cy="394" rx="28" ry="6" fill="#8f8a80"/>
     <rect x="882" y="358" width="11" height="34" fill="#6e6a62" class="thin"/>
     <rect x="900" y="358" width="11" height="34" fill="#6e6a62" class="thin"/>
+    <rect x="877" y="390" width="16" height="7" fill="#2b2320" class="thin"/>
+    <rect x="897" y="390" width="16" height="7" fill="#2b2320" class="thin"/>
     <path d="M870 356 L874 308 Q896 296 918 308 L922 356 Z" fill="#fff8ee" class="ink"/>
     <path d="M874 320 L864 348 M918 320 L928 348" fill="none" class="thin"/>
     <path d="M884 306 L896 320 L908 306 Z" fill="#d1495b" class="thin"/>
     <rect x="904" y="334" width="10" height="12" fill="#cfe3ef" class="hair"/>
-    <circle cx="896" cy="280" r="18" fill="#efc04a" class="ink"/>
-    <path d="M878 276 Q896 258 914 276" fill="none" class="thin"/>
+    <circle cx="896" cy="280" r="18" fill="#dcaa7f" class="ink"/>
+    <path d="M878 278 A18 18 0 0 1 914 278 Z" fill="#2b2320" class="hair"/>
     <path d="M880 266 L896 254 L912 266 Z" fill="#fff8ee" class="ink"/>
     <rect x="894" y="257" width="4" height="10" fill="#d1495b" class="hair"/>
     <rect x="891" y="260" width="10" height="4" fill="#d1495b" class="hair"/>
@@ -95,13 +105,17 @@
     <ellipse cx="540" cy="396" rx="32" ry="6" fill="#8f8a80"/>
     <rect x="526" y="360" width="10" height="34" fill="#6e6a62" class="thin"/>
     <rect x="544" y="360" width="10" height="34" fill="#6e6a62" class="thin"/>
+    <rect x="522" y="392" width="16" height="7" fill="#2b2320" class="thin"/>
+    <rect x="542" y="392" width="16" height="7" fill="#2b2320" class="thin"/>
     <path d="M512 360 L516 318 Q540 304 564 318 L568 360 Z" fill="#fff8ee" class="ink"/>
     <path d="M528 318 L540 334 L552 318" fill="#d8d2c8" class="thin"/>
-    <circle cx="540" cy="292" r="17" fill="#efc04a" class="ink"/>
-    <path d="M523 288 Q540 272 557 288" fill="none" class="thin"/>
+    <circle cx="540" cy="292" r="17" fill="#dcaa7f" class="ink"/>
+    <path d="M523 290 A17 17 0 0 1 557 290 Z" fill="#2b2320" class="hair"/>
     <path d="M528 326 Q524 348 538 348 Q550 348 552 330" fill="none" class="thin"/>
     <circle cx="538" cy="352" r="4" fill="#6e6a62" class="hair"/>
     <rect x="553" y="338" width="9" height="12" fill="#cfe3ef" class="hair"/>
+    <rect x="520" y="340" width="14" height="16" fill="none" stroke="#d8d2c8" stroke-width="1.5"/>
+    <rect x="548" y="356" width="14" height="14" fill="none" stroke="#d8d2c8" stroke-width="1.5"/>
   </g>
 
   <!-- Reception desk with a small monitor -->
@@ -109,11 +123,14 @@
     <rect x="298" y="278" width="68" height="26" rx="3" fill="#4f46e5" class="ink"/>
     <rect x="324" y="304" width="12" height="4" fill="#6e6a62" class="thin"/>
     <rect x="302" y="282" width="26" height="4" fill="#fff8ee" class="hair"/>
+    <rect x="332" y="288" width="8" height="12" fill="#fff8ee" class="hair"/>
+    <rect x="344" y="284" width="8" height="16" fill="#fff8ee" class="hair"/>
     <rect x="120" y="304" width="350" height="16" rx="3" fill="#dcaa7f" class="ink"/>
     <rect x="128" y="320" width="334" height="94" fill="#c08a5e" class="ink"/>
     <rect x="128" y="320" width="334" height="6" fill="#9c6a42" class="hair"/>
     <rect x="142" y="334" width="306" height="68" fill="#dcaa7f" class="thin"/>
     <path d="M240 334 V402 M340 334 V402" fill="none" class="thin"/>
+    <rect x="128" y="402" width="334" height="12" fill="#9c6a42" class="thin"/>
   </g>
 
   <!-- Prescription slip on the counter -->
@@ -143,10 +160,13 @@
     <rect x="804" y="468" width="8" height="22" fill="#6e6a62" class="thin"/>
     <rect x="900" y="468" width="8" height="22" fill="#6e6a62" class="thin"/>
     <rect x="690" y="452" width="26" height="8" fill="#fff8ee" class="hair"/>
+    <rect x="830" y="452" width="26" height="8" fill="#efc04a" class="hair"/>
+    <rect x="646" y="442" width="10" height="26" rx="3" fill="#4f46e5" class="thin"/>
+    <rect x="916" y="442" width="10" height="26" rx="3" fill="#4f46e5" class="thin"/>
   </g>
 
   <!-- Wheeled stretcher on the floor -->
-  <g id="stretcher" data-bbox="304,434,220,66">
+  <g id="stretcher" data-bbox="304,352,220,148">
     <ellipse cx="412" cy="494" rx="108" ry="6" fill="#8f8a80"/>
     <rect x="310" y="452" width="198" height="12" rx="4" fill="#8f8a80" class="ink"/>
     <path d="M330 464 V476 M488 464 V476" fill="none" class="thin"/>
@@ -159,6 +179,10 @@
     <rect x="378" y="436" width="112" height="18" rx="4" fill="#6fa8c7" class="thin"/>
     <path d="M340 452 V440 H468 V452" fill="none" class="thin"/>
     <path d="M508 458 H524 V448" fill="none" class="thin"/>
+    <path d="M330 440 V384" stroke="#8f8a80" stroke-width="3" fill="none"/>
+    <path d="M322 384 H338" stroke="#8f8a80" stroke-width="3" fill="none"/>
+    <rect x="320" y="356" width="20" height="28" rx="4" fill="#cfe3ef" class="thin"/>
+    <path d="M340 384 Q360 420 382 442" fill="none" stroke="#6fa8c7" stroke-width="2"/>
   </g>
 
   <!-- Foreground plant and floor accent -->

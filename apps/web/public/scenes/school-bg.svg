@@ -36,6 +36,8 @@
     <rect x="30" y="266" width="300" height="30" fill="#77a482"/>
     <rect x="30" y="282" width="300" height="14" fill="#dcaa7f" class="thin"/>
     <path d="M130 76 V296 M230 76 V296 M30 184 H330" class="thin" fill="none"/>
+    <path d="M44 300 L110 90" fill="none" stroke="#fff8ee" stroke-width="10" opacity="0.35"/>
+    <rect x="24" y="70" width="312" height="14" fill="#d1495b" class="thin"/>
     <rect x="24" y="294" width="312" height="8" fill="#9c6a42" class="thin"/>
   </g>
 
@@ -44,6 +46,7 @@
     <circle cx="392" cy="110" r="20" fill="none" class="thin"/>
     <path d="M392 110 V94 M392 110 L404 116" class="thin" fill="none"/>
     <circle cx="392" cy="110" r="2.5" fill="#2b2320"/>
+    <path d="M392 110 L384 122" stroke="#d1495b" stroke-width="1.5" fill="none"/>
     <g class="hair" fill="none">
       <path d="M392 92 V96 M410 110 H406 M392 128 V124 M374 110 H378"/>
     </g>
@@ -57,32 +60,38 @@
       <circle cx="812" cy="140" r="22"/>
       <path d="M790 140 H834 M812 118 V162"/>
     </g>
+    <rect x="820" y="96" width="84" height="14" fill="#fff8ee" opacity="0.85"/>
+    <path d="M548 134 H640 M812 168 H880" fill="none" stroke="#fff8ee" stroke-width="2" stroke-linecap="round"/>
     <rect x="520" y="268" width="410" height="16" fill="#c08a5e" class="thin"/>
     <rect x="528" y="268" width="394" height="4" fill="#dcaa7f"/>
   </g>
 
-  <g id="chalk" data-bbox="546,286,48,14">
-    <rect x="548" y="288" width="44" height="10" rx="3" fill="#fff8ee" class="thin"/>
-    <rect x="588" y="289" width="5" height="8" fill="#dcaa7f" class="hair"/>
+  <g id="chalk" data-bbox="546,270,48,14">
+    <rect x="548" y="272" width="44" height="10" rx="3" fill="#fff8ee" class="thin"/>
+    <rect x="588" y="273" width="5" height="8" fill="#dcaa7f" class="hair"/>
   </g>
 
-  <g id="eraser" data-bbox="604,286,32,16">
-    <rect x="606" y="288" width="28" height="12" rx="2" fill="#4f46e5" class="thin"/>
-    <rect x="612" y="288" width="8" height="12" fill="#cfe3ef" class="hair"/>
+  <g id="eraser" data-bbox="604,270,32,16">
+    <rect x="606" y="272" width="28" height="12" rx="2" fill="#4f46e5" class="thin"/>
+    <rect x="612" y="272" width="8" height="12" fill="#cfe3ef" class="hair"/>
   </g>
 
-  <g id="ruler" data-bbox="648,286,96,18">
-    <rect x="650" y="288" width="92" height="14" fill="#efc04a" class="thin"/>
-    <path d="M660 288 V294 M672 288 V296 M684 288 V294 M696 288 V296 M708 288 V294 M720 288 V296 M732 288 V294" class="hair" fill="none"/>
+  <g id="ruler" data-bbox="648,270,96,18">
+    <rect x="650" y="272" width="92" height="14" fill="#efc04a" class="thin"/>
+    <path d="M660 272 V278 M672 272 V280 M684 272 V278 M696 272 V280 M708 272 V278 M720 272 V280 M732 272 V278" class="hair" fill="none"/>
   </g>
 
-  <g id="teachers-desk" data-bbox="554,310,344,64">
+  <g id="teachers-desk" data-bbox="554,288,344,86">
     <rect x="556" y="312" width="340" height="16" rx="2" fill="#c08a5e" class="ink"/>
     <rect x="564" y="328" width="324" height="28" fill="#9c6a42" class="thin"/>
     <rect x="572" y="356" width="12" height="16" fill="#6e6a62" class="thin"/>
     <rect x="868" y="356" width="12" height="16" fill="#6e6a62" class="thin"/>
     <rect x="580" y="332" width="60" height="18" fill="#dcaa7f" class="thin"/>
     <rect x="600" y="339" width="20" height="4" fill="#2b2320" class="hair"/>
+    <rect x="752" y="300" width="60" height="12" fill="#4f46e5" class="thin"/>
+    <rect x="758" y="291" width="46" height="10" fill="#d1495b" class="thin"/>
+    <rect x="758" y="294" width="46" height="3" fill="#fff8ee"/>
+    <rect x="744" y="304" width="8" height="8" fill="#efc04a" class="hair"/>
   </g>
 
   <!-- decorative back-row desks with stationery resting on them -->
@@ -118,6 +127,8 @@
     <rect x="32" y="394" width="66" height="56" rx="12" fill="#4f46e5" class="ink"/>
     <path d="M32 414 Q65 432 98 414 L98 394 Q65 408 32 394 Z" fill="#4d87a6" class="thin"/>
     <rect x="48" y="426" width="34" height="16" rx="3" fill="#6fa8c7" class="thin"/>
+    <rect x="50" y="428" width="30" height="3" fill="#2b2320"/>
+    <ellipse cx="65" cy="452" rx="34" ry="4" fill="#6e6a62" opacity="0.35"/>
     <path d="M40 450 V458 M90 450 V458" class="hair" fill="none"/>
   </g>
 
@@ -137,7 +148,9 @@
     <rect x="188" y="450" width="162" height="12" fill="#9c6a42" class="thin"/>
     <rect x="196" y="462" width="10" height="10" fill="#6e6a62" class="thin"/>
     <rect x="330" y="462" width="10" height="10" fill="#6e6a62" class="thin"/>
+    <rect x="262" y="432" width="60" height="14" rx="2" fill="#efc04a" class="thin"/>
     <rect x="214" y="430" width="52" height="14" rx="2" fill="#fff8ee" class="hair"/>
+    <circle cx="306" cy="439" r="5" fill="#2b2320"/>
   </g>
 
   <!-- foreground accents -->

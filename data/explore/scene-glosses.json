@@ -123,6 +123,13 @@
     "承知": { "meaning": "understood; certainly (承知しました)", "reading": "しょうち" },
     "調べ": { "meaning": "checking; looking up", "reading": "しらべ" },
     "渡し": { "meaning": "handing over; passing (a document)", "reading": "わたし" },
-    "送り": { "meaning": "sending; mailing (a parcel)", "reading": "おくり" }
+    "送り": { "meaning": "sending; mailing (a parcel)", "reading": "おくり" },
+    "夕ご飯": { "meaning": "dinner; evening meal", "reading": "ゆうごはん" },
+    "焼きたて": { "meaning": "freshly baked; just grilled", "reading": "やきたて" },
+    "焼い": { "meaning": "grilling; baking (焼いて)", "reading": "やい" },
+    "重く": { "meaning": "heavy; heavily (重くて)", "reading": "おもく" },
+    "安く": { "meaning": "cheaply; at a low price (安く買う)", "reading": "やすく" },
+    "乗っ": { "meaning": "riding; boarding (乗って)", "reading": "のっ" },
+    "忙し": { "meaning": "busy (忙しそう = looks busy)", "reading": "いそがし" }
   }
 }

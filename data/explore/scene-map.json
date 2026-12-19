@@ -6,11 +6,13 @@
   "positions": {
     "street":     { "x": 25, "y": 52 },
     "conbini":    { "x": 20, "y": 58 },
+    "supermarket": { "x": 11, "y": 50 },
     "school":     { "x": 36, "y": 47 },
     "hospital":   { "x": 33, "y": 35 },
     "bank":       { "x": 23, "y": 38 },
     "restaurant": { "x": 34, "y": 55 },
     "station":    { "x": 28, "y": 43 },
+    "airport":    { "x": 64, "y": 92 },
     "park":       { "x": 43, "y": 71 },
     "shrine":     { "x": 54, "y": 73 },
     "office":     { "x": 52, "y": 33 },

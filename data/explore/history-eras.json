@@ -181,7 +181,9 @@
           "vi": "Chế độ luật lệnh"
         }
       ],
-      "topicIds": [],
+      "topicIds": [
+        "EX-HIST-00011"
+      ],
       "galleryIds": [],
       "grade": "小学6年"
     },
@@ -222,7 +224,9 @@
           "vi": "Tập thơ Man'yōshū"
         }
       ],
-      "topicIds": [],
+      "topicIds": [
+        "EX-HIST-00012"
+      ],
       "galleryIds": [],
       "grade": "小学6年"
     },
@@ -264,7 +268,8 @@
         }
       ],
       "topicIds": [
-        "EX-HIST-00004"
+        "EX-HIST-00004",
+        "EX-HIST-00016"
       ],
       "galleryIds": [],
       "grade": "小学6年"
@@ -350,7 +355,8 @@
         }
       ],
       "topicIds": [
-        "EX-HIST-00006"
+        "EX-HIST-00006",
+        "EX-HIST-00013"
       ],
       "galleryIds": [
         "JP-cobas-66131",
@@ -487,7 +493,10 @@
           "vi": "Văn hóa đô thị"
         }
       ],
-      "topicIds": [],
+      "topicIds": [
+        "EX-HIST-00014",
+        "EX-HIST-00015"
+      ],
       "galleryIds": [],
       "grade": "小学6年"
     },
@@ -572,7 +581,11 @@
         }
       ],
       "topicIds": [
-        "EX-HIST-00010"
+        "EX-HIST-00010",
+        "EX-HIST-00017",
+        "EX-HIST-00018",
+        "EX-HIST-00019",
+        "EX-HIST-00020"
       ],
       "galleryIds": [],
       "grade": "小学6年"

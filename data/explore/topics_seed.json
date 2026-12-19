@@ -167,6 +167,166 @@
       "notes": "Postwar miracle."
     },
     {
+      "id": "EX-HIST-00011",
+      "category": "history",
+      "subcategory": "period",
+      "level": "N3",
+      "title_ja": "飛鳥時代と仏教",
+      "title_en": "The Asuka Period and Buddhism",
+      "japanese": "飛鳥時代は、六世紀末から八世紀初めまでの時代です。朝鮮半島を経て仏教が伝来しました。聖徳太子は政治や文化に大きな影響を与えました。飛鳥には寺院が建てられ、石舞台古墳などの遺跡が残っています。律令国家の基礎が築かれた時代です。",
+      "english": "The Asuka period covers the late 6th century to the early 8th century. Buddhism arrived via the Korean peninsula. Prince Shotoku had a major influence on politics and culture. Temples were built in Asuka, and ruins such as the Ishibutai kofun remain. It was an age when the foundations of the ritsuryo state were laid.",
+      "key_terms": [
+        {"term": "飛鳥時代", "reading": "あすかじだい", "meaning": "Asuka period"},
+        {"term": "仏教", "reading": "ぶっきょう", "meaning": "Buddhism"},
+        {"term": "聖徳太子", "reading": "しょうとくたいし", "meaning": "Prince Shotoku"}
+      ],
+      "notes": "Buddhism and the ritsuryo state begin."
+    },
+    {
+      "id": "EX-HIST-00012",
+      "category": "history",
+      "subcategory": "period",
+      "level": "N3",
+      "title_ja": "奈良時代と平城京",
+      "title_en": "The Nara Period and Heijo-kyo",
+      "japanese": "奈良時代は、七一〇年から七九四年までです。平城京に都が移され、唐の都に倣った都市が作られました。東大寺の大仏や正倉院の宝物が有名です。遣唐使により、大陸の文化が伝えられました。この時代に『万葉集』が編まれました。",
+      "english": "The Nara period lasted from 710 to 794. The capital was moved to Heijo-kyo, modeled on the Tang capital. The Great Buddha at Todai-ji and the treasures of the Shosoin are famous. Through envoys to Tang China, continental culture was transmitted. In this era, the Man'yoshu was compiled.",
+      "key_terms": [
+        {"term": "奈良時代", "reading": "ならじだい", "meaning": "Nara period"},
+        {"term": "平城京", "reading": "へいじょうきょう", "meaning": "Heijo-kyo, Nara capital"},
+        {"term": "東大寺", "reading": "とうだいじ", "meaning": "Todai-ji temple"}
+      ],
+      "notes": "Capital at Heijo-kyo."
+    },
+    {
+      "id": "EX-HIST-00013",
+      "category": "history",
+      "subcategory": "period",
+      "level": "N2",
+      "title_ja": "戦国時代の武将たち",
+      "title_en": "Warlords of the Sengoku Period",
+      "japanese": "戦国時代は、室町時代の終わりごろから約百年続きました。各地の大名が領地を争い、鉄砲や城が戦いを変えました。織田信長や豊臣秀吉、徳川家康といった武将が現れました。やがて秀吉が全国を統一し、家康が江戸幕府を開く基礎を作りました。",
+      "english": "The Sengoku period lasted about a century from the end of the Muromachi period. Daimyo across the country fought over territory, and guns and castles changed warfare. Warlords such as Oda Nobunaga, Toyotomi Hideyoshi, and Tokugawa Ieyasu appeared. Eventually Hideyoshi unified the country and laid the foundation for Ieyasu's Edo shogunate.",
+      "key_terms": [
+        {"term": "戦国時代", "reading": "せんごくじだい", "meaning": "Sengoku (warring states) period"},
+        {"term": "大名", "reading": "だいみょう", "meaning": "daimyo (feudal lord)"},
+        {"term": "統一", "reading": "とういつ", "meaning": "unification"}
+      ],
+      "notes": "A century of warring lords."
+    },
+    {
+      "id": "EX-HIST-00014",
+      "category": "history",
+      "subcategory": "event",
+      "level": "N2",
+      "title_ja": "関東大震災",
+      "title_en": "The Great Kanto Earthquake",
+      "japanese": "一九二三年九月一日、関東大震災が発生しました。東京や横浜を中心に、大きな被害が出ました。地震の後に火災が広がり、多くの人が亡くなりました。復興計画により道路や公園が整備されました。この震災は、日本の都市防災のあり方を変えました。",
+      "english": "On September 1, 1923, the Great Kanto Earthquake struck. Centered on Tokyo and Yokohama, it caused major damage. Fires spread after the quake and many people died. Roads and parks were rebuilt under a reconstruction plan. The disaster changed how Japan approaches urban disaster prevention.",
+      "key_terms": [
+        {"term": "関東大震災", "reading": "かんとうだいしんさい", "meaning": "Great Kanto Earthquake"},
+        {"term": "火災", "reading": "かさい", "meaning": "fire (disaster)"},
+        {"term": "防災", "reading": "ぼうさい", "meaning": "disaster prevention"}
+      ],
+      "notes": "1923 earthquake and rebuilding."
+    },
+    {
+      "id": "EX-HIST-00015",
+      "category": "history",
+      "subcategory": "event",
+      "level": "N2",
+      "title_ja": "大正デモクラシー",
+      "title_en": "Taisho Democracy",
+      "japanese": "大正時代には、民主主義を求める動きが高まりました。普通選挙を求める運動が広がり、一九二五年に男子普通選挙法が成立しました。言論や文化にも自由な空気が生まれました。しかし社会不安が強まると、軍部の力が強くなっていきました。",
+      "english": "In the Taisho era, movements seeking democracy grew. The campaign for universal suffrage spread, and in 1925 a law granting voting rights to adult men was enacted. A freer atmosphere also emerged in speech and culture. But as social anxiety grew, the military's power strengthened.",
+      "key_terms": [
+        {"term": "大正デモクラシー", "reading": "たいしょうデモクラシー", "meaning": "Taisho democracy"},
+        {"term": "普通選挙", "reading": "ふつうせんきょ", "meaning": "general suffrage"},
+        {"term": "民主主義", "reading": "みんしゅしゅぎ", "meaning": "democracy"}
+      ],
+      "notes": "Democratic movements in Taisho Japan."
+    },
+    {
+      "id": "EX-HIST-00016",
+      "category": "history",
+      "subcategory": "period",
+      "level": "N2",
+      "title_ja": "摂関政治と藤原氏",
+      "title_en": "Regency Politics and the Fujiwara",
+      "japanese": "平安時代の中ごろ、藤原氏が摂関政治を行いました。摂政や関白として天皇を補佐しながら、実権を握りました。藤原道長は全盛期を迎え、貴族社会の頂点に立ちました。一方で武士の台頭や荘園の広がりも進みました。後の政治の変化を準備した時代でもあります。",
+      "english": "In the mid-Heian period, the Fujiwara clan practiced regency politics. As regent (sessho) and kanpaku, they assisted the emperor while holding real power. Fujiwara no Michinaga reached the height of clan power and stood at the top of aristocratic society. Meanwhile, warriors rose and manors (shoen) spread. It was also an era that prepared later political change.",
+      "key_terms": [
+        {"term": "摂関政治", "reading": "せっかんせいじ", "meaning": "regency politics"},
+        {"term": "藤原氏", "reading": "ふじわらし", "meaning": "the Fujiwara clan"},
+        {"term": "荘園", "reading": "しょうえん", "meaning": "shoen (manor estate)"}
+      ],
+      "notes": "Fujiwara regency government."
+    },
+    {
+      "id": "EX-HIST-00017",
+      "category": "history",
+      "subcategory": "event",
+      "level": "N1",
+      "title_ja": "戦後の日本国憲法",
+      "title_en": "The Postwar Constitution of Japan",
+      "japanese": "第二次世界大戦後、日本は新しい憲法を制定しました。一九四七年に施行された憲法は、国民主権、基本的人権の尊重、平和主義を柱とします。戦争の放棄を定めた第九条が特徴です。憲法は、戦後の日本社会と政治の基本的な枠組みとなりました。",
+      "english": "After World War II, Japan enacted a new constitution. Enacted in 1947, it rests on popular sovereignty, respect for fundamental human rights, and pacifism. Its Article 9, which renounces war, is distinctive. The constitution became the basic framework of postwar Japanese society and politics.",
+      "key_terms": [
+        {"term": "日本国憲法", "reading": "にっぽんこくけんぽう", "meaning": "Constitution of Japan"},
+        {"term": "国民主権", "reading": "こくみんしゅけん", "meaning": "popular sovereignty"},
+        {"term": "平和主義", "reading": "へいわしゅぎ", "meaning": "pacifism"}
+      ],
+      "notes": "Postwar constitution and Article 9."
+    },
+    {
+      "id": "EX-HIST-00018",
+      "category": "history",
+      "subcategory": "event",
+      "level": "N1",
+      "title_ja": "バブル経済とその崩壊",
+      "title_en": "The Bubble Economy and Its Collapse",
+      "japanese": "一九八〇年代後半、日本はバブル経済に包まれました。地価や株価が急上昇し、投資や投機が活発になりました。一九九〇年にバブルが崩壊すると、不良債権問題が深刻化しました。長い不況が続き、雇用や社会のあり方も変わりました。バブルは、経済政策の転換点となりました。",
+      "english": "In the late 1980s, Japan was swept up in a bubble economy. Land and stock prices soared, and investment and speculation grew feverish. When the bubble burst in 1990, the bad-loan problem became severe. A long recession followed, changing employment and society. The bubble became a turning point in economic policy.",
+      "key_terms": [
+        {"term": "バブル経済", "reading": "バブルけいざい", "meaning": "bubble economy"},
+        {"term": "地価", "reading": "ちか", "meaning": "land prices"},
+        {"term": "不良債権", "reading": "ふりょうさいけん", "meaning": "bad loans"}
+      ],
+      "notes": "Bubble burst in the early 1990s."
+    },
+    {
+      "id": "EX-HIST-00019",
+      "category": "history",
+      "subcategory": "event",
+      "level": "N1",
+      "title_ja": "東日本大震災と復興",
+      "title_en": "The Great East Japan Earthquake and Recovery",
+      "japanese": "二〇一一年三月十一日、東北地方沖で巨大地震が発生しました。地震による津波が沿岸部を襲い、福島第一原子力発電所の事故も起こりました。多くの地域で復興が進められていますが、被災地では人口減少などの課題が残っています。この震災は、防災やエネルギー政策の見直しを促しました。",
+      "english": "On March 11, 2011, a massive earthquake struck off the Tohoku coast. The resulting tsunami devastated coastal areas, and the Fukushima Daiichi nuclear accident followed. Reconstruction has advanced in many areas, but challenges such as population decline remain in disaster-hit regions. The quake prompted reviews of disaster prevention and energy policy.",
+      "key_terms": [
+        {"term": "東日本大震災", "reading": "ひがしにほんだいしんさい", "meaning": "Great East Japan Earthquake"},
+        {"term": "津波", "reading": "つなみ", "meaning": "tsunami"},
+        {"term": "復興", "reading": "ふっこう", "meaning": "reconstruction"}
+      ],
+      "notes": "2011 earthquake, tsunami, recovery."
+    },
+    {
+      "id": "EX-HIST-00020",
+      "category": "history",
+      "subcategory": "event",
+      "level": "N1",
+      "title_ja": "冷戦下の日本",
+      "title_en": "Japan under the Cold War",
+      "japanese": "第二次世界大戦後、世界はアメリカとソ連を中心とする冷戦の時代に入りました。日本はアメリカと同盟を結び、経済発展に専念しました。一方で沖縄の返還や安全保障をめぐる議論が続きました。冷戦の終結は、世界の秩序を大きく変えました。",
+      "english": "After World War II, the world entered the Cold War era centered on the United States and the Soviet Union. Japan allied with the United States and devoted itself to economic development. Meanwhile, debates continued over the return of Okinawa and national security. The end of the Cold War transformed the world order.",
+      "key_terms": [
+        {"term": "冷戦", "reading": "れいせん", "meaning": "Cold War"},
+        {"term": "同盟", "reading": "どうめい", "meaning": "alliance"},
+        {"term": "安全保障", "reading": "あんぜんほしょう", "meaning": "security"}
+      ],
+      "notes": "US alliance during the Cold War."
+    },
+    {
       "id": "EX-GEO-00001",
       "category": "geography",
       "subcategory": "overview",
@@ -327,6 +487,166 @@
       "notes": "Ryukyu culture."
     },
     {
+      "id": "EX-GEO-00011",
+      "category": "geography",
+      "subcategory": "region",
+      "level": "N2",
+      "title_ja": "東北地方と三陸海岸",
+      "title_en": "The Tohoku Region and the Sanriku Coast",
+      "japanese": "東北地方は、本州の北部に位置します。太平洋に面する三陸海岸は、リアス式海岸で知られます。日本海側は雪が多く、冬の暮らしに影響を与えます。米やりんご、温泉が有名で、豊かな食文化があります。仙台は東北最大の都市です。",
+      "english": "The Tohoku region lies in the north of Honshu. Facing the Pacific, the Sanriku Coast is known for its ria (drowned valley) coastline. The Sea of Japan side gets heavy snow, affecting winter life. Rice, apples, and hot springs are famous, with a rich food culture. Sendai is Tohoku's largest city.",
+      "key_terms": [
+        {"term": "東北地方", "reading": "とうほくちほう", "meaning": "Tohoku region"},
+        {"term": "三陸海岸", "reading": "さんりくかいがん", "meaning": "Sanriku Coast"},
+        {"term": "リアス式海岸", "reading": "りあすしきかいがん", "meaning": "ria coastline"}
+      ],
+      "notes": "Northern Honshu; snow and ria coast."
+    },
+    {
+      "id": "EX-GEO-00012",
+      "category": "geography",
+      "subcategory": "city",
+      "level": "N3",
+      "title_ja": "奈良の町と東大寺",
+      "title_en": "The Town of Nara and Todai-ji",
+      "japanese": "奈良は、八世紀に都であった平城京の地です。東大寺には巨大な大仏があり、春日大社は鹿の姿とともに知られています。町には古い寺社が点在し、公園を鹿が自由に歩きます。京都とは異なる、穏やかな歴史の町です。",
+      "english": "Nara is the site of Heijo-kyo, the 8th-century capital. Todai-ji houses a giant Great Buddha, and Kasuga Taisha is known together with its deer. Ancient temples and shrines dot the town, and deer roam the parks freely. It is a gentle historic town, different from Kyoto.",
+      "key_terms": [
+        {"term": "奈良", "reading": "なら", "meaning": "Nara"},
+        {"term": "東大寺", "reading": "とうだいじ", "meaning": "Todai-ji temple"},
+        {"term": "平城京", "reading": "へいじょうきょう", "meaning": "Heijo-kyo, Nara capital"}
+      ],
+      "notes": "Ancient capital with deer park."
+    },
+    {
+      "id": "EX-GEO-00013",
+      "category": "geography",
+      "subcategory": "water",
+      "level": "N3",
+      "title_ja": "琵琶湖と淀川",
+      "title_en": "Lake Biwa and the Yodo River",
+      "japanese": "琵琶湖は、日本最大の湖です。滋賀県に広がり、多くの生き物を育んでいます。湖から流れ出る淀川は、大阪湾まで流れます。琵琶湖は水道水の供給源でもあり、人々の暮らしを支えています。周囲には古い城下町や寺院も残っています。",
+      "english": "Lake Biwa is Japan's largest lake. Spreading across Shiga Prefecture, it nurtures many living things. The Yodo River flows out of the lake to Osaka Bay. Lake Biwa is also a source of tap water, supporting people's lives. Old castle towns and temples remain around its shores.",
+      "key_terms": [
+        {"term": "琵琶湖", "reading": "びわこ", "meaning": "Lake Biwa"},
+        {"term": "淀川", "reading": "よどがわ", "meaning": "Yodo River"},
+        {"term": "水道水", "reading": "すいどうすい", "meaning": "tap water"}
+      ],
+      "notes": "Japan's largest lake."
+    },
+    {
+      "id": "EX-GEO-00014",
+      "category": "geography",
+      "subcategory": "natural",
+      "level": "N2",
+      "title_ja": "日本アルプス",
+      "title_en": "The Japanese Alps",
+      "japanese": "日本アルプスは、長野県や岐阜県などに連なる山脈の総称です。飛騨山脈、木曽山脈、赤石山脈から成ります。三千メートル級の山々が並び、登山者に人気です。高山植物も豊富で、夏には多くの花が見られます。山稜は天気が変わりやすく、注意が必要です。",
+      "english": "The Japanese Alps is the general name for mountain ranges running through Nagano, Gifu, and other prefectures. It consists of the Hida, Kiso, and Akaishi ranges. Peaks in the 3,000-meter class line up and are popular with climbers. Alpine plants are abundant, and many flowers can be seen in summer. Weather on the ridges changes easily, so care is needed.",
+      "key_terms": [
+        {"term": "日本アルプス", "reading": "にほんアルプス", "meaning": "Japanese Alps"},
+        {"term": "山脈", "reading": "さんみゃく", "meaning": "mountain range"},
+        {"term": "山稜", "reading": "さんりょう", "meaning": "mountain ridge"}
+      ],
+      "notes": "Three-thousand-metre peaks."
+    },
+    {
+      "id": "EX-GEO-00015",
+      "category": "geography",
+      "subcategory": "climate",
+      "level": "N2",
+      "title_ja": "豪雪と雪国の暮らし",
+      "title_en": "Heavy Snow and Life in Snow Country",
+      "japanese": "日本海側の地域では、冬に大量の雪が降ります。青森や新潟などでは豪雪が、交通や農業に影響を与えます。人々は雪に強い家や冬の文化を育ててきました。雪は水の源でもあり、春の田畑を潤します。雪国の景色は、美しさと厳しさを併せ持ちます。",
+      "english": "In regions on the Sea of Japan side, large amounts of snow fall in winter. In places like Aomori and Niigata, heavy snowfall affects transport and agriculture. People have developed snow-resistant houses and winter culture. Snow is also a source of water, nourishing fields in spring. Snow-country scenery combines beauty and severity.",
+      "key_terms": [
+        {"term": "豪雪", "reading": "ごうせつ", "meaning": "heavy snowfall"},
+        {"term": "雪国", "reading": "ゆきぐに", "meaning": "snow country"},
+        {"term": "日本海側", "reading": "にほんかいがわ", "meaning": "Sea of Japan side"}
+      ],
+      "notes": "Life with heavy snow."
+    },
+    {
+      "id": "EX-GEO-00016",
+      "category": "geography",
+      "subcategory": "region",
+      "level": "N2",
+      "title_ja": "四国地方",
+      "title_en": "The Shikoku Region",
+      "japanese": "四国は、本州、四国、九州、北海道の中で最も小さい島です。瀬戸内海と太平洋に面し、温暖な地域と山地が広がります。讃岐うどんや阿波踊りが有名です。四国八十八か所を巡る遍路も、長く続く文化です。藍染や和紙などの伝統産業も残っています。",
+      "english": "Shikoku is the smallest of Honshu, Shikoku, Kyushu, and Hokkaido. Facing the Seto Inland Sea and the Pacific, it has warm areas and mountainous land. Sanuki udon and Awa Odori are famous. The pilgrimage to Shikoku's 88 sacred sites is a long-standing culture. Traditional industries such as indigo dyeing and washi paper also remain.",
+      "key_terms": [
+        {"term": "四国", "reading": "しこく", "meaning": "Shikoku"},
+        {"term": "遍路", "reading": "へんろ", "meaning": "pilgrimage"},
+        {"term": "阿波踊り", "reading": "あわおどり", "meaning": "Awa Odori dance"}
+      ],
+      "notes": "Smallest main island."
+    },
+    {
+      "id": "EX-GEO-00017",
+      "category": "geography",
+      "subcategory": "region",
+      "level": "N2",
+      "title_ja": "中国地方と山陰・山陽",
+      "title_en": "The Chugoku Region: San'in and San'yo",
+      "japanese": "中国地方は、本州の西部に位置します。日本海に面する山陰は雪が多く、瀬戸内海に面する山陽は温暖です。鳥取砂丘や出雲大社が有名です。広島は平和都市として知られます。山と海が近く、気候の違いがはっきりしています。",
+      "english": "The Chugoku region is in western Honshu. The San'in coast, facing the Sea of Japan, is snowy, while the San'yo coast, facing the Seto Inland Sea, is warm. The Tottori Sand Dunes and Izumo Taisha are famous. Hiroshima is known as a city of peace. Mountains and sea are close, and the climate contrast is clear.",
+      "key_terms": [
+        {"term": "中国地方", "reading": "ちゅうごくちほう", "meaning": "Chugoku region"},
+        {"term": "山陰", "reading": "さんいん", "meaning": "San'in (Sea of Japan side)"},
+        {"term": "山陽", "reading": "さんよう", "meaning": "San'yo (Seto Inland Sea side)"}
+      ],
+      "notes": "Snowy north coast, mild south coast."
+    },
+    {
+      "id": "EX-GEO-00018",
+      "category": "geography",
+      "subcategory": "natural",
+      "level": "N3",
+      "title_ja": "九州の火山と温泉",
+      "title_en": "Volcanoes and Hot Springs of Kyushu",
+      "japanese": "九州には、阿蘇山や桜島など活発な火山が数多くあります。火山の恵みで、温泉が湧き出る地域も多いです。熊本や大分、鹿児島が温泉地として有名です。火山灰の土は農作物に適し、肥沃な畑を作ります。一方で噴火への備えも欠かせません。",
+      "english": "Kyushu has many active volcanoes such as Mount Aso and Sakurajima. Thanks to volcanic blessings, hot springs well up in many areas. Kumamoto, Oita, and Kagoshima are famous as hot-spring areas. Volcanic-ash soil suits crops and makes fertile fields. On the other hand, preparations for eruptions are essential.",
+      "key_terms": [
+        {"term": "九州", "reading": "きゅうしゅう", "meaning": "Kyushu"},
+        {"term": "温泉", "reading": "おんせん", "meaning": "hot springs"},
+        {"term": "火山灰", "reading": "かざんばい", "meaning": "volcanic ash"}
+      ],
+      "notes": "Volcanoes bless and threaten."
+    },
+    {
+      "id": "EX-GEO-00019",
+      "category": "geography",
+      "subcategory": "city",
+      "level": "N1",
+      "title_ja": "名古屋と中部地方の産業",
+      "title_en": "Nagoya and Industry in the Chubu Region",
+      "japanese": "中部地方は、太平洋側に大都市と工業地帯を擁しています。名古屋は自動車産業の中心地で、製造業が集積しています。日本海側は雪深く、太平洋側は温暖です。高い山々と海の両方に恵まれ、産業の多様さが特徴です。リニア中央新幹線の計画も進んでいます。",
+      "english": "The Chubu region has large cities and industrial belts on its Pacific side. Nagoya is a center of the automobile industry, where manufacturing is concentrated. The Sea of Japan side is deep in snow, while the Pacific side is warm. Blessed with both high mountains and the sea, diverse industry is its hallmark. Plans for the Chuo Shinkansen maglev are also advancing.",
+      "key_terms": [
+        {"term": "名古屋", "reading": "なごや", "meaning": "Nagoya"},
+        {"term": "工業地帯", "reading": "こうぎょうちたい", "meaning": "industrial belt"},
+        {"term": "製造業", "reading": "せいぞうぎょう", "meaning": "manufacturing industry"}
+      ],
+      "notes": "Cars and diverse industry."
+    },
+    {
+      "id": "EX-GEO-00020",
+      "category": "geography",
+      "subcategory": "natural",
+      "level": "N1",
+      "title_ja": "日本の自然世界遺産",
+      "title_en": "Japan's Natural World Heritage Sites",
+      "japanese": "日本には、白神山地や屋久島、小笠原諸島などの自然世界遺産があります。白神山地はブナの原生林で知られます。屋久島の縄文杉は数千年の歴史を持ちます。小笠原は本土から離れて、独自の生態系を育みました。これらの地は、自然保護の重要性を教えてくれます。",
+      "english": "Japan has natural World Heritage sites such as the Shirakami Mountains, Yakushima, and the Ogasawara Islands. The Shirakami range is known for its virgin beech forests. Yakushima's Jomon cedar has lived for thousands of years. The Ogasawara Islands, far from the mainland, nurtured a unique ecosystem. These places teach us the importance of protecting nature.",
+      "key_terms": [
+        {"term": "世界遺産", "reading": "せかいいさん", "meaning": "World Heritage"},
+        {"term": "原生林", "reading": "げんせいりん", "meaning": "virgin forest"},
+        {"term": "生態系", "reading": "せいたいけい", "meaning": "ecosystem"}
+      ],
+      "notes": "Nature protected as heritage."
+    },
+    {
       "id": "EX-LIT-00001",
       "category": "literature",
       "subcategory": "form",
@@ -485,6 +805,166 @@
         {"term": "文学賞", "reading": "ぶんがくしょう", "meaning": "literary prize"}
       ],
       "notes": "Postwar to present."
+    },
+    {
+      "id": "EX-LIT-00011",
+      "category": "literature",
+      "subcategory": "author",
+      "level": "N3",
+      "title_ja": "宮沢賢治と銀河鉄道の夜",
+      "title_en": "Miyazawa Kenji and Night on the Galactic Railroad",
+      "japanese": "宮沢賢治は、岩手県出身の童話作家です。「銀河鉄道の夜」や「注文の多い料理店」が有名です。宗教や科学、自然への関心を作品に込めました。生前はあまり知られませんでしたが、没後に高く評価されました。現代の児童文学に大きな影響を与えています。",
+      "english": "Miyazawa Kenji was a children's story writer from Iwate Prefecture. 'Night on the Galactic Railroad' and 'The Restaurant of Many Orders' are famous. He put his interest in religion, science, and nature into his works. He was little known in his lifetime but was highly valued after his death. He has greatly influenced modern children's literature.",
+      "key_terms": [
+        {"term": "宮沢賢治", "reading": "みやざわけんじ", "meaning": "Miyazawa Kenji"},
+        {"term": "童話", "reading": "どうわ", "meaning": "children's story"},
+        {"term": "銀河鉄道の夜", "reading": "ぎんがてつどうのよる", "meaning": "Night on the Galactic Railroad"}
+      ],
+      "notes": "Children's literature from Iwate."
+    },
+    {
+      "id": "EX-LIT-00012",
+      "category": "literature",
+      "subcategory": "work",
+      "level": "N3",
+      "title_ja": "枕草子と随筆",
+      "title_en": "The Pillow Book and the Essay",
+      "japanese": "『枕草子』は、平安時代の清少納言が書いた随筆です。宮廷生活や四季の美しさを、短い文章で描いています。「春はあけぼの」の一文が有名です。もののあはれを大切にする、随筆の代表作です。現代でも多くの人に親しまれています。",
+      "english": "The Pillow Book is an essay written by Sei Shonagon in the Heian period. It depicts court life and the beauty of the four seasons in short passages. The line 'In spring, the dawn…' is famous. It is a representative essay, cherishing mono no aware (the pathos of things). Even today it is loved by many people.",
+      "key_terms": [
+        {"term": "枕草子", "reading": "まくらのそうし", "meaning": "The Pillow Book"},
+        {"term": "清少納言", "reading": "せいしょうなごん", "meaning": "Sei Shonagon"},
+        {"term": "随筆", "reading": "ずいひつ", "meaning": "essay"}
+      ],
+      "notes": "Heian essay classic."
+    },
+    {
+      "id": "EX-LIT-00013",
+      "category": "literature",
+      "subcategory": "form",
+      "level": "N3",
+      "title_ja": "日本の昔話",
+      "title_en": "Japanese Folktales",
+      "japanese": "日本の昔話には、「桃太郎」や「浦島太郎」、「かぐや姫」などがあります。口伝によって伝えられ、各地で少しずつ形が変わってきました。村の暮らしや自然の教訓が多く含まれます。絵本やアニメでも、今なお親しまれています。昔話は、文化の記憶を運ぶ役割も果たします。",
+      "english": "Japanese folktales include 'Momotaro', 'Urashima Taro', and 'Kaguya-hime'. Passed down orally, they changed little by little from place to place. Many contain lessons about village life and nature. They are still loved today in picture books and anime. Folktales also carry a culture's memory.",
+      "key_terms": [
+        {"term": "昔話", "reading": "むかしばなし", "meaning": "folktale"},
+        {"term": "口伝", "reading": "くでん", "meaning": "oral tradition"},
+        {"term": "浦島太郎", "reading": "うらしまたろう", "meaning": "Urashima Taro"}
+      ],
+      "notes": "Tales passed down orally."
+    },
+    {
+      "id": "EX-LIT-00014",
+      "category": "literature",
+      "subcategory": "author",
+      "level": "N2",
+      "title_ja": "森鴎外",
+      "title_en": "Mori Ogai",
+      "japanese": "森鴎外は、明治から大正期の作家であり、軍医でもありました。「舞姫」や「雁」が代表作です。西洋文学の影響を受けながら、日本の近代文学の基礎を築きました。歴史小説も多く、時代の変化を描きました。日清・日露戦争の時代を生きた知識人でした。",
+      "english": "Mori Ogai was a writer of the Meiji to Taisho periods, and also a military doctor. 'Dancing Girl' and 'Wild Goose' are representative works. Influenced by Western literature, he laid the foundations of modern Japanese literature. He wrote many historical novels depicting social change. He was an intellectual who lived through the Sino-Japanese and Russo-Japanese wars.",
+      "key_terms": [
+        {"term": "森鴎外", "reading": "もりおうがい", "meaning": "Mori Ogai"},
+        {"term": "舞姫", "reading": "まいひめ", "meaning": "Dancing Girl"},
+        {"term": "軍医", "reading": "ぐんい", "meaning": "military doctor"}
+      ],
+      "notes": "Novelist and military doctor."
+    },
+    {
+      "id": "EX-LIT-00015",
+      "category": "literature",
+      "subcategory": "author",
+      "level": "N2",
+      "title_ja": "太宰治と人間失格",
+      "title_en": "Dazai Osamu and No Longer Human",
+      "japanese": "太宰治は、昭和期の小説家です。「人間失格」や「斜陽」が有名です。自己否定や挫折した人生を、率直な言葉で描きました。戦後の日本で広く読まれ、今も若い読者に人気があります。その文体は、ユーモアと苦悩が同居しています。",
+      "english": "Dazai Osamu was a novelist of the Showa era. 'No Longer Human' and 'The Setting Sun' are famous. He depicted self-denial and a failed life in candid words. Widely read in postwar Japan, he remains popular with young readers today. His style combines humor and anguish.",
+      "key_terms": [
+        {"term": "太宰治", "reading": "だざいおさむ", "meaning": "Dazai Osamu"},
+        {"term": "人間失格", "reading": "にんげんしっかく", "meaning": "No Longer Human"},
+        {"term": "斜陽", "reading": "しゃよう", "meaning": "The Setting Sun"}
+      ],
+      "notes": "Postwar literary voice."
+    },
+    {
+      "id": "EX-LIT-00016",
+      "category": "literature",
+      "subcategory": "form",
+      "level": "N2",
+      "title_ja": "歌舞伎と文楽の台本",
+      "title_en": "Scripts of Kabuki and Bunraku",
+      "japanese": "歌舞伎や文楽の台本は、近世演劇文学の中心でした。近松門左衛門は人形浄瑠璃の名作を数多く残しました。台本はセリフだけでなく、舞台の指示も含みます。演劇は読み物としても楽しまれてきました。日本の物語文学の幅を広げた存在です。",
+      "english": "Kabuki and bunraku scripts were central to early-modern dramatic literature. Chikamatsu Monzaemon left many masterpieces of puppet joruri. Scripts include not only dialogue but also stage directions. Drama has also been enjoyed as reading material. It widened the range of Japanese narrative literature.",
+      "key_terms": [
+        {"term": "歌舞伎", "reading": "かぶき", "meaning": "kabuki theatre"},
+        {"term": "文楽", "reading": "ぶんらく", "meaning": "bunraku puppet theatre"},
+        {"term": "近松門左衛門", "reading": "ちかまつもんざえもん", "meaning": "Chikamatsu Monzaemon"}
+      ],
+      "notes": "Drama scripts as literature."
+    },
+    {
+      "id": "EX-LIT-00017",
+      "category": "literature",
+      "subcategory": "author",
+      "level": "N1",
+      "title_ja": "江戸川乱歩と探偵小説",
+      "title_en": "Edogawa Ranpo and Detective Fiction",
+      "japanese": "江戸川乱歩は、日本の探偵小説の開拓者です。明智小五郎が登場するシリーズや怪人二十面相が知られています。大正から昭和にかけて、推理小説を大衆文学として広めました。少年向けの作品も多く、後の作家に影響を与えました。ミステリーの楽しみを日本の読者に定着させました。",
+      "english": "Edogawa Ranpo was a pioneer of detective fiction in Japan. The Kogoro Akechi series and 'The Fiend with Twenty Faces' are well known. From the Taisho to the Showa era, he spread mystery novels as popular literature. He wrote many works for boys and influenced later writers. He established the joy of mysteries among Japanese readers.",
+      "key_terms": [
+        {"term": "江戸川乱歩", "reading": "えどがわらんぽ", "meaning": "Edogawa Ranpo"},
+        {"term": "探偵小説", "reading": "たんていしょうせつ", "meaning": "detective fiction"},
+        {"term": "明智小五郎", "reading": "あけちこごろう", "meaning": "Kogoro Akechi"}
+      ],
+      "notes": "Pioneer of detective fiction."
+    },
+    {
+      "id": "EX-LIT-00018",
+      "category": "literature",
+      "subcategory": "author",
+      "level": "N1",
+      "title_ja": "吉本ばなな",
+      "title_en": "Banana Yoshimoto",
+      "japanese": "吉本ばななは、現代日本を代表する女性作家の一人です。「キッチン」などの作品で、死や再生を柔らかな文体で描きました。翻訳され、世界中で読まれています。若い世代の視点から、家族や喪失を静かに見つめます。現代文学の新しい読者を広げました。",
+      "english": "Banana Yoshimoto is one of Japan's leading contemporary women writers. In works such as 'Kitchen', she depicts death and rebirth in a soft style. Translated worldwide, she is read around the globe. From a young generation's perspective, she quietly gazes at family and loss. She has expanded the audience for contemporary literature.",
+      "key_terms": [
+        {"term": "吉本ばなな", "reading": "よしもとばなな", "meaning": "Banana Yoshimoto"},
+        {"term": "再生", "reading": "さいせい", "meaning": "rebirth"},
+        {"term": "文体", "reading": "ぶんたい", "meaning": "writing style"}
+      ],
+      "notes": "Contemporary woman writer."
+    },
+    {
+      "id": "EX-LIT-00019",
+      "category": "literature",
+      "subcategory": "author",
+      "level": "N1",
+      "title_ja": "大江健三郎",
+      "title_en": "Kenzaburo Oe",
+      "japanese": "大江健三郎は、ノーベル文学賞を受賞した作家です。「個人的な体験」や「燃え上がる緑の木」が代表作です。原爆や沖縄、障害児の経験などをテーマにしました。戦後民主主義を問い続けた知識人でもあります。日本文学の国際的な評価を高めました。",
+      "english": "Kenzaburo Oe was a writer who won the Nobel Prize in Literature. 'A Personal Matter' and 'Somersault' ('The Flaming Green Tree') are representative works. He took themes such as the atomic bomb, Okinawa, and raising a disabled child. He was also an intellectual who kept questioning postwar democracy. He raised the international standing of Japanese literature.",
+      "key_terms": [
+        {"term": "大江健三郎", "reading": "おおえけんざぶろう", "meaning": "Kenzaburo Oe"},
+        {"term": "原爆", "reading": "げんばく", "meaning": "atomic bomb"},
+        {"term": "ノーベル文学賞", "reading": "ノーベルぶんがくしょう", "meaning": "Nobel Prize in Literature"}
+      ],
+      "notes": "Nobel laureate (1994)."
+    },
+    {
+      "id": "EX-LIT-00020",
+      "category": "literature",
+      "subcategory": "author",
+      "level": "N1",
+      "title_ja": "谷崎潤一郎と細雪",
+      "title_en": "Tanizaki Jun'ichiro and The Makioka Sisters",
+      "japanese": "谷崎潤一郎は、近代日本文学を代表する作家です。「細雪」は戦時下の関西を舞台にした長編です。女性や美、欲望を独特の文体で描きました。時代ごとに作風を変えながら、長く活躍しました。日本の近代文学の多様さを示す存在です。",
+      "english": "Tanizaki Jun'ichiro was a writer representing modern Japanese literature. 'The Makioka Sisters' (Sasameyuki) is a long novel set in wartime Kansai. He depicted women, beauty, and desire in a distinctive style. Changing his manner with each era, he was active for many years. He embodies the diversity of modern Japanese literature.",
+      "key_terms": [
+        {"term": "谷崎潤一郎", "reading": "たにざきじゅんいちろう", "meaning": "Tanizaki Jun'ichiro"},
+        {"term": "細雪", "reading": "ささめゆき", "meaning": "The Makioka Sisters"},
+        {"term": "作風", "reading": "さくふう", "meaning": "writing style"}
+      ],
+      "notes": "Master of modern style."
     }
   ]
 }

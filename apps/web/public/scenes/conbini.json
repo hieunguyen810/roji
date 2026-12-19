@@ -10,40 +10,50 @@
       "to": "street",
       "label": "渋谷の街へ",
       "bbox": [
-        4,
-        4,
-        140,
-        52
+        36,
+        468,
+        150,
+        60
       ]
     },
     {
       "to": "office",
       "label": "会社へ",
       "bbox": [
-        406,
-        4,
-        148,
-        52
+        206,
+        468,
+        150,
+        60
       ]
     },
     {
       "to": "home",
       "label": "家へ",
       "bbox": [
-        810,
-        4,
-        146,
-        52
+        376,
+        468,
+        150,
+        60
       ]
     },
     {
       "to": "restaurant",
       "label": "レストランへ",
       "bbox": [
-        4,
-        478,
-        140,
-        58
+        546,
+        468,
+        150,
+        60
+      ]
+    },
+    {
+      "to": "supermarket",
+      "label": "スーパーへ",
+      "bbox": [
+        716,
+        468,
+        150,
+        60
       ]
     }
   ],
@@ -52,10 +62,10 @@
       "id": "onigiri",
       "label": "おにぎり",
       "bbox": [
-        184,
+        172,
+        128,
         156,
-        136,
-        56
+        74
       ],
       "vocab": {
         "word": "おにぎり",
@@ -98,10 +108,10 @@
       "id": "bento",
       "label": "弁当",
       "bbox": [
-        178,
-        232,
-        152,
-        58
+        174,
+        200,
+        156,
+        62
       ],
       "vocab": {
         "word": "弁当",
@@ -152,9 +162,9 @@
       "label": "飲み物",
       "bbox": [
         756,
-        146,
+        132,
         178,
-        148
+        202
       ],
       "vocab": {
         "word": "飲み物",
@@ -194,10 +204,10 @@
       "id": "magazine",
       "label": "雑誌",
       "bbox": [
-        426,
-        156,
-        126,
-        142
+        418,
+        144,
+        132,
+        246
       ],
       "vocab": {
         "word": "雑誌",
@@ -234,24 +244,24 @@
       }
     },
     {
-      "id": "atm",
-      "label": "ATM",
+      "id": "pos",
+      "label": "POS",
       "bbox": [
-        606,
-        158,
-        126,
-        152
+        612,
+        244,
+        118,
+        186
       ],
       "vocab": {
-        "word": "ATM",
-        "reading": "エーティーエム",
-        "meaning": "ATM / cash machine",
-        "jlpt": "N4",
-        "example": "ATMでお金を下ろす。",
+        "word": "POS",
+        "reading": "ポス",
+        "meaning": "POS register / self-checkout",
+        "jlpt": "N3",
+        "example": "POSでお金を払う。",
         "exampleFurigana": [
           {
-            "ruby": "ATM",
-            "key": "ATM"
+            "ruby": "POS",
+            "key": "POS"
           },
           {
             "ruby": "で",
@@ -267,9 +277,9 @@
             "key": "を"
           },
           {
-            "ruby": "下ろす",
-            "key": "下ろす",
-            "rt": "おろす"
+            "ruby": "払う",
+            "key": "払う",
+            "rt": "はらう"
           },
           {
             "ruby": "。",
@@ -423,9 +433,9 @@
       "label": "レジ",
       "bbox": [
         380,
-        356,
+        352,
         138,
-        74
+        78
       ],
       "vocab": {
         "word": "レジ",
@@ -627,9 +637,9 @@
         ]
       },
       "bbox": [
-        184,
-        304,
-        134,
+        172,
+        266,
+        152,
         68
       ]
     },
@@ -774,7 +784,7 @@
       },
       "bbox": [
         764,
-        310,
+        340,
         170,
         64
       ]
@@ -993,13 +1003,9 @@
         "key": "、"
       },
       {
-        "ruby": "自動",
-        "key": "自動",
-        "rt": "じどう"
-      },
-      {
-        "ruby": "ドア",
-        "key": "ドア"
+        "ruby": "自動ドア",
+        "key": "自動ドア",
+        "rt": "じどうどあ"
       },
       {
         "ruby": "が",
@@ -1681,5 +1687,59 @@
         "key": "。"
       }
     ]
+  ],
+  "npcs": [
+    {
+      "id": "clerk",
+      "label": "店員",
+      "bbox": [
+        418,
+        248,
+        62,
+        112
+      ],
+      "greetingJa": "いらっしゃいませ。",
+      "greetingEn": "Welcome.",
+      "lines": [
+        {
+          "speaker": "店員",
+          "ja": "いらっしゃいませ。何をお探しですか。",
+          "en": "Welcome. What are you looking for?"
+        },
+        {
+          "speaker": "あなた",
+          "ja": "おにぎりとお茶をください。",
+          "en": "An onigiri and tea, please."
+        },
+        {
+          "speaker": "店員",
+          "ja": "おにぎりは左の棚です。お茶は右の冷蔵庫です。",
+          "en": "The onigiri are on the left shelf. Tea is in the fridge on the right."
+        },
+        {
+          "speaker": "あなた",
+          "ja": "ありがとうございます。いくらですか。",
+          "en": "Thank you. How much is it?"
+        },
+        {
+          "speaker": "店員",
+          "ja": "合わせて四百八十円です。",
+          "en": "That's 480 yen in total."
+        }
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "id": "conbini-hours",
+      "text": "24時間営業",
+      "bbox": [
+        330,
+        44,
+        300,
+        36
+      ],
+      "tone": "red"
+    }
   ]
 }

@@ -1,9 +1,121 @@
 {
   "metadata": {
     "name": "Roji Places vocabulary index",
-    "count": 188
+    "count": 216
   },
   "items": [
+    {
+      "word": "出発案内",
+      "reading": "しゅっぱつあんない",
+      "meaning": "departure board / flight information",
+      "jlpt": "N3",
+      "placeId": "airport",
+      "objectId": "departure-board"
+    },
+    {
+      "word": "飛行機",
+      "reading": "ひこうき",
+      "meaning": "airplane",
+      "jlpt": "N5",
+      "placeId": "airport",
+      "objectId": "plane"
+    },
+    {
+      "word": "バス",
+      "reading": "ばす",
+      "meaning": "bus",
+      "jlpt": "N5",
+      "placeId": "airport",
+      "objectId": "bus"
+    },
+    {
+      "word": "カウンター",
+      "reading": "かうんたー",
+      "meaning": "counter (check-in desk)",
+      "jlpt": "N4",
+      "placeId": "airport",
+      "objectId": "counter"
+    },
+    {
+      "word": "職員",
+      "reading": "しょくいん",
+      "meaning": "staff member",
+      "jlpt": "N3",
+      "placeId": "airport",
+      "objectId": "staff"
+    },
+    {
+      "word": "案内板",
+      "reading": "あんないばん",
+      "meaning": "information sign / board",
+      "jlpt": "N3",
+      "placeId": "airport",
+      "objectId": "signpost"
+    },
+    {
+      "word": "自動ドア",
+      "reading": "じどうどあ",
+      "meaning": "automatic door",
+      "jlpt": "N4",
+      "placeId": "airport",
+      "objectId": "door"
+    },
+    {
+      "word": "スーツケース",
+      "reading": "すーつけーす",
+      "meaning": "suitcase",
+      "jlpt": "N4",
+      "placeId": "airport",
+      "objectId": "suitcase"
+    },
+    {
+      "word": "パスポート",
+      "reading": "ぱすぽーと",
+      "meaning": "passport",
+      "jlpt": "N4",
+      "placeId": "airport",
+      "objectId": "passport"
+    },
+    {
+      "word": "搭乗券",
+      "reading": "とうじょうけん",
+      "meaning": "boarding pass",
+      "jlpt": "N3",
+      "placeId": "airport",
+      "objectId": "boarding-pass"
+    },
+    {
+      "word": "椅子",
+      "reading": "いす",
+      "meaning": "chair / seat",
+      "jlpt": "N5",
+      "placeId": "airport",
+      "objectId": "seats"
+    },
+    {
+      "word": "搭乗口",
+      "reading": "とうじょうぐち",
+      "meaning": "boarding gate",
+      "jlpt": "N3",
+      "placeId": "airport",
+      "objectId": "boarding-gate"
+    },
+    {
+      "word": "遅延",
+      "reading": "ちえん",
+      "meaning": "delay (flights, trains)",
+      "jlpt": "N3",
+      "placeId": "airport",
+      "objectId": "delay"
+    },
+    {
+      "word": "預け荷物",
+      "reading": "あずけにもつ",
+      "meaning": "checked baggage",
+      "jlpt": "N3",
+      "placeId": "airport",
+      "objectId": "checked-baggage"
+    },
     {
       "word": "窓口",
       "reading": "まどぐち",
@@ -141,12 +253,12 @@
       "objectId": "magazine"
     },
     {
-      "word": "ATM",
-      "reading": "エーティーエム",
-      "meaning": "ATM / cash machine",
-      "jlpt": "N4",
+      "word": "POS",
+      "reading": "ポス",
+      "meaning": "POS register / self-checkout",
+      "jlpt": "N3",
       "placeId": "conbini",
-      "objectId": "atm"
+      "objectId": "pos"
     },
     {
       "word": "レジ",
@@ -1507,6 +1619,118 @@
       "jlpt": "N3",
       "placeId": "street",
       "objectId": "crowd"
+    },
+    {
+      "word": "野菜",
+      "reading": "やさい",
+      "meaning": "vegetables",
+      "jlpt": "N5",
+      "placeId": "supermarket",
+      "objectId": "yasai"
+    },
+    {
+      "word": "果物",
+      "reading": "くだもの",
+      "meaning": "fruit",
+      "jlpt": "N5",
+      "placeId": "supermarket",
+      "objectId": "kudamono"
+    },
+    {
+      "word": "魚",
+      "reading": "さかな",
+      "meaning": "fish",
+      "jlpt": "N5",
+      "placeId": "supermarket",
+      "objectId": "sakana"
+    },
+    {
+      "word": "肉",
+      "reading": "にく",
+      "meaning": "meat",
+      "jlpt": "N5",
+      "placeId": "supermarket",
+      "objectId": "niku"
+    },
+    {
+      "word": "パン",
+      "reading": "ぱん",
+      "meaning": "bread",
+      "jlpt": "N5",
+      "placeId": "supermarket",
+      "objectId": "pan"
+    },
+    {
+      "word": "卵",
+      "reading": "たまご",
+      "meaning": "egg",
+      "jlpt": "N5",
+      "placeId": "supermarket",
+      "objectId": "tamago"
+    },
+    {
+      "word": "牛乳",
+      "reading": "ぎゅうにゅう",
+      "meaning": "milk",
+      "jlpt": "N5",
+      "placeId": "supermarket",
+      "objectId": "gyunyu"
+    },
+    {
+      "word": "惣菜",
+      "reading": "そうざい",
+      "meaning": "prepared foods / deli dishes",
+      "jlpt": "N3",
+      "placeId": "supermarket",
+      "objectId": "sozai"
+    },
+    {
+      "word": "買い物かご",
+      "reading": "かいものかご",
+      "meaning": "shopping basket",
+      "jlpt": "N4",
+      "placeId": "supermarket",
+      "objectId": "kago"
+    },
+    {
+      "word": "レジ",
+      "reading": "れじ",
+      "meaning": "cash register / checkout",
+      "jlpt": "N5",
+      "placeId": "supermarket",
+      "objectId": "register"
+    },
+    {
+      "word": "エコバッグ",
+      "reading": "えこばっぐ",
+      "meaning": "reusable shopping bag",
+      "jlpt": "N4",
+      "placeId": "supermarket",
+      "objectId": "ecobag"
+    },
+    {
+      "word": "カート",
+      "reading": "かーと",
+      "meaning": "shopping cart",
+      "jlpt": "N4",
+      "placeId": "supermarket",
+      "objectId": "cart"
+    },
+    {
+      "word": "半額",
+      "reading": "はんがく",
+      "meaning": "half price",
+      "jlpt": "N3",
+      "placeId": "supermarket",
+      "objectId": "hangaku"
+    },
+    {
+      "word": "ポイントカード",
+      "reading": "ぽいんとかーど",
+      "meaning": "points (loyalty) card",
+      "jlpt": "N3",
+      "placeId": "supermarket",
+      "objectId": "point-card"
     }
   ]
 }

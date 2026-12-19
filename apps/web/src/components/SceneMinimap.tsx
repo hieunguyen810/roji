@@ -36,6 +36,8 @@ type Props = {
   currentId: string;
   onTravel: (id: string) => void;
   disabled?: boolean;
+  /** Toggle-button styling; defaults to the light ghost button. */
+  buttonClassName?: string;
 };
 
 const MAX_WIDTH = 520;
@@ -144,6 +146,7 @@ export default function SceneMinimap({
   currentId,
   onTravel,
   disabled,
+  buttonClassName = "btn btn-ghost btn-sm gap-1.5",
 }: Props) {
   const [open, setOpen] = useState(false);
   const [pos, setPos] = useState({ top: 0, left: 0, width: MAX_WIDTH, maxHeight: 560 });
@@ -447,7 +450,7 @@ export default function SceneMinimap({
         aria-label="Open map of places"
         aria-expanded={open}
         onClick={toggle}
-        className="btn btn-ghost btn-sm gap-1.5"
+        className={buttonClassName}
       >
         <span aria-hidden="true" className="text-sm leading-none">
           ⌖

@@ -32,6 +32,8 @@
     <rect x="146" y="88" width="8" height="118" fill="#fff8ee" class="thin"/>
     <rect x="56" y="148" width="188" height="8" fill="#fff8ee" class="thin"/>
     <rect x="50" y="206" width="200" height="8" fill="#8f8a80" class="thin"/>
+    <circle cx="214" cy="108" r="13" fill="#efc04a" class="hair"/>
+    <ellipse cx="100" cy="104" rx="20" ry="8" fill="#fff8ee" class="hair"/>
   </g>
 
   <!-- wall schedule (予定表): abstract grid with coloured entries -->
@@ -42,16 +44,20 @@
     <g class="hair" fill="none"><path d="M306 130 H434 M306 152 H434 M306 174 H434 M306 196 H434 M332 122 V208 M364 122 V208 M396 122 V208 M428 122 V208"/></g>
     <g class="hair"><rect x="308" y="132" width="22" height="16" fill="#efc04a"/><rect x="340" y="154" width="22" height="16" fill="#d1495b"/><rect x="372" y="176" width="22" height="16" fill="#6fa8c7"/><rect x="404" y="132" width="22" height="16" fill="#efc04a"/></g>
     <rect x="440" y="100" width="4" height="110" fill="#6e6a62" class="hair"/>
+    <circle cx="350" cy="168" r="8" fill="none" stroke="#d1495b" stroke-width="2"/>
+    <rect x="346" y="90" width="8" height="8" fill="#d1495b" class="hair"/>
   </g>
 
   <!-- colleague (同僚) seated behind the desk -->
   <g id="doryo" data-bbox="150,218,92,112">
     <path d="M176 240 Q196 218 216 240 L212 230 Q196 220 180 232 Z" fill="#2b2320" class="hair"/>
-    <circle cx="196" cy="242" r="20" fill="#efc04a" class="ink"/>
+    <circle cx="196" cy="242" r="20" fill="#dcaa7f" class="ink"/>
     <g fill="#2b2320"><circle cx="189" cy="240" r="2"/><circle cx="203" cy="240" r="2"/></g>
     <path d="M170 266 L222 266 L234 328 L158 328 Z" fill="#d1495b" class="ink"/>
     <path d="M186 266 L196 280 L206 266" fill="none" class="thin"/>
     <g fill="none" stroke="#d1495b" stroke-width="10" stroke-linecap="round"><path d="M170 276 L154 304"/><path d="M222 276 L238 304"/></g>
+    <circle cx="154" cy="306" r="6" fill="#dcaa7f" class="thin"/>
+    <circle cx="238" cy="306" r="6" fill="#dcaa7f" class="thin"/>
   </g>
 
   <!-- name badge (名札) clipped to the desk edge -->
@@ -60,6 +66,7 @@
     <rect x="90" y="302" width="52" height="26" rx="3" fill="#fff8ee" class="ink"/>
     <rect x="96" y="308" width="40" height="6" fill="#4f46e5" class="hair"/>
     <rect x="96" y="318" width="24" height="3" fill="#8f8a80" class="hair"/>
+    <rect x="98" y="328" width="36" height="4" fill="#8f8a80" class="thin"/>
   </g>
 
   <!-- computer (パソコン) with screen, stand and keyboard -->
@@ -69,7 +76,9 @@
     <path d="M270 276 L300 276 L270 306 Z" fill="#fff8ee" class="hair"/>
     <g fill="#4f46e5" class="hair"><rect x="310" y="294" width="10" height="16"/><rect x="326" y="286" width="10" height="24"/><rect x="342" y="300" width="10" height="10"/></g>
     <rect x="312" y="320" width="16" height="8" fill="#6e6a62" class="thin"/>
-    <rect x="272" y="324" width="80" height="4" fill="#8f8a80" class="hair"/>
+    <rect x="272" y="322" width="80" height="8" rx="2" fill="#d8d2c8" class="thin"/>
+    <path d="M280 326 H344" class="hair" fill="none"/>
+    <circle cx="366" cy="314" r="2" fill="#4f8a5b"/>
   </g>
 
   <!-- coffee cup (コーヒー) -->
@@ -90,15 +99,20 @@
     <rect x="494" y="366" width="16" height="64" fill="#9c6a42" class="thin"/>
     <rect x="372" y="372" width="100" height="24" fill="#c08a5e" class="thin"/>
     <rect x="404" y="382" width="36" height="4" fill="#6e6a62" class="hair"/>
+    <path d="M372 384 H472" class="hair" fill="none"/>
     <rect x="106" y="428" width="404" height="6" fill="#8f8a80" class="hair"/>
   </g>
 
   <!-- office chair (椅子) in front of the desk -->
-  <g id="isu" data-bbox="176,434,108,98">
+  <g id="isu" data-bbox="168,434,124,98">
     <rect x="190" y="436" width="80" height="42" rx="8" fill="#6e6a62" class="ink"/>
     <rect x="198" y="442" width="64" height="8" fill="#8f8a80" class="hair"/>
     <rect x="176" y="470" width="12" height="24" fill="#6e6a62" class="thin"/>
     <rect x="272" y="470" width="12" height="24" fill="#6e6a62" class="thin"/>
+    <rect x="168" y="458" width="18" height="6" rx="3" fill="#6e6a62" class="thin"/>
+    <rect x="274" y="458" width="18" height="6" rx="3" fill="#6e6a62" class="thin"/>
+    <rect x="174" y="464" width="6" height="14" fill="#6e6a62" class="thin"/>
+    <rect x="280" y="464" width="6" height="14" fill="#6e6a62" class="thin"/>
     <rect x="182" y="478" width="96" height="26" rx="6" fill="#8f8a80" class="ink"/>
     <rect x="224" y="504" width="14" height="14" fill="#6e6a62" class="thin"/>
     <path d="M202 518 H260 L268 524 H194 Z" fill="#6e6a62" class="thin"/>
@@ -108,10 +122,12 @@
   <!-- boss (上司) at a separate desk -->
   <g id="joshi" data-bbox="568,192,94,132">
     <path d="M596 216 Q614 194 632 216 L628 206 Q614 196 600 208 Z" fill="#8f8a80" class="hair"/>
-    <circle cx="614" cy="216" r="20" fill="#efc04a" class="ink"/>
+    <circle cx="614" cy="216" r="20" fill="#dcaa7f" class="ink"/>
     <g fill="none" class="thin"><circle cx="606" cy="216" r="7"/><circle cx="622" cy="216" r="7"/></g>
     <path d="M590 240 L638 240 L652 322 L576 322 Z" fill="#4f46e5" class="ink"/>
     <g fill="none" stroke="#4f46e5" stroke-width="10" stroke-linecap="round"><path d="M590 254 L574 296"/><path d="M638 254 L654 296"/></g>
+    <circle cx="574" cy="298" r="6" fill="#dcaa7f" class="thin"/>
+    <circle cx="654" cy="298" r="6" fill="#dcaa7f" class="thin"/>
     <path d="M610 244 L618 244 L622 282 L614 290 L606 282 Z" fill="#d1495b" class="thin"/>
     <path d="M596 240 L614 264 L632 240" fill="none" class="hair"/>
   </g>
@@ -125,10 +141,15 @@
     <rect x="704" y="246" width="78" height="12" fill="#fff8ee" class="thin"/>
     <g class="hair" fill="#8f8a80"><rect x="720" y="226" width="10" height="2"/><rect x="734" y="226" width="12" height="2"/><rect x="716" y="250" width="14" height="2"/><rect x="734" y="250" width="10" height="2"/></g>
     <rect x="704" y="258" width="78" height="6" fill="#6e6a62" class="hair"/>
+    <rect x="708" y="238" width="6" height="10" fill="#8f8a80" class="thin"/>
+    <rect x="708" y="250" width="6" height="10" fill="#8f8a80" class="thin"/>
   </g>
 
   <!-- landline telephone (電話) -->
-  <g id="denwa" data-bbox="686,284,88,60">
+  <g id="denwa" data-bbox="686,284,88,96">
+    <rect x="692" y="340" width="76" height="8" fill="#c08a5e" class="thin"/>
+    <rect x="700" y="348" width="8" height="32" fill="#9c6a42" class="thin"/>
+    <rect x="752" y="348" width="8" height="32" fill="#9c6a42" class="thin"/>
     <path d="M698 300 Q730 286 762 300 L758 310 Q730 298 702 310 Z" fill="#6e6a62" class="ink"/>
     <g fill="#6e6a62" class="thin"><rect x="704" y="308" width="10" height="10"/><rect x="750" y="308" width="10" height="10"/></g>
     <path d="M692 316 L772 316 L766 340 L698 340 Z" fill="#2b2320" class="ink"/>
@@ -138,6 +159,7 @@
 
   <!-- copier (コピー機) with feeder, panel and paper tray -->
   <g id="copier" data-bbox="790,224,158,198">
+    <ellipse cx="869" cy="421" rx="72" ry="5" fill="#6e6a62" opacity="0.35"/>
     <rect x="836" y="226" width="64" height="14" fill="#fff8ee" class="thin"/>
     <rect x="792" y="238" width="154" height="24" rx="4" fill="#6e6a62" class="thin"/>
     <rect x="820" y="242" width="96" height="8" fill="#2b2320" class="thin"/>

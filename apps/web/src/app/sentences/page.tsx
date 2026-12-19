@@ -322,7 +322,7 @@ export default async function SentencesPage({
                       Vocabulary ({s.vocabulary.length})
                     </summary>
                     <div className="mt-2 overflow-x-auto">
-                      <table className="w-full text-sm">
+                      <table className="w-full min-w-[32rem] text-sm">
                         <thead>
                           <tr className="text-left text-xs text-[rgb(var(--color-fg-subtle))]">
                             <th className="py-1 pr-2">Word</th>

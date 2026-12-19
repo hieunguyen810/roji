@@ -26,6 +26,8 @@
     </g>
     <path d="M240 70 V254" class="hair" fill="none"/>
     <rect x="222" y="156" width="36" height="7" rx="3" fill="#9c6a42" class="hair"/>
+    <rect x="324" y="156" width="36" height="7" rx="3" fill="#9c6a42" class="hair"/>
+    <path d="M178 70 V254" class="hair" fill="none" stroke="#dcaa7f"/>
   </g>
 
   <!-- WALL CLOCK -->
@@ -35,6 +37,7 @@
     <g class="hair" fill="none"><path d="M487 104 V110 M487 144 V150 M464 127 H470 M504 127 H510"/></g>
     <path d="M487 127 V113 M487 127 L497 133" class="thin" fill="none"/>
     <circle cx="487" cy="127" r="2.5" fill="#2b2320"/>
+    <path d="M487 127 L479 139" stroke="#d1495b" stroke-width="1.5" fill="none"/>
   </g>
 
   <!-- TATAMI: straw floor mats in the room beyond the genkan -->
@@ -45,6 +48,7 @@
       <path d="M0 384 H960 M0 464 H960 M240 290 V540 M480 290 V540 M720 290 V540"/>
     </g>
     <g class="hair" fill="none" stroke="#dcaa7f"><path d="M8 298 H232 M248 298 H472 M488 298 H712 M728 298 H952"/></g>
+    <g class="hair" fill="none" stroke="#dcaa7f"><path d="M760 330 L790 316 M800 330 L830 316 M760 360 L790 346 M800 360 L830 346 M520 330 L550 316 M560 360 L590 346"/></g>
   </g>
 
   <!-- GENKAN: sunken entrance, step and shoe cabinet -->
@@ -54,6 +58,9 @@
     <rect x="126" y="374" width="120" height="5" fill="#9c6a42"/>
     <rect x="132" y="328" width="46" height="16" rx="2" fill="#dcaa7f" class="hair"/>
     <rect x="192" y="328" width="46" height="16" rx="2" fill="#dcaa7f" class="hair"/>
+    <rect x="250" y="360" width="20" height="38" rx="3" fill="#8f8a80" class="thin"/>
+    <path d="M260 362 V332 Q260 322 270 324" fill="none" stroke="#2b2320" stroke-width="3" stroke-linecap="round"/>
+    <path d="M254 362 L260 332 L266 362 Z" fill="#d1495b" class="hair"/>
     <path d="M118 412 H442 V520 H118 Z" fill="#b9b2a6" class="ink"/>
     <path d="M118 432 H442 M118 486 H442" class="hair" fill="none" stroke="#6e6a62"/>
     <rect x="118" y="398" width="324" height="16" fill="#9c6a42" class="ink"/>
@@ -62,6 +69,8 @@
 
   <!-- KUTSU: pair of shoes neatly on the genkan step -->
   <g id="kutsu" data-bbox="258,364,124,38">
+    <ellipse cx="288" cy="400" rx="28" ry="3" fill="#6e6a62" opacity="0.35"/>
+    <ellipse cx="350" cy="400" rx="28" ry="3" fill="#6e6a62" opacity="0.35"/>
     <path d="M262 378 Q262 370 272 368 H286 Q292 372 294 380 L306 384 Q314 386 314 392 V395 H262 Z" fill="#4f46e5" class="ink"/>
     <path d="M262 390 H314 V395 Q314 398 310 398 H266 Q262 397 262 395 Z" fill="#fff8ee" class="thin"/>
     <path d="M278 371 L286 379 M284 369 L292 377" class="hair" fill="none" stroke="#fff8ee"/>
@@ -78,14 +87,17 @@
     <rect x="516" y="380" width="248" height="26" rx="5" fill="#c08a5e" class="ink"/>
     <rect x="516" y="380" width="248" height="7" fill="#dcaa7f"/>
     <path d="M516 406 H764" class="hair" fill="none"/>
+    <path d="M540 392 H600 M660 392 H720" stroke="#9c6a42" stroke-width="1.5" fill="none"/>
   </g>
 
   <!-- OCHA: tea in a cup on the table -->
-  <g id="ocha" data-bbox="552,350,54,36">
+  <g id="ocha" data-bbox="552,336,54,50">
+    <path d="M570 352 Q566 344 570 338 M588 352 Q584 344 588 338" fill="none" stroke="#b9b2a6" stroke-width="2" stroke-linecap="round"/>
     <ellipse cx="579" cy="384" rx="19" ry="4" fill="#9c6a42"/>
     <path d="M560 358 H598 L594 380 Q579 388 564 380 Z" fill="#fff8ee" class="ink"/>
     <path d="M563 362 H595 L592 374 Q579 380 566 374 Z" fill="#4f8a5b" class="thin"/>
     <path d="M560 358 Q579 351 598 358" class="hair" fill="none"/>
+    <path d="M598 366 Q610 368 606 378" fill="none" stroke="#2b2320" stroke-width="2.5"/>
   </g>
 
   <!-- YUSHOKU: dinner tray with rice bowl and dishes -->
@@ -103,6 +115,8 @@
     <rect x="556" y="462" width="138" height="38" rx="9" fill="#d1495b" class="ink"/>
     <rect x="572" y="470" width="106" height="18" rx="6" fill="#fff8ee" class="thin"/>
     <path d="M556 481 H694 M566 500 L562 508 M684 500 L688 508" class="hair" fill="none"/>
+    <circle cx="625" cy="481" r="4" fill="#fff8ee" class="hair"/>
+    <path d="M560 466 L552 458 M690 466 L698 458" stroke="#fff8ee" stroke-width="2" fill="none"/>
   </g>
 
   <!-- FOREGROUND ACCENTS -->

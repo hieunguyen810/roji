@@ -89,12 +89,12 @@ export default async function KanjiDetailPage({
         <div className="grid grid-cols-1 gap-6 md:grid-cols-[1fr,2fr]">
           {/* Character + stroke order */}
           <div className="flex flex-col items-center gap-4">
-            <div className="text-9xl font-serif leading-none">{k.character}</div>
+            <div className="break-all text-7xl font-serif leading-none sm:text-9xl">{k.character}</div>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={`${API}${k.stroke_order_url}`}
               alt={`stroke order for ${k.character}`}
-              className="h-48 w-48 border border-[rgb(var(--color-border))] rounded-lg bg-white p-2"
+              className="h-40 w-40 max-w-full border border-[rgb(var(--color-border))] rounded-lg bg-white p-2 sm:h-48 sm:w-48"
               loading="lazy"
             />
             <div className="text-sm text-[rgb(var(--color-fg-muted))]">
@@ -123,17 +123,17 @@ export default async function KanjiDetailPage({
 
             {/* Readings */}
             <div className="grid grid-cols-2 gap-4">
-              <section>
+              <section className="min-w-0">
                 <h2 className="text-xs font-semibold uppercase tracking-wider text-[rgb(var(--color-fg-subtle))] mb-1">
                   On&apos;yomi
                 </h2>
-                <p className="text-base font-mono">{k.readings_on.join("、") || "—"}</p>
+                <p className="break-all text-base font-mono">{k.readings_on.join("、") || "—"}</p>
               </section>
-              <section>
+              <section className="min-w-0">
                 <h2 className="text-xs font-semibold uppercase tracking-wider text-[rgb(var(--color-fg-subtle))] mb-1">
                   Kun&apos;yomi
                 </h2>
-                <p className="text-base font-mono">{k.readings_kun.join("、") || "—"}</p>
+                <p className="break-all text-base font-mono">{k.readings_kun.join("、") || "—"}</p>
               </section>
             </div>
 
